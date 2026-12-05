@@ -246,19 +246,43 @@ body {
   font-weight: 600;
 }
 
-.hero-title {
-  font-size: clamp(1.9rem, 4vw, 3.1rem);
-  font-weight: 700;
-  line-height: 1.14;
-  color: #ffffff;
-  margin-bottom: 16px;
+/* HERO OVERLAP LOCKUP: PORTFOLIO + SCRIPT NAME */
+.hero-lockup {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 18px;
+  padding-bottom: 10px;
 }
 
-.accent-italic {
-  font-family: Georgia, "Times New Roman", serif;
-  font-style: italic;
+.hero-big-word {
+  font-size: clamp(3.4rem, 8.8vw, 6.8rem);
+  font-weight: 900;
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  text-transform: lowercase;
+  background: linear-gradient(180deg, #ffffff 10%, #d8b4fe 58%, #9333ea 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 12px 28px rgba(147, 51, 234, 0.35));
+  user-select: none;
+}
+
+.hero-script-name {
+  position: absolute;
+  left: 50%;
+  top: 56%;
+  transform: translate(-46%, -42%) rotate(-6deg);
+  font-family: "Great Vibes", cursive;
+  font-size: clamp(2.1rem, 4.6vw, 3.5rem);
   font-weight: 400;
-  color: var(--purple-bright);
+  line-height: 1;
+  color: #fdf4ff;
+  white-space: nowrap;
+  text-shadow:
+    0 2px 12px rgba(9, 5, 20, 0.95),
+    0 0 22px rgba(216, 180, 254, 0.65);
+  pointer-events: none;
 }
 
 .hero-sub {
@@ -493,6 +517,10 @@ body {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(14px, 2.2vw, 22px);
   margin-top: 16px;
+}
+
+.mt-gap {
+  margin-top: 18px;
 }
 
 .sub-glass {
@@ -744,6 +772,16 @@ body {
 @media (max-width: 680px) {
   .grid-2 {
     grid-template-columns: 1fr;
+  }
+
+  .hero-big-word {
+    font-size: clamp(2.7rem, 13vw, 3.8rem);
+  }
+
+  .hero-script-name {
+    font-size: clamp(1.65rem, 7.2vw, 2.35rem);
+    top: 58%;
+    transform: translate(-48%, -40%) rotate(-5deg);
   }
 
   .float-card {
