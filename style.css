@@ -277,13 +277,13 @@ body {
   font-weight: 900;
   line-height: 0.9;
   letter-spacing: -0.03em;
-  background: linear-gradient(180deg, #4c1d95 0%, #2e0a52 55%, #160529 100%);
+  background: linear-gradient(180deg, #4c1d95 0%, #501e82 55%, #280551 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
   filter:
     drop-shadow(0 0 18px rgba(168, 85, 247, 0.55))
-    drop-shadow(0 8px 22px rgba(9, 5, 20, 0.75));
+    drop-shadow(0 8px 22px rgba(55, 37, 105, 0.75));
   user-select: none;
 }
 
