@@ -273,15 +273,17 @@ body {
 
 .opening-big-word {
   display: block;
-  font-size: clamp(3.6rem, 10vw, 7.8rem);
+  font-size: clamp(4.4rem, 12.5vw, 9.8rem);
   font-weight: 900;
-  line-height: 0.92;
+  line-height: 0.9;
   letter-spacing: -0.03em;
-  background: linear-gradient(180deg, #ffffff 10%, #e9d5ff 55%, #c084fc 100%);
+  background: linear-gradient(180deg, #4c1d95 0%, #2e0a52 55%, #160529 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  filter: drop-shadow(0 0 26px rgba(192, 132, 252, 0.72));
+  filter:
+    drop-shadow(0 0 18px rgba(168, 85, 247, 0.55))
+    drop-shadow(0 8px 22px rgba(9, 5, 20, 0.75));
   user-select: none;
 }
 
@@ -291,15 +293,16 @@ body {
   top: 56%;
   transform: translate(-48%, -40%) rotate(-6deg);
   font-family: "Great Vibes", cursive;
-  font-size: clamp(2.1rem, 5vw, 4rem);
+  font-size: clamp(2.4rem, 5.8vw, 4.6rem);
   font-weight: 400;
   line-height: 1;
-  color: #fdf4ff;
+  color: #ffffff;
   white-space: nowrap;
   text-shadow:
-    0 2px 12px rgba(24, 9, 48, 0.95),
-    0 0 24px rgba(233, 213, 255, 0.95),
-    0 0 42px rgba(168, 85, 247, 0.85);
+    0 0 14px rgba(255, 255, 255, 0.95),
+    0 0 28px rgba(233, 213, 255, 0.95),
+    0 0 48px rgba(192, 132, 252, 0.85),
+    0 3px 10px rgba(24, 9, 48, 0.9);
   pointer-events: none;
 }
 
