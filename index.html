@@ -12,8 +12,11 @@
     <header class="topbar">
       <div class="topbar-inner">
         <a href="#top" class="brand" id="brandHome">
-          <span class="brand-badge">CSA30203</span>
-          <span class="brand-title">Network Security E-Portfolio</span>
+          <span class="brand-mark">SA</span>
+          <div class="brand-text">
+            <span class="brand-title">ALFATIHAH</span>
+            <span class="brand-sub">CSA30203 E-PORTFOLIO</span>
+          </div>
         </a>
 
         <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
@@ -35,36 +38,90 @@
           </ul>
 
           <div class="nav-actions no-print">
-            <button class="btn btn-ghost" id="toggleEditBtn">Quick Edit</button>
-            <button class="btn btn-purple" id="printBtn">PDF</button>
+            <button class="btn btn-glass" id="toggleEditBtn">Quick Edit</button>
+            <button class="btn btn-glow" id="printBtn">Export PDF</button>
           </div>
         </nav>
       </div>
     </header>
 
-    <!-- HERO BANNER -->
-    <section class="hero">
-      <div class="container">
-        <span class="pill">Special Topics in Computer Network Security • Individual E-Portfolio</span>
-        <h1 class="hero-title">Siti Noor Alfatihah Binti Che Amid</h1>
-        <p class="hero-sub">
-          Bachelor of Computer Science (Software Development), UniSZA • Exploring Secure Software &amp; Network Security
-        </p>
-        <div class="status-row no-print">
-          <span class="status-text" id="editStatus">View Mode</span>
+    <!-- HERO SECTION (DARK PURPLE GLASSMORPHISM + PHOTO) -->
+    <section class="hero" id="top">
+      <div class="hero-aurora"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">| CSA30203 • NETWORK SECURITY E-PORTFOLIO |</span>
+          <h1 class="hero-title">
+            Building <span class="accent-italic">secure systems</span> for a connected future.
+          </h1>
+          <p class="hero-sub">
+            I am <strong>Siti Noor Alfatihah Binti Che Amid</strong>, a Bachelor of Computer Science (Software Development) student at UniSZA Kampus Besut, exploring how secure software engineering and network security protect modern applications.
+          </p>
+
+          <div class="hero-cta no-print">
+            <button class="btn btn-light-pill" data-jump="sec-c">Explore Career Focus →</button>
+            <button class="btn btn-glass-pill" data-jump="sec-b">Compare Pathways</button>
+          </div>
+
+          <div class="status-pill no-print">
+            <span class="status-dot"></span>
+            <span id="editStatus">View Mode • Ready for Review</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="photo-frame">
+            <img
+              src="images/profile.jpg"
+              alt="Siti Noor Alfatihah Binti Che Amid"
+              class="hero-photo"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="photo-fallback" style="display: none;">
+              <span>SA</span>
+              <small>Place photo at images/profile.jpg</small>
+            </div>
+          </div>
+
+          <!-- FLOATING GLASS CARD 1 -->
+          <div class="float-card float-top-right">
+            <span class="float-label">ACADEMIC TRACK</span>
+            <strong>Software Development</strong>
+            <p>UniSZA Kampus Besut</p>
+          </div>
+
+          <!-- FLOATING GLASS CARD 2 -->
+          <div class="float-card float-bottom-left">
+            <span class="float-label">TARGET PATHWAY</span>
+            <strong>AppSec &amp; Secure Dev</strong>
+            <p>Web • Mobile • API Security</p>
+          </div>
+
+          <!-- FLOATING GLASS CARD 3 -->
+          <div class="float-card float-bottom-right">
+            <span class="float-label">FOCUS AREAS</span>
+            <ul>
+              <li>• Secure Coding (OWASP)</li>
+              <li>• TLS / HTTPS &amp; Auth</li>
+              <li>• System &amp; QA Testing</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- MAIN CONTENT -->
+    <!-- MAIN PORTFOLIO SECTIONS -->
     <main class="container main-content">
       <!-- SECTION A -->
       <section id="sec-a" class="section-panel active">
-        <div class="card">
-          <h2>a) My Academic Background, Interests and Career Direction</h2>
-          <p class="muted">
-            Professional introduction, current academic standing, computing interests, existing skills, preferred work style, and initial career direction.
-          </p>
+        <div class="glass-card">
+          <div class="section-head">
+            <span class="sec-kicker">SECTION A • PROFILE &amp; DIRECTION</span>
+            <h2>a) My Academic Background, Interests and Career Direction</h2>
+            <p class="muted">
+              Professional introduction, current academic standing, computing interests, existing skills, preferred work style, and initial career direction.
+            </p>
+          </div>
 
           <h3>Professional Introduction &amp; Current Academic Background</h3>
           <p>
@@ -72,7 +129,7 @@
           </p>
 
           <div class="grid-2">
-            <div class="info-box">
+            <div class="sub-glass">
               <h4>Computing Areas of Interest</h4>
               <ul class="clean-list">
                 <li><strong>Web &amp; Mobile Application Development:</strong> Building practical, user-focused applications and dashboards.</li>
@@ -81,7 +138,7 @@
               </ul>
             </div>
 
-            <div class="info-box">
+            <div class="sub-glass">
               <h4>Type of Work That Interests Me</h4>
               <ul class="clean-list">
                 <li>Developing end-to-end features with clean UI/UX and reliable data handling.</li>
@@ -93,7 +150,7 @@
 
           <h3>Existing Technical &amp; Personal Skills</h3>
           <div class="grid-2">
-            <div class="info-box">
+            <div class="sub-glass">
               <h4>Technical Skills</h4>
               <ul class="clean-list">
                 <li><strong>Web &amp; Application Development:</strong> HTML, CSS, JavaScript, PHP, CodeIgniter 4, Bootstrap, Flutter/Dart.</li>
@@ -109,7 +166,7 @@
               </div>
             </div>
 
-            <div class="info-box">
+            <div class="sub-glass">
               <h4>Personal / Transferable Skills</h4>
               <ul class="clean-list">
                 <li><strong>Problem Solving &amp; Adaptability:</strong> Adjusting to new tools, requirements, and debugging challenges.</li>
@@ -128,62 +185,71 @@
 
       <!-- SECTION B -->
       <section id="sec-b" class="section-panel">
-        <div class="card">
-          <h2>b) Career Exploration</h2>
-          <p class="muted">
-            Exploration of three computing career pathways connected to network and system security, comparing core responsibilities, required competencies, and alignment with a software development background.
-          </p>
+        <div class="glass-card">
+          <div class="section-head">
+            <span class="sec-kicker">SECTION B • PATHWAY COMPARISON</span>
+            <h2>b) Career Exploration</h2>
+            <p class="muted">
+              Exploration of three computing career pathways connected to network and system security, comparing core responsibilities, required competencies, and alignment with a software development background.
+            </p>
+          </div>
 
-          <div class="grid-2">
-            <div class="info-box">
-              <h4>1. Application Security Engineer / Secure Software Developer</h4>
-              <p class="muted"><strong>Focus:</strong> Embedding security across the software development lifecycle (SDLC), APIs, authentication, and web/mobile applications.</p>
+          <div class="grid-3">
+            <div class="sub-glass">
+              <span class="step-num">01</span>
+              <h4>Application Security Engineer / Secure Developer</h4>
+              <p class="muted"><strong>Focus:</strong> Embedding security across the software development lifecycle (SDLC), APIs, authentication, and web/mobile apps.</p>
               <ul class="clean-list">
                 <li><strong>Core Responsibilities:</strong> Threat modeling, secure code review, input validation, session/token protection, and fixing vulnerabilities before deployment.</li>
-                <li><strong>Key Skills:</strong> Secure coding practices (OWASP Top 10), HTTP/TLS fundamentals, API security, Git workflows, and automated/manual testing.</li>
-                <li><strong>Fit with Background:</strong> Strong match with Software Development coursework, web/mobile app building, and structured system design.</li>
+                <li><strong>Key Skills:</strong> Secure coding (OWASP Top 10), HTTP/TLS fundamentals, API security, Git workflows, and automated/manual testing.</li>
+                <li><strong>Background Fit:</strong> Strong match with Software Development coursework, web/mobile building, and structured system design.</li>
               </ul>
             </div>
 
-            <div class="info-box">
-              <h4>2. Network &amp; SOC Security Analyst</h4>
+            <div class="sub-glass">
+              <span class="step-num">02</span>
+              <h4>Network &amp; SOC Security Analyst</h4>
               <p class="muted"><strong>Focus:</strong> Monitoring network traffic, detecting suspicious activity, analyzing logs, and responding to security incidents.</p>
               <ul class="clean-list">
                 <li><strong>Core Responsibilities:</strong> Investigating alerts, reviewing firewall/IDS/IPS and system logs, triaging incidents, and documenting root causes.</li>
                 <li><strong>Key Skills:</strong> TCP/IP, DNS, routing/switching, packet and log analysis, Linux/Windows administration, and incident response workflows.</li>
-                <li><strong>Fit with Background:</strong> Builds directly on computer network security concepts, Linux system labs, and structured analytical reporting.</li>
+                <li><strong>Background Fit:</strong> Builds directly on computer network security concepts, Linux system labs, and structured analytical reporting.</li>
               </ul>
             </div>
 
-            <div class="info-box">
-              <h4>3. Penetration Tester / Vulnerability Analyst</h4>
+            <div class="sub-glass">
+              <span class="step-num">03</span>
+              <h4>Penetration Tester / Vulnerability Analyst</h4>
               <p class="muted"><strong>Focus:</strong> Proactively identifying, validating, and reporting weaknesses in networks, web/mobile apps, and configurations.</p>
               <ul class="clean-list">
                 <li><strong>Core Responsibilities:</strong> Conducting authorized vulnerability assessments, testing authentication and access controls, and writing clear remediation reports.</li>
                 <li><strong>Key Skills:</strong> Web/network protocols, reconnaissance, exploitation basics, risk prioritization, and technical report writing.</li>
-                <li><strong>Fit with Background:</strong> Leverages understanding of how applications and databases behave to spot flaws and explain fixes clearly.</li>
+                <li><strong>Background Fit:</strong> Leverages understanding of how applications and databases behave to spot flaws and explain fixes clearly.</li>
               </ul>
             </div>
+          </div>
 
-            <div class="info-box">
-              <h4>Comparison Summary</h4>
-              <ul class="clean-list">
-                <li><strong>Building &amp; Preventing Flaws:</strong> Application Security / Secure Software Developer focuses on designing and coding safer systems from the start.</li>
-                <li><strong>Monitoring &amp; Defense Operations:</strong> Network &amp; SOC Analyst focuses on real-time visibility, detection, and incident containment.</li>
-                <li><strong>Offensive Testing &amp; Assessment:</strong> Penetration Tester focuses on simulating attacks to uncover gaps before adversaries do.</li>
-              </ul>
-            </div>
+          <div class="sub-glass mt-gap">
+            <h4>Comparison Summary</h4>
+            <ul class="clean-list">
+              <li><strong>Building &amp; Preventing Flaws:</strong> Application Security / Secure Software Developer focuses on designing and coding safer systems from the start.</li>
+              <li><strong>Monitoring &amp; Defense Operations:</strong> Network &amp; SOC Analyst focuses on real-time visibility, detection, and incident containment.</li>
+              <li><strong>Offensive Testing &amp; Assessment:</strong> Penetration Tester focuses on simulating attacks to uncover gaps before adversaries do.</li>
+            </ul>
           </div>
         </div>
       </section>
 
       <!-- SECTION C -->
       <section id="sec-c" class="section-panel">
-        <div class="card">
-          <h2>c) My Selected Career and Its Relevance to Network Security</h2>
-          <p class="muted">
-            Selected pathway: <strong>Application Security Engineer / Secure Software Developer</strong> — bridging software engineering with network and transport-layer security controls.
-          </p>
+        <div class="glass-card">
+          <div class="section-head">
+            <span class="sec-kicker">SECTION C • CHOSEN DIRECTION</span>
+            <h2>c) My Selected Career and Its Relevance to Network Security</h2>
+            <p class="muted">
+              Selected pathway: <strong>Application Security Engineer / Secure Software Developer</strong> — bridging software engineering with network and transport-layer security controls.
+            </p>
+          </div>
 
           <h3>Why This Career Path Aligns With Me</h3>
           <p>
@@ -191,7 +257,7 @@
           </p>
 
           <div class="grid-2">
-            <div class="info-box">
+            <div class="sub-glass">
               <h4>Relevance to Computer Network Security</h4>
               <ul class="clean-list">
                 <li><strong>Data in Transit &amp; TLS/HTTPS:</strong> Modern web and mobile apps rely on network protocols (HTTP/HTTPS, DNS, TCP) to move sensitive data; weak TLS configurations or unencrypted endpoints expose traffic to interception and tampering.</li>
@@ -200,7 +266,7 @@
               </ul>
             </div>
 
-            <div class="info-box">
+            <div class="sub-glass">
               <h4>How Application &amp; Network Defense Work Together</h4>
               <ul class="clean-list">
                 <li><strong>Defense in Depth:</strong> Firewalls, WAFs, and network segmentation reduce exposure, while secure coding prevents vulnerabilities from existing in the application logic itself.</li>
@@ -214,11 +280,14 @@
 
       <!-- SECTION D -->
       <section id="sec-d" class="section-panel">
-        <div class="card">
-          <h2>d) Future Prospects and Emerging Developments</h2>
-          <p class="muted">
-            Analysis of key future trends shaping network and application security, career demand, and skills required to stay relevant.
-          </p>
+        <div class="glass-card">
+          <div class="section-head">
+            <span class="sec-kicker">SECTION D • INDUSTRY OUTLOOK</span>
+            <h2>d) Future Prospects and Emerging Developments</h2>
+            <p class="muted">
+              Analysis of key future trends shaping network and application security, career demand, and skills required to stay relevant.
+            </p>
+          </div>
 
           <h3>Industry Outlook &amp; Career Demand</h3>
           <p>
@@ -226,7 +295,7 @@
           </p>
 
           <div class="grid-2">
-            <div class="info-box">
+            <div class="sub-glass">
               <h4>1. Zero Trust Architecture &amp; API Security</h4>
               <p class="muted"><strong>Trend:</strong> Moving from implicit trust inside a network to continuous verification of every user, device, service, and API call.</p>
               <ul class="clean-list">
@@ -235,7 +304,7 @@
               </ul>
             </div>
 
-            <div class="info-box">
+            <div class="sub-glass">
               <h4>2. AI-Driven Security Operations &amp; Automated Defense</h4>
               <p class="muted"><strong>Trend:</strong> Using automation and machine learning to triage alerts, spot unusual traffic patterns, and speed up vulnerability remediation.</p>
               <ul class="clean-list">
@@ -254,14 +323,17 @@
 
       <!-- SECTION E -->
       <section id="sec-e" class="section-panel">
-        <div class="card">
-          <h2>e) My Transferable Skills and Competency Gaps</h2>
-          <p class="muted">
-            Self-assessment comparing current technical and personal strengths against the expectations of an Application Security / Secure Software Developer role.
-          </p>
+        <div class="glass-card">
+          <div class="section-head">
+            <span class="sec-kicker">SECTION E • SELF-EVALUATION</span>
+            <h2>e) My Transferable Skills and Competency Gaps</h2>
+            <p class="muted">
+              Self-assessment comparing current technical and personal strengths against the expectations of an Application Security / Secure Software Developer role.
+            </p>
+          </div>
 
           <div class="grid-2">
-            <div class="info-box">
+            <div class="sub-glass">
               <h4>Existing &amp; Transferable Strengths</h4>
               <ul class="clean-list">
                 <li><strong>Application &amp; System Development:</strong> Experience building web and mobile applications, structuring logic, designing interfaces/diagrams, and managing code with Git/GitHub.</li>
@@ -270,7 +342,7 @@
               </ul>
             </div>
 
-            <div class="info-box">
+            <div class="sub-glass">
               <h4>Competency Gaps to Bridge</h4>
               <ul class="clean-list">
                 <li><strong>Hands-On Vulnerability &amp; Threat Analysis:</strong> Need deeper practical experience identifying common web/API flaws (such as injection, broken access control, and auth/session weaknesses) and testing fixes.</li>
@@ -289,28 +361,45 @@
 
       <!-- SECTION F -->
       <section id="sec-f" class="section-panel">
-        <div class="card">
-          <h2>f) My Personal Career Development Plan</h2>
-          <p class="muted">Ready for Section (f): Outline goals, actions, evidence, and timeline.</p>
+        <div class="glass-card">
+          <div class="section-head">
+            <span class="sec-kicker">SECTION F • ACTION ROADMAP</span>
+            <h2>f) My Personal Career Development Plan</h2>
+            <p class="muted">Ready for Section (f): Outline goals, actions, evidence, and timeline.</p>
+          </div>
         </div>
       </section>
 
       <!-- SECTION G -->
       <section id="sec-g" class="section-panel">
-        <div class="card">
-          <h2>g) Personal Reflection</h2>
-          <p class="muted">Ready for Section (g): Reflect on learning, shifting views on network security, gaps, and first action.</p>
+        <div class="glass-card">
+          <div class="section-head">
+            <span class="sec-kicker">SECTION G • REFLECTIVE INSIGHTS</span>
+            <h2>g) Personal Reflection</h2>
+            <p class="muted">Ready for Section (g): Reflect on learning, shifting views on network security, gaps, and first action.</p>
+          </div>
         </div>
       </section>
 
       <!-- SECTION H -->
       <section id="sec-h" class="section-panel">
-        <div class="card">
-          <h2>h) Supporting Evidence and References</h2>
-          <p class="muted">Ready for Section (h): Compile job postings, certifications, projects, and references.</p>
+        <div class="glass-card">
+          <div class="section-head">
+            <span class="sec-kicker">SECTION H • ARTIFACTS &amp; SOURCES</span>
+            <h2>h) Supporting Evidence and References</h2>
+            <p class="muted">Ready for Section (h): Compile job postings, certifications, projects, and references.</p>
+          </div>
         </div>
       </section>
     </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>© 2026 Siti Noor Alfatihah Binti Che Amid • CSA30203 Special Topics in Computer Network Security</span>
+        <span>Hosted on GitHub Pages</span>
+      </div>
+    </footer>
   </div>
 
   <script src="script.js"></script>

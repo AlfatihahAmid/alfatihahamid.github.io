@@ -1,4 +1,5 @@
 const navButtons = document.querySelectorAll(".nav-btn");
+const jumpButtons = document.querySelectorAll("[data-jump]");
 const panels = document.querySelectorAll(".section-panel");
 const toggleEditBtn = document.getElementById("toggleEditBtn");
 const printBtn = document.getElementById("printBtn");
@@ -8,7 +9,7 @@ const menuToggle = document.getElementById("menuToggle");
 const navWrap = document.getElementById("navWrap");
 const brandHome = document.getElementById("brandHome");
 
-function openSection(targetId) {
+function openSection(targetId, scrollToMain = false) {
   navButtons.forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.target === targetId);
   });
@@ -22,18 +23,28 @@ function openSection(targetId) {
     menuToggle.setAttribute("aria-expanded", "false");
   }
 
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  if (scrollToMain) {
+    document.querySelector(".main-content").scrollIntoView({ behavior: "smooth" });
+  } else {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
 }
 
 navButtons.forEach((btn) => {
   btn.addEventListener("click", () => {
-    openSection(btn.dataset.target);
+    openSection(btn.dataset.target, true);
+  });
+});
+
+jumpButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    openSection(btn.dataset.jump, true);
   });
 });
 
 brandHome.addEventListener("click", (e) => {
   e.preventDefault();
-  openSection("sec-a");
+  openSection("sec-a", false);
 });
 
 menuToggle.addEventListener("click", () => {
@@ -54,7 +65,7 @@ toggleEditBtn.addEventListener("click", () => {
   toggleEditBtn.textContent = isEditing ? "Done Edit" : "Quick Edit";
   editStatus.textContent = isEditing
     ? "Quick Edit Mode — click any text to edit"
-    : "View Mode";
+    : "View Mode • Ready for Review";
 });
 
 printBtn.addEventListener("click", () => {
