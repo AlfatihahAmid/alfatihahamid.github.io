@@ -210,22 +210,22 @@ body {
   border-radius: 2px;
 }
 
-/* FIRST VIEW: UNIFORM FULL-PURPLE GLASS OPENING BANNER */
+/* FIRST VIEW: FULL PURPLE GLASS OPENING BANNER */
 .opening-banner {
   position: relative;
   overflow: hidden;
-  padding: clamp(28px, 5vw, 60px) 0 clamp(24px, 4.5vw, 48px);
-  border-bottom: 1px solid rgba(216, 180, 254, 0.18);
+  padding: clamp(28px, 5vw, 56px) 0 clamp(24px, 4vw, 44px);
+  border-bottom: 1px solid rgba(216, 180, 254, 0.2);
 }
 
 .opening-glow {
   position: absolute;
-  width: 720px;
+  width: 760px;
   height: 440px;
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
-  background: radial-gradient(circle, rgba(168, 85, 247, 0.32), rgba(126, 34, 206, 0.18) 55%, transparent 76%);
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.36), rgba(126, 34, 206, 0.2) 55%, transparent 76%);
   filter: blur(36px);
   pointer-events: none;
 }
@@ -236,46 +236,52 @@ body {
 
 .opening-glass-card {
   width: 100%;
-  background: linear-gradient(135deg, rgba(59, 7, 100, 0.68), rgba(88, 28, 135, 0.54) 55%, rgba(126, 34, 206, 0.46) 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(46, 10, 82, 0.84), rgba(88, 28, 135, 0.68) 55%, rgba(126, 34, 206, 0.56) 100%);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
-  border: 1px solid rgba(216, 180, 254, 0.38);
+  border: 1px solid rgba(216, 180, 254, 0.42);
   border-radius: 26px;
-  padding: clamp(32px, 5.5vw, 64px) clamp(20px, 4vw, 48px);
+  padding: clamp(32px, 5vw, 60px) clamp(20px, 4vw, 48px);
   text-align: center;
   box-shadow:
-    0 24px 60px rgba(59, 7, 100, 0.48),
+    0 24px 60px rgba(59, 7, 100, 0.55),
     inset 0 1px 0 rgba(255, 255, 255, 0.16);
 }
 
 .opening-tag {
   display: block;
-  font-size: clamp(0.68rem, 1.05vw, 0.82rem);
+  width: 100%;
+  text-align: center;
+  font-size: clamp(0.7rem, 1.05vw, 0.84rem);
   letter-spacing: 1.6px;
   font-weight: 700;
   color: #f3e8ff;
-  text-shadow: 0 0 16px rgba(192, 132, 252, 0.65);
-  margin-bottom: 16px;
+  text-shadow: 0 0 18px rgba(192, 132, 252, 0.8);
+  margin-bottom: 14px;
 }
 
 .opening-lockup {
   position: relative;
   display: inline-block;
-  margin: 4px auto 18px;
-  padding-bottom: 10px;
+  margin: 4px auto 16px;
+  padding-bottom: 8px;
 }
 
 .opening-big-word {
   display: block;
-  font-size: clamp(3.6rem, 10.5vw, 8.2rem);
+  font-size: clamp(3.6rem, 10vw, 7.8rem);
   font-weight: 900;
   line-height: 0.92;
   letter-spacing: -0.03em;
-  background: linear-gradient(180deg, #ffffff 12%, #e9d5ff 56%, #c084fc 100%);
+  background: linear-gradient(180deg, #ffffff 10%, #e9d5ff 55%, #c084fc 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  filter: drop-shadow(0 0 24px rgba(192, 132, 252, 0.55));
+  filter: drop-shadow(0 0 26px rgba(192, 132, 252, 0.72));
   user-select: none;
 }
 
@@ -285,25 +291,25 @@ body {
   top: 56%;
   transform: translate(-48%, -40%) rotate(-6deg);
   font-family: "Great Vibes", cursive;
-  font-size: clamp(2.1rem, 5.2vw, 4.1rem);
+  font-size: clamp(2.1rem, 5vw, 4rem);
   font-weight: 400;
   line-height: 1;
   color: #fdf4ff;
   white-space: nowrap;
   text-shadow:
-    0 2px 14px rgba(24, 9, 48, 0.95),
-    0 0 26px rgba(216, 180, 254, 0.9),
-    0 0 42px rgba(168, 85, 247, 0.75);
+    0 2px 12px rgba(24, 9, 48, 0.95),
+    0 0 24px rgba(233, 213, 255, 0.95),
+    0 0 42px rgba(168, 85, 247, 0.85);
   pointer-events: none;
 }
 
 .opening-caption {
   color: #f3e8ff;
-  font-size: clamp(0.86rem, 1.25vw, 1rem);
+  font-size: clamp(0.86rem, 1.2vw, 1rem);
   font-weight: 500;
   max-width: 760px;
-  margin: 12px auto 20px;
-  text-shadow: 0 0 14px rgba(192, 132, 252, 0.35);
+  margin: 10px auto 18px;
+  text-shadow: 0 0 16px rgba(192, 132, 252, 0.45);
 }
 
 .opening-scroll-hint {
@@ -312,18 +318,17 @@ body {
   font-size: 0.82rem;
   font-weight: 700;
   color: #ffffff;
-  background: rgba(126, 34, 206, 0.55);
-  border: 1px solid rgba(216, 180, 254, 0.45);
+  background: rgba(126, 34, 206, 0.62);
+  border: 1px solid rgba(216, 180, 254, 0.5);
   padding: 9px 20px;
   border-radius: 999px;
-  box-shadow: 0 0 20px rgba(168, 85, 247, 0.38);
-  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 0 22px rgba(168, 85, 247, 0.45);
+  transition: transform 0.2s ease, background 0.2s ease;
 }
 
 .opening-scroll-hint:hover {
   transform: translateY(2px);
-  background: rgba(147, 51, 234, 0.75);
-  box-shadow: 0 0 26px rgba(192, 132, 252, 0.6);
+  background: rgba(147, 51, 234, 0.82);
 }
 
 /* SECOND VIEW (ON SCROLL): HERO SECTION */
