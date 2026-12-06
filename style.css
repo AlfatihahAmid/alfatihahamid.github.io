@@ -1181,6 +1181,59 @@ body {
 }
 
 /* ==========================================================================
+   SECTION 06C: SECTION E TRANSFERABLE SKILLS MATRIX & REFLECTION
+   ========================================================================== */
+.sec-e-table-card {
+  margin-bottom: clamp(18px, 2.6vw, 28px);
+  padding: clamp(20px, 2.8vw, 30px);
+}
+
+.sec-e-table {
+  min-width: 780px;
+}
+
+.sec-e-table td:first-child {
+  width: auto;
+  color: #ffffff;
+  background: rgba(168, 85, 247, 0.08);
+}
+
+.gap-pill {
+  display: inline-block;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+
+.gap-minor {
+  color: #e9d5ff;
+  background: rgba(139, 92, 246, 0.24);
+  border: 1px solid rgba(216, 180, 254, 0.38);
+}
+
+.gap-moderate {
+  color: #fef08a;
+  background: rgba(202, 138, 4, 0.22);
+  border: 1px solid rgba(250, 204, 21, 0.45);
+  box-shadow: 0 0 12px rgba(250, 204, 21, 0.2);
+}
+
+.gap-major {
+  color: #fbcfe8;
+  background: rgba(190, 24, 93, 0.28);
+  border: 1px solid rgba(244, 114, 182, 0.52);
+  box-shadow: 0 0 14px rgba(236, 72, 153, 0.28);
+}
+
+.sec-e-reflection {
+  width: 100%;
+  padding: clamp(22px, 3vw, 32px);
+}
+
+/* ==========================================================================
    SECTION 07: FOOTER & QUICK EDIT MODE
    ========================================================================== */
 .footer {
