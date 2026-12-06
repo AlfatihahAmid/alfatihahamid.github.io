@@ -11,7 +11,10 @@
 </head>
 <body>
   <div class="app-layout" id="appLayout">
-    <!-- TOP NAVIGATION BAR -->
+
+    <!-- =====================================================================
+         HTML SECTION 01: TOP NAVIGATION BAR
+         ===================================================================== -->
     <header class="topbar no-print">
       <div class="topbar-inner">
         <a href="#top" class="brand" id="brandHome">
@@ -30,10 +33,13 @@
 
         <div class="nav-wrap" id="navWrap">
           <ul class="nav-list">
-            <li><button class="nav-btn" data-target="sec-a">Overview</button></li>
-            <li><button class="nav-btn" data-target="sec-b">Career Exploration</button></li>
-            <li><button class="nav-btn active" data-target="sec-c">Selected Career</button></li>
-            <li><button class="nav-btn" data-target="sec-d">Career Plan</button></li>
+            <li><button class="nav-btn" type="button" data-target="sec-a">Overview</button></li>
+            <li><button class="nav-btn active" type="button" data-target="sec-b">Career Exploration</button></li>
+            <li><button class="nav-btn" type="button" data-target="sec-c">Selected Career</button></li>
+            <li><button class="nav-btn" type="button" data-target="sec-d">Future Prospects</button></li>
+            <li><button class="nav-btn" type="button" data-target="sec-e">Skills &amp; Gaps</button></li>
+            <li><button class="nav-btn" type="button" data-target="sec-f">Career Plan</button></li>
+            <li><button class="nav-btn" type="button" data-target="sec-g">Reflection</button></li>
           </ul>
 
           <div class="nav-actions">
@@ -44,7 +50,10 @@
       </div>
     </header>
 
-    <!-- FIRST VIEW: FULL-SCREEN OPENING PORTFOLIO BANNER -->
+
+    <!-- =====================================================================
+         HTML SECTION 02: FULL-SCREEN OPENING BANNER & ROAMING ICONS
+         ===================================================================== -->
     <section class="opening-banner" id="top">
       <div class="opening-bg-pattern"></div>
       <div class="opening-glow"></div>
@@ -66,7 +75,10 @@
       </div>
     </section>
 
-    <!-- SECOND VIEW (ON SCROLL): HERO STATEMENT + PROFILE PHOTO -->
+
+    <!-- =====================================================================
+         HTML SECTION 03: PROFILE HERO & FLOATING GLASS CARDS
+         ===================================================================== -->
     <section class="hero" id="profile-hero">
       <div class="hero-aurora"></div>
       <div class="container hero-grid">
@@ -80,8 +92,8 @@
           </p>
 
           <div class="hero-cta no-print">
-            <button class="btn btn-light-pill" data-jump="sec-c">Selected Career →</button>
-            <button class="btn btn-glass-pill" data-jump="sec-b">Career Exploration</button>
+            <button class="btn btn-light-pill" type="button" data-jump="sec-b">Explore Career Roles →</button>
+            <button class="btn btn-glass-pill" type="button" data-jump="sec-c">Selected Career</button>
           </div>
 
           <div class="status-pill no-print">
@@ -104,21 +116,18 @@
             </div>
           </div>
 
-          <!-- FLOATING GLASS CARD 1 -->
           <div class="float-card float-top-right">
             <span class="float-label">ACADEMIC TRACK</span>
             <strong>Software Development</strong>
             <p>UniSZA Kampus Besut</p>
           </div>
 
-          <!-- FLOATING GLASS CARD 2 -->
           <div class="float-card float-bottom-left">
             <span class="float-label">TARGET PATHWAY</span>
             <strong>Secure Software Dev</strong>
             <p>Web • API • Application Defense</p>
           </div>
 
-          <!-- FLOATING GLASS CARD 3 -->
           <div class="float-card float-bottom-right">
             <span class="float-label">FOCUS AREAS</span>
             <ul>
@@ -131,9 +140,15 @@
       </div>
     </section>
 
-    <!-- MAIN CONTENT SECTIONS -->
+
+    <!-- =====================================================================
+         HTML SECTION 04: MAIN CONTENT PANELS (ONE ACTIVE SECTION AT A TIME)
+         ===================================================================== -->
     <main class="container main-content">
-      <!-- SECTION A: OVERVIEW -->
+
+      <!-- -------------------------------------------------------------------
+           PANEL SEC-A: OVERVIEW
+           ------------------------------------------------------------------- -->
       <section class="section-panel" id="sec-a">
         <div class="glass-card">
           <div class="section-head">
@@ -169,15 +184,18 @@
         </div>
       </section>
 
-      <!-- SECTION B: CAREER EXPLORATION -->
-      <section class="section-panel" id="sec-b">
+
+      <!-- -------------------------------------------------------------------
+           PANEL SEC-B: CAREER EXPLORATION
+           ------------------------------------------------------------------- -->
+      <section class="section-panel active" id="sec-b">
         <div class="section-head">
           <span class="sec-badge">SECTION B</span>
           <h2>Career Exploration</h2>
           <p>Detailed breakdown of target cybersecurity career pathways, core competencies, and progression routes.</p>
         </div>
 
-        <!-- 1. SECURE SOFTWARE DEVELOPER -->
+        <!-- B.1 SECURE SOFTWARE DEVELOPER -->
         <article class="glass-card career-role-card">
           <div class="role-header">
             <span class="role-num">01</span>
@@ -272,7 +290,7 @@
           </div>
         </article>
 
-        <!-- 2. WEB APPLICATION SECURITY SPECIALIST -->
+        <!-- B.2 WEB APPLICATION SECURITY SPECIALIST -->
         <article class="glass-card career-role-card">
           <div class="role-header">
             <span class="role-num">02</span>
@@ -357,7 +375,7 @@
           </div>
         </article>
 
-        <!-- 3. APPLICATION SECURITY ENGINEER -->
+        <!-- B.3 APPLICATION SECURITY ENGINEER -->
         <article class="glass-card career-role-card">
           <div class="role-header">
             <span class="role-num">03</span>
@@ -443,15 +461,17 @@
         </article>
       </section>
 
-<!-- SECTION C: MY SELECTED CAREER AND ITS RELEVANCE TO NETWORK SECURITY -->
-      <section class="section-panel active" id="sec-c">
+
+      <!-- -------------------------------------------------------------------
+           PANEL SEC-C: MY SELECTED CAREER AND ITS RELEVANCE TO NETWORK SECURITY
+           ------------------------------------------------------------------- -->
+      <section class="section-panel" id="sec-c">
         <div class="section-head">
           <span class="sec-badge">SECTION C</span>
           <h2>My Selected Career and Its Relevance to Network Security</h2>
           <p><strong>Selected Career:</strong> Secure Software Developer</p>
         </div>
 
-        <!-- TOP ROW: 3 BOXES SIDE BY SIDE (01, 02, 03) -->
         <div class="sec-c-top-grid">
           <article class="glass-card sec-c-card">
             <div class="sec-c-card-head">
@@ -484,7 +504,6 @@
           </article>
         </div>
 
-        <!-- BOTTOM ROW: 2 BOXES (04, 05) -->
         <div class="sec-c-bottom-grid">
           <article class="glass-card sec-c-card">
             <div class="sec-c-card-head">
@@ -599,7 +618,6 @@
           </article>
         </div>
 
-        <!-- FULL-WIDTH CONCLUSION AT THE BOTTOM (NO NUMBER) -->
         <article class="glass-card sec-c-conclusion">
           <div class="sec-c-card-head">
             <h3>Conclusion</h3>
@@ -610,15 +628,17 @@
         </article>
       </section>
 
-<!-- SECTION D: FUTURE PROSPECTS AND EMERGING DEVELOPMENTS -->
-      <section class="section-panel active" id="sec-d">
+
+      <!-- -------------------------------------------------------------------
+           PANEL SEC-D: FUTURE PROSPECTS AND EMERGING DEVELOPMENTS
+           ------------------------------------------------------------------- -->
+      <section class="section-panel" id="sec-d">
         <div class="section-head">
           <span class="sec-badge">SECTION D</span>
           <h2>Future Prospects and Emerging Developments</h2>
           <p><strong>Selected Career:</strong> Secure Software Developer</p>
         </div>
 
-        <!-- 1. ARTIFICIAL INTELLIGENCE (AI) -->
         <article class="glass-card sec-d-block">
           <div class="sec-d-topic-header">
             <span class="step-num">01</span>
@@ -646,7 +666,6 @@
           </div>
         </article>
 
-        <!-- 2. CLOUD COMPUTING -->
         <article class="glass-card sec-d-block">
           <div class="sec-d-topic-header">
             <span class="step-num">02</span>
@@ -675,7 +694,6 @@
           </div>
         </article>
 
-        <!-- 3. INCREASING CYBER THREATS -->
         <article class="glass-card sec-d-block">
           <div class="sec-d-topic-header">
             <span class="step-num">03</span>
@@ -704,7 +722,6 @@
           </div>
         </article>
 
-        <!-- 4. CONCLUSION (FULL WIDTH, NO NUMBER) -->
         <article class="glass-card sec-d-conclusion">
           <div class="sec-c-card-head">
             <h3>Conclusion</h3>
@@ -715,8 +732,11 @@
         </article>
       </section>
 
-<!-- SECTION E: MY TRANSFERABLE SKILLS AND COMPETENCY GAPS -->
-      <section class="section-panel active" id="sec-e">
+
+      <!-- -------------------------------------------------------------------
+           PANEL SEC-E: MY TRANSFERABLE SKILLS AND COMPETENCY GAPS
+           ------------------------------------------------------------------- -->
+      <section class="section-panel" id="sec-e">
         <div class="section-head">
           <span class="sec-badge">SECTION E</span>
           <h2>My Transferable Skills and Competency Gaps</h2>
@@ -794,7 +814,6 @@
           </div>
         </article>
 
-        <!-- FULL-WIDTH REFLECTION BOX AT THE BOTTOM -->
         <article class="glass-card sec-e-reflection">
           <div class="sec-c-card-head">
             <h3>Reflection</h3>
@@ -804,9 +823,12 @@
           </p>
         </article>
       </section>
-      
-<!-- SECTION F: MY PERSONAL CAREER DEVELOPMENT PLAN -->
-      <section class="section-panel active" id="sec-f">
+
+
+      <!-- -------------------------------------------------------------------
+           PANEL SEC-F: MY PERSONAL CAREER DEVELOPMENT PLAN
+           ------------------------------------------------------------------- -->
+      <section class="section-panel" id="sec-f">
         <div class="section-head">
           <span class="sec-badge">SECTION F</span>
           <h2>My Personal Career Development Plan</h2>
@@ -879,7 +901,6 @@
           </div>
         </article>
 
-        <!-- FULL-WIDTH PERSONAL CAREER DEVELOPMENT REFLECTION BOX AT THE BOTTOM -->
         <article class="glass-card sec-f-reflection">
           <div class="sec-c-card-head">
             <h3>Personal Career Development Reflection</h3>
@@ -888,16 +909,96 @@
             This career development plan will help me prepare for a future career as a Secure Software Developer. I will focus on improving my programming, cybersecurity and secure software development skills through courses, practical projects and professional activities. By following this plan, I aim to gain the knowledge and experience needed to develop secure and reliable software applications.
           </p>
         </article>
-      </section>      
+      </section>
+
+
+      <!-- -------------------------------------------------------------------
+           PANEL SEC-G: PERSONAL REFLECTION
+           ------------------------------------------------------------------- -->
+      <section class="section-panel" id="sec-g">
+        <div class="section-head">
+          <span class="sec-badge">SECTION G</span>
+          <h2>Personal Reflection</h2>
+          <p>Key takeaways, shifting perspective on network security, existing strengths, and immediate next steps.</p>
+        </div>
+
+        <div class="sec-c-top-grid">
+          <article class="glass-card sec-c-card">
+            <div class="sec-c-card-head">
+              <span class="step-num">01</span>
+              <h3>What did you learn about your selected career?</h3>
+            </div>
+            <p class="sec-c-text">
+              I learned that a Secure Software Developer is responsible for developing software applications while ensuring their security. This career requires programming knowledge, secure coding practices and an understanding of cybersecurity to protect applications from potential threats.
+            </p>
+          </article>
+
+          <article class="glass-card sec-c-card">
+            <div class="sec-c-card-head">
+              <span class="step-num">02</span>
+              <h3>How has your understanding of network security changed?</h3>
+            </div>
+            <p class="sec-c-text">
+              Before this career exploration, I mainly understood network security as protecting computer networks from cyber threats. Now, I understand that network security is also important in software development, especially in protecting data, securing communication and preventing unauthorised access to applications.
+            </p>
+          </article>
+
+          <article class="glass-card sec-c-card">
+            <div class="sec-c-card-head">
+              <span class="step-num">03</span>
+              <h3>Which of your existing skills could help you enter this career?</h3>
+            </div>
+            <p class="sec-c-text">
+              My existing skills in HTML, CSS, PHP and MySQL provide a foundation for software development. My experience developing web systems and mobile applications, together with problem-solving, teamwork and communication skills, can also support my future career.
+            </p>
+          </article>
+        </div>
+
+        <div class="sec-c-bottom-grid">
+          <article class="glass-card sec-c-card">
+            <div class="sec-c-card-head">
+              <span class="step-num">04</span>
+              <h3>What is your most important competency gap?</h3>
+            </div>
+            <p class="sec-c-text">
+              My most important competency gap is my limited knowledge of cybersecurity, particularly secure coding, network security and vulnerability testing. I need to improve these skills to develop software applications that are secure and reliable.
+            </p>
+          </article>
+
+          <article class="glass-card sec-c-card">
+            <div class="sec-c-card-head">
+              <span class="step-num">05</span>
+              <h3>What is the first action you are personally committed to taking?</h3>
+            </div>
+            <p class="sec-c-text">
+              My first action is to improve my cybersecurity knowledge by completing an introductory cybersecurity course and learning secure coding practices. I will also practise applying these skills in my software development projects.
+            </p>
+          </article>
+        </div>
+
+        <article class="glass-card sec-c-conclusion">
+          <div class="sec-c-card-head">
+            <h3>Overall Reflection</h3>
+          </div>
+          <p class="sec-c-text">
+            Overall, this career exploration has helped me understand the responsibilities and skills required to become a Secure Software Developer. It has also increased my awareness of the importance of network security in software development. I am motivated to continue improving my technical and cybersecurity skills to achieve my career goal.
+          </p>
+        </article>
+      </section>
+
     </main>
 
-    <!-- FOOTER -->
+
+    <!-- =====================================================================
+         HTML SECTION 05: FOOTER
+         ===================================================================== -->
     <footer class="footer no-print">
       <div class="container footer-inner">
         <span>Alfatihah Amid • Security E-Portfolio</span>
         <span>Software Development &amp; Application Security</span>
       </div>
     </footer>
+
   </div>
 
   <script src="script.js"></script>

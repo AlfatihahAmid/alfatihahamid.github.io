@@ -1,3 +1,6 @@
+/* ==========================================================================
+   SCRIPT SECTION 01: DOM REFERENCES & STORAGE KEY
+   ========================================================================== */
 const navButtons = document.querySelectorAll(".nav-btn");
 const jumpButtons = document.querySelectorAll("[data-jump]");
 const panels = document.querySelectorAll(".section-panel");
@@ -11,16 +14,27 @@ const brandHome = document.getElementById("brandHome");
 
 const STORAGE_KEY = "alfatihah_eportfolio_edits_v1";
 
-function openSection(targetId, scrollToMain = false) {
-  if (!targetId) return;
 
+/* ==========================================================================
+   SCRIPT SECTION 02: SINGLE-SECTION NAVIGATION & MOBILE MENU
+   ========================================================================== */
+function syncNavButton(targetId) {
   navButtons.forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.target === targetId);
   });
+}
+
+function openSection(targetId, scrollToMain = false) {
+  if (!targetId) return;
+
+  const targetPanel = document.getElementById(targetId);
+  if (!targetPanel) return;
 
   panels.forEach((panel) => {
     panel.classList.toggle("active", panel.id === targetId);
   });
+
+  syncNavButton(targetId);
 
   if (navWrap && navWrap.classList.contains("open")) {
     navWrap.classList.remove("open");
@@ -65,17 +79,34 @@ if (menuToggle && navWrap) {
   });
 }
 
-// SAVE & RESTORE QUICK EDIT TEXT IN LOCALSTORAGE
+// Ensure initial active panel and active nav button stay in sync on load
+(function syncInitialActivePanel() {
+  const activePanel = document.querySelector(".section-panel.active");
+  if (activePanel && activePanel.id) {
+    syncNavButton(activePanel.id);
+  } else if (panels.length > 0) {
+    panels[0].classList.add("active");
+    syncNavButton(panels[0].id);
+  }
+})();
+
+
+/* ==========================================================================
+   SCRIPT SECTION 03: QUICK EDIT MODE & LOCALSTORAGE PERSISTENCE
+   ========================================================================== */
+const EDITABLE_SELECTOR = "h1, h2, h3, h4, p, li, td";
+
 function saveEdits() {
-  const editableTargets = document.querySelectorAll("h1, h2, h3, h4, p, li");
+  const editableTargets = document.querySelectorAll(EDITABLE_SELECTOR);
   const saved = [];
   editableTargets.forEach((el, index) => {
+    if (el.closest(".no-print")) return;
     saved.push({ idx: index, html: el.innerHTML });
   });
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
   } catch (_) {
-    // Ignore storage quota/privacy errors
+    // Ignore storage quota or private mode restrictions
   }
 }
 
@@ -84,14 +115,15 @@ function restoreEdits() {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return;
     const saved = JSON.parse(raw);
-    const editableTargets = document.querySelectorAll("h1, h2, h3, h4, p, li");
+    const editableTargets = document.querySelectorAll(EDITABLE_SELECTOR);
     saved.forEach((item) => {
-      if (editableTargets[item.idx] && typeof item.html === "string") {
-        editableTargets[item.idx].innerHTML = item.html;
+      const target = editableTargets[item.idx];
+      if (target && !target.closest(".no-print") && typeof item.html === "string") {
+        target.innerHTML = item.html;
       }
     });
   } catch (_) {
-    // Ignore invalid stored data
+    // Ignore malformed localStorage data
   }
 }
 
@@ -101,9 +133,10 @@ let isEditing = false;
 if (toggleEditBtn) {
   toggleEditBtn.addEventListener("click", () => {
     isEditing = !isEditing;
-    const editableTargets = document.querySelectorAll("h1, h2, h3, h4, p, li");
+    const editableTargets = document.querySelectorAll(EDITABLE_SELECTOR);
 
     editableTargets.forEach((el) => {
+      if (el.closest(".no-print")) return;
       el.setAttribute("contenteditable", isEditing ? "true" : "false");
       if (isEditing) {
         el.addEventListener("input", saveEdits);
@@ -135,7 +168,10 @@ if (printBtn) {
   });
 }
 
-// SMOOTH SCROLL FOR MOUSE SCROLL BUTTON
+
+/* ==========================================================================
+   SCRIPT SECTION 04: SMOOTH SCROLL FOR OPENING MOUSE BUTTON
+   ========================================================================== */
 const scrollMouseBtn = document.querySelector(".scroll-mouse-btn");
 if (scrollMouseBtn) {
   scrollMouseBtn.addEventListener("click", (e) => {
@@ -150,17 +186,22 @@ if (scrollMouseBtn) {
   });
 }
 
-// FREE-ROAMING BACKGROUND SECURITY ICONS IN OPENING BANNER
+
+/* ==========================================================================
+   SCRIPT SECTION 05: FREE-ROAMING BACKGROUND SECURITY ICONS
+   ========================================================================== */
 (function initRoamingSecurityIcons() {
   const container = document.getElementById("bgSecIcons");
   if (!container) return;
 
   const iconTemplates = [
+    // 1. Padlock
     `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
       <rect x="5" y="11" width="14" height="10" rx="2.5" />
       <path d="M8 11V7a4 4 0 0 1 8 0v4" />
       <circle cx="12" cy="16" r="1.3" />
     </svg>`,
+    // 2. Password Lock
     `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
       <path d="M9 10V7a3 3 0 0 1 6 0v3" />
       <rect x="4" y="10" width="16" height="9" rx="2" />
@@ -168,20 +209,24 @@ if (scrollMouseBtn) {
       <circle cx="12" cy="14.5" r="1" fill="currentColor" />
       <circle cx="15.5" cy="14.5" r="1" fill="currentColor" />
     </svg>`,
+    // 3. Shield Check
     `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
       <path d="M12 2.5L4.5 6v6.2c0 5.1 3.2 9.7 7.5 11.3 4.3-1.6 7.5-6.2 7.5-11.3V6L12 2.5z" />
       <path d="M8.8 12.2l2.2 2.2 4.3-4.5" />
     </svg>`,
+    // 4. Security Key
     `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
       <circle cx="8" cy="14" r="4" />
       <path d="M11.5 11.5L20 3" />
       <path d="M17 6l2.5 2.5" />
       <path d="M14.5 8.5L17 11" />
     </svg>`,
+    // 5. Network Security Node
     `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
       <circle cx="12" cy="12" r="3" />
       <path d="M12 3v6M12 15v6M3 12h6M15 12h6" />
     </svg>`,
+    // 6. Shield Lock
     `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
       <path d="M12 2.5L4.5 6v6.2c0 5.1 3.2 9.7 7.5 11.3 4.3-1.6 7.5-6.2 7.5-11.3V6L12 2.5z" />
       <rect x="9.5" y="11" width="5" height="4.5" rx="1" />
@@ -192,20 +237,26 @@ if (scrollMouseBtn) {
   const totalIcons = 16;
   const items = [];
 
+  function getBounds() {
+    const rect = container.getBoundingClientRect();
+    const iconSize = items.length > 0 ? items[0].el.getBoundingClientRect().width || 36 : 36;
+    return {
+      maxW: Math.max(rect.width - iconSize - 4, 120),
+      maxH: Math.max(rect.height - iconSize - 4, 120)
+    };
+  }
+
   for (let i = 0; i < totalIcons; i++) {
     const el = document.createElement("span");
     el.className = "bg-sec-icon";
     el.innerHTML = iconTemplates[i % iconTemplates.length];
     container.appendChild(el);
 
-    const rect = container.getBoundingClientRect();
-    const maxW = Math.max(rect.width - 42, 240);
-    const maxH = Math.max(rect.height - 42, 240);
-
+    const bounds = getBounds();
     items.push({
       el,
-      x: Math.random() * maxW,
-      y: Math.random() * maxH,
+      x: Math.random() * bounds.maxW,
+      y: Math.random() * bounds.maxH,
       vx: (Math.random() * 0.75 + 0.35) * (Math.random() < 0.5 ? -1 : 1),
       vy: (Math.random() * 0.75 + 0.35) * (Math.random() < 0.5 ? -1 : 1),
       rot: (Math.random() - 0.5) * 24,
@@ -214,9 +265,7 @@ if (scrollMouseBtn) {
   }
 
   function animate() {
-    const rect = container.getBoundingClientRect();
-    const maxW = Math.max(rect.width - 40, 200);
-    const maxH = Math.max(rect.height - 40, 200);
+    const { maxW, maxH } = getBounds();
 
     for (const item of items) {
       item.x += item.vx;
