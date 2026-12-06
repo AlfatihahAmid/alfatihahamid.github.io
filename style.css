@@ -948,23 +948,19 @@ body {
   }
 }
 
-
-/* ==========================================================================
-   SECTION 06: NEW SECTIONS TEMPLATE (COPY & RENAME FOR FUTURE SECTIONS)
-   ========================================================================== */
 /* ==========================================================================
    SECTION 06: SECTION C LAYOUT (2 TOP, 3 BOTTOM, FULL CONCLUSION)
    ========================================================================== */
 .sec-c-top-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(16px, 2.4vw, 24px);
   margin-bottom: clamp(16px, 2.4vw, 24px);
 }
 
 .sec-c-bottom-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(16px, 2.4vw, 24px);
   margin-bottom: clamp(16px, 2.4vw, 24px);
 }
