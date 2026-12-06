@@ -3,23 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CSA30203 E-Portfolio | Siti Noor Alfatihah</title>
+  <title>Portfolio — Alfatihah Amid | Security E-Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div id="appLayout">
+  <div class="app-layout" id="appLayout">
     <!-- TOP NAVIGATION BAR -->
-    <header class="topbar">
+    <header class="topbar no-print">
       <div class="topbar-inner">
         <a href="#top" class="brand" id="brandHome">
-          <span class="brand-mark">SA</span>
-          <div class="brand-text">
-            <span class="brand-title">ALFATIHAH</span>
-            <span class="brand-sub">CSA30203 E-PORTFOLIO</span>
-          </div>
+          <span class="brand-mark">AA</span>
+          <span class="brand-text">
+            <span class="brand-title">ALFATIHAH AMID</span>
+            <span class="brand-sub">SECURITY E-PORTFOLIO</span>
+          </span>
         </a>
 
         <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
@@ -28,27 +28,23 @@
           <span></span>
         </button>
 
-        <nav class="nav-wrap" id="navWrap">
-          <ul class="nav-list" id="navList">
-            <li><button class="nav-btn active" data-target="sec-a">a) Academic</button></li>
-            <li><button class="nav-btn" data-target="sec-b">b) Careers</button></li>
-            <li><button class="nav-btn" data-target="sec-c">c) Selected Role</button></li>
-            <li><button class="nav-btn" data-target="sec-d">d) Future Trends</button></li>
-            <li><button class="nav-btn" data-target="sec-e">e) Skills &amp; Gaps</button></li>
-            <li><button class="nav-btn" data-target="sec-f">f) Dev Plan</button></li>
-            <li><button class="nav-btn" data-target="sec-g">g) Reflection</button></li>
-            <li><button class="nav-btn" data-target="sec-h">h) Evidence</button></li>
+        <div class="nav-wrap" id="navWrap">
+          <ul class="nav-list">
+            <li><button class="nav-btn" data-target="sec-a">Overview</button></li>
+            <li><button class="nav-btn active" data-target="sec-b">Career Exploration</button></li>
+            <li><button class="nav-btn" data-target="sec-c">Pathway Comparison</button></li>
+            <li><button class="nav-btn" data-target="sec-d">Career Plan</button></li>
           </ul>
 
-          <div class="nav-actions no-print">
-            <button class="btn btn-glass" id="toggleEditBtn">Quick Edit</button>
-            <button class="btn btn-glow" id="printBtn">Export PDF</button>
+          <div class="nav-actions">
+            <button class="btn btn-glass" id="toggleEditBtn" type="button">Quick Edit</button>
+            <button class="btn btn-glow" id="printBtn" type="button">Print / PDF</button>
           </div>
-        </nav>
+        </div>
       </div>
     </header>
 
-<!-- FIRST VIEW: FULL-SCREEN OPENING PORTFOLIO BANNER -->
+    <!-- FIRST VIEW: FULL-SCREEN OPENING PORTFOLIO BANNER -->
     <section class="opening-banner" id="top">
       <div class="opening-bg-pattern"></div>
       <div class="opening-glow"></div>
@@ -70,7 +66,7 @@
       </div>
     </section>
 
-<!-- SECOND VIEW (ON SCROLL): HERO STATEMENT + PROFILE PHOTO -->
+    <!-- SECOND VIEW (ON SCROLL): HERO STATEMENT + PROFILE PHOTO -->
     <section class="hero" id="profile-hero">
       <div class="hero-aurora"></div>
       <div class="container hero-grid">
@@ -84,8 +80,8 @@
           </p>
 
           <div class="hero-cta no-print">
-            <button class="btn btn-light-pill" data-jump="sec-c">Explore Career Focus →</button>
-            <button class="btn btn-glass-pill" data-jump="sec-b">Compare Pathways</button>
+            <button class="btn btn-light-pill" data-jump="sec-b">Explore Career Roles →</button>
+            <button class="btn btn-glass-pill" data-jump="sec-c">Compare Pathways</button>
           </div>
 
           <div class="status-pill no-print">
@@ -103,7 +99,7 @@
               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
             />
             <div class="photo-fallback" style="display: none;">
-              <span>SA</span>
+              <span>AA</span>
               <small>Place photo at images/profile.jpg</small>
             </div>
           </div>
@@ -119,7 +115,7 @@
           <div class="float-card float-bottom-left">
             <span class="float-label">TARGET PATHWAY</span>
             <strong>Secure Software Dev</strong>
-            <p>Web • API • Network Defense</p>
+            <p>Web • API • Application Defense</p>
           </div>
 
           <!-- FLOATING GLASS CARD 3 -->
@@ -127,490 +123,404 @@
             <span class="float-label">FOCUS AREAS</span>
             <ul>
               <li>• Secure Coding</li>
-              <li>• HTTPS &amp; Auth</li>
-              <li>• Web &amp; System Testing</li>
+              <li>• Web &amp; App Security</li>
+              <li>• Vulnerability Testing</li>
             </ul>
           </div>
         </div>
       </div>
     </section>
-    
-    <!-- MAIN PORTFOLIO SECTIONS -->
+
+    <!-- MAIN CONTENT SECTIONS -->
     <main class="container main-content">
-      <!-- SECTION A -->
-      <section id="sec-a" class="section-panel active">
+      <!-- SECTION A: OVERVIEW -->
+      <section class="section-panel" id="sec-a">
         <div class="glass-card">
           <div class="section-head">
-            <span class="sec-kicker">SECTION A • PROFILE &amp; DIRECTION</span>
-            <h2>a) My Academic Background, Interests and Career Direction</h2>
-            <p class="muted">
-              Professional introduction, current academic standing, computing interests, existing skills, preferred work style, and initial career direction.
-            </p>
+            <span class="sec-kicker">SECTION A</span>
+            <h2>Portfolio Overview</h2>
+            <p>Academic foundation, technical interests, and cybersecurity career direction.</p>
           </div>
-
-          <h3>Professional Introduction &amp; Current Academic Background</h3>
-          <p>
-            I am an undergraduate student pursuing a Bachelor of Computer Science in Software Development at the Faculty of Informatics and Computing, Universiti Sultan Zainal Abidin (UniSZA), Kampus Besut. Through coursework, software engineering projects, and practical system development, I have built a foundation in designing, developing, and testing applications while growing my awareness of how network and application security protect digital systems.
-          </p>
-
           <div class="grid-2">
             <div class="sub-glass">
-              <h4>Computing Areas of Interest</h4>
+              <span class="step-num">01</span>
+              <h4>Academic &amp; Technical Focus</h4>
               <ul class="clean-list">
-                <li><strong>Web &amp; Mobile Application Development:</strong> Building practical, user-focused applications and dashboards.</li>
-                <li><strong>Secure Software &amp; Application Security:</strong> Protecting data exchange, authentication, and backend endpoints.</li>
-                <li><strong>Applied Data &amp; System Reliability:</strong> Working with structured data, workflows, and testing quality.</li>
+                <li>Bachelor of Computer Science (Software Development) with Honours, UniSZA (Semester 5).</li>
+                <li>Strong interest in full-stack/web &amp; mobile software engineering and application security.</li>
+                <li>Focused on writing clean, tested, and resilient code from early development stages.</li>
               </ul>
             </div>
-
             <div class="sub-glass">
-              <h4>Type of Work That Interests Me</h4>
+              <span class="step-num">02</span>
+              <h4>Target Roles Explored</h4>
               <ul class="clean-list">
-                <li>Developing end-to-end features with clean UI/UX and reliable data handling.</li>
-                <li>Collaborating in structured teams using clear workflows, version control, and testing.</li>
-                <li>Solving real-world problems where usability and security work together.</li>
-              </ul>
-            </div>
-          </div>
-
-          <h3>Existing Technical &amp; Personal Skills</h3>
-          <div class="grid-2">
-            <div class="sub-glass">
-              <h4>Technical Skills</h4>
-              <ul class="clean-list">
-                <li><strong>Web &amp; Application Development:</strong> HTML, CSS, JavaScript, PHP, CodeIgniter 4, Bootstrap, Flutter/Dart.</li>
-                <li><strong>Database &amp; Tools:</strong> MySQL, Git/GitHub, Figma, Canva, basic Linux/networking concepts.</li>
-                <li><strong>System &amp; Testing Basics:</strong> System flowcharts, data flow diagrams, and functional/manual testing.</li>
+                <li>Secure Software Developer</li>
+                <li>Web Application Security Specialist</li>
+                <li>Application Security Engineer</li>
               </ul>
               <div class="tag-row">
-                <span class="tag">PHP / CodeIgniter</span>
-                <span class="tag">Flutter / Dart</span>
-                <span class="tag">MySQL</span>
-                <span class="tag">Git &amp; GitHub</span>
-                <span class="tag">Figma</span>
+                <span class="tag">Secure Coding</span>
+                <span class="tag">Web Security</span>
+                <span class="tag">AppSec</span>
               </div>
             </div>
-
-            <div class="sub-glass">
-              <h4>Personal / Transferable Skills</h4>
-              <ul class="clean-list">
-                <li><strong>Problem Solving &amp; Adaptability:</strong> Adjusting to new tools, requirements, and debugging challenges.</li>
-                <li><strong>Teamwork &amp; Coordination:</strong> Working with peers on group assignments, proposals, and presentations.</li>
-                <li><strong>Communication &amp; Work Ethic:</strong> Documenting workflows clearly and managing tasks across deadlines.</li>
-              </ul>
-            </div>
           </div>
-
-          <h3>Initial Career Aspiration</h3>
-          <p>
-            My initial career aspiration is to begin in <strong>Software / Web / Mobile Application Development</strong> and grow toward a role such as a <strong>Secure Software Developer</strong> or <strong>Web Application Security Specialist</strong>, where I can build functional systems while actively applying network and application security practices.
-          </p>
         </div>
       </section>
 
-<!-- SECTION B: CAREER EXPLORATION -->
-    <section class="section-panel active" id="sec-b">
-      <div class="section-head">
-        <span class="sec-badge">SECTION B</span>
-        <h2>Career Exploration</h2>
-        <p>Detailed breakdown of target cybersecurity career pathways, core competencies, and progression routes.</p>
-      </div>
-
-      <!-- 1. SECURE SOFTWARE DEVELOPER -->
-      <article class="glass-card career-role-card">
-        <div class="role-header">
-          <span class="role-num">01</span>
-          <div>
-            <h3>Secure Software Developer</h3>
-            <p class="role-subtitle">Building resilient applications from the ground up with security embedded in every stage.</p>
-          </div>
+      <!-- SECTION B: CAREER EXPLORATION -->
+      <section class="section-panel active" id="sec-b">
+        <div class="section-head">
+          <span class="sec-badge">SECTION B</span>
+          <h2>Career Exploration</h2>
+          <p>Detailed breakdown of target cybersecurity career pathways, core competencies, and progression routes.</p>
         </div>
 
-        <div class="career-table-wrap">
-          <table class="career-spec-table">
-            <thead>
-              <tr>
-                <th>Category</th>
-                <th>Description</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Job Title</strong></td>
-                <td>Secure Software Developer</td>
-              </tr>
-              <tr>
-                <td><strong>Main Responsibilities</strong></td>
-                <td>Develop secure software, apply secure coding practices, identify vulnerabilities and fix security issues.</td>
-              </tr>
-              <tr>
-                <td><strong>Technical Skills</strong></td>
-                <td>Java, Python, PHP, MySQL, Git and secure coding.</td>
-              </tr>
-              <tr>
-                <td><strong>Personal/Professional Skills</strong></td>
-                <td>Problem-solving, teamwork, communication, creativity and attention to detail.</td>
-              </tr>
-              <tr>
-                <td><strong>Qualifications/Certifications</strong></td>
-                <td>Bachelor's Degree in Computer Science or Software Engineering. Certifications such as CSSLP or CompTIA Security+ can be beneficial.</td>
-              </tr>
-              <tr>
-                <td><strong>Possible Industries</strong></td>
-                <td>Software companies, banking, healthcare, government and IT companies.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div class="progression-box">
-          <h4 class="progression-title">Career Progression</h4>
-          <div class="progression-track">
-            <div class="prog-step">Junior Software Developer</div>
-            <span class="prog-arrow" aria-hidden="true">➜</span>
-            <div class="prog-step">Secure Software Developer</div>
-            <span class="prog-arrow" aria-hidden="true">➜</span>
-            <div class="prog-step">Senior Developer</div>
-            <span class="prog-arrow" aria-hidden="true">➜</span>
-            <div class="prog-step">Software Security Engineer</div>
-            <span class="prog-arrow" aria-hidden="true">➜</span>
-            <div class="prog-step">Security Architect</div>
-          </div>
-        </div>
-      </article>
-
-      <!-- 2. WEB APPLICATION SECURITY SPECIALIST -->
-      <article class="glass-card career-role-card">
-        <div class="role-header">
-          <span class="role-num">02</span>
-          <div>
-            <h3>Web Application Security Specialist</h3>
-            <p class="role-subtitle">Identifying web weaknesses, mitigating attacks, and safeguarding sensitive user data.</p>
-          </div>
-        </div>
-
-        <div class="career-table-wrap">
-          <table class="career-spec-table">
-            <thead>
-              <tr>
-                <th>Category</th>
-                <th>Description</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Job Title</strong></td>
-                <td>Web Application Security Specialist</td>
-              </tr>
-              <tr>
-                <td><strong>Main Responsibilities</strong></td>
-                <td>Test web applications, identify security vulnerabilities, prevent cyberattacks and protect user information.</td>
-              </tr>
-              <tr>
-                <td><strong>Technical Skills</strong></td>
-                <td>HTML, CSS, JavaScript, PHP, SQL, Burp Suite, OWASP ZAP and web security.</td>
-              </tr>
-              <tr>
-                <td><strong>Personal/Professional Skills</strong></td>
-                <td>Analytical thinking, problem-solving, communication, teamwork and attention to detail.</td>
-              </tr>
-              <tr>
-                <td><strong>Qualifications/Certifications</strong></td>
-                <td>Bachelor's Degree in Computer Science or IT. Certifications such as CompTIA Security+ or eWPT can be beneficial.</td>
-              </tr>
-              <tr>
-                <td><strong>Possible Industries</strong></td>
-                <td>Software companies, banking, e-commerce, government and cybersecurity firms.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div class="progression-box">
-          <h4 class="progression-title">Career Progression</h4>
-          <div class="progression-track">
-            <div class="prog-step">Junior Security Tester</div>
-            <span class="prog-arrow" aria-hidden="true">➜</span>
-            <div class="prog-step">Web Application Security Specialist</div>
-            <span class="prog-arrow" aria-hidden="true">➜</span>
-            <div class="prog-step">Senior Security Specialist</div>
-            <span class="prog-arrow" aria-hidden="true">➜</span>
-            <div class="prog-step">Application Security Engineer</div>
-          </div>
-        </div>
-      </article>
-
-      <!-- 3. APPLICATION SECURITY ENGINEER -->
-      <article class="glass-card career-role-card">
-        <div class="role-header">
-          <span class="role-num">03</span>
-          <div>
-            <h3>Application Security Engineer</h3>
-            <p class="role-subtitle">Designing defensive controls, reviewing code, and strengthening application posture across teams.</p>
-          </div>
-        </div>
-
-        <div class="career-table-wrap">
-          <table class="career-spec-table">
-            <thead>
-              <tr>
-                <th>Category</th>
-                <th>Description</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Job Title</strong></td>
-                <td>Application Security Engineer</td>
-              </tr>
-              <tr>
-                <td><strong>Main Responsibilities</strong></td>
-                <td>Design security measures, perform code reviews, identify application vulnerabilities and improve software security.</td>
-              </tr>
-              <tr>
-                <td><strong>Technical Skills</strong></td>
-                <td>Programming, Python, Java, SQL, secure coding, vulnerability assessment and security testing tools.</td>
-              </tr>
-              <tr>
-                <td><strong>Personal/Professional Skills</strong></td>
-                <td>Critical thinking, problem-solving, teamwork, communication and analytical skills.</td>
-              </tr>
-              <tr>
-                <td><strong>Qualifications/Certifications</strong></td>
-                <td>Bachelor's Degree in Computer Science or Software Engineering. Certifications such as CSSLP or CompTIA Security+ can be beneficial.</td>
-              </tr>
-              <tr>
-                <td><strong>Possible Industries</strong></td>
-                <td>Software companies, financial institutions, healthcare, government and technology companies.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div class="progression-box">
-          <h4 class="progression-title">Career Progression</h4>
-          <div class="progression-track">
-            <div class="prog-step">Junior Developer/Security Analyst</div>
-            <span class="prog-arrow" aria-hidden="true">➜</span>
-            <div class="prog-step">Application Security Engineer</div>
-            <span class="prog-arrow" aria-hidden="true">➜</span>
-            <div class="prog-step">Senior Application Security Engineer</div>
-            <span class="prog-arrow" aria-hidden="true">➜</span>
-            <div class="prog-step">Security Architect</div>
-          </div>
-        </div>
-      </article>
-    </section>
-
-      <!-- SECTION C -->
-      <section id="sec-c" class="section-panel">
-        <div class="glass-card">
-          <div class="section-head">
-            <span class="sec-kicker">SECTION C • SELECTED CAREER</span>
-            <h2>c) My Selected Career and Its Relevance to Network Security</h2>
-            <p class="muted">
-              <strong>Selected Career:</strong> Secure Software Developer
-            </p>
-          </div>
-
-          <div class="career-top">
+        <!-- 1. SECURE SOFTWARE DEVELOPER -->
+        <article class="glass-card career-role-card">
+          <div class="role-header">
+            <span class="role-num">01</span>
             <div>
-              <span class="step-num">SELECTED ROLE</span>
-              <h4>Secure Software Developer</h4>
-              <p class="muted">Bridging software development with network and application security controls.</p>
-            </div>
-            <div class="career-thumb">
-              <img
-                src="images/career-secdev.jpg"
-                alt="Secure Software Developer"
-                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-              />
-              <div class="thumb-fallback" style="display: none;">
-                <span>DEV</span>
-                <small>images/career-secdev.jpg</small>
-              </div>
+              <h3>Secure Software Developer</h3>
+              <p class="role-subtitle">Building resilient applications from the ground up with security embedded in every stage.</p>
             </div>
           </div>
 
+          <div class="career-table-wrap">
+            <table class="career-spec-table">
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Job Title</strong></td>
+                  <td>Secure Software Developer</td>
+                </tr>
+                <tr>
+                  <td><strong>Main Responsibilities</strong></td>
+                  <td>Develop secure software, apply secure coding practices, identify vulnerabilities and fix security issues.</td>
+                </tr>
+                <tr>
+                  <td><strong>Technical Skills</strong></td>
+                  <td>Java, Python, PHP, MySQL, Git and secure coding.</td>
+                </tr>
+                <tr>
+                  <td><strong>Personal/Professional Skills</strong></td>
+                  <td>Problem-solving, teamwork, communication, creativity and attention to detail.</td>
+                </tr>
+                <tr>
+                  <td><strong>Qualifications/Certifications</strong></td>
+                  <td>Bachelor's Degree in Computer Science or Software Engineering. Certifications such as CSSLP or CompTIA Security+ can be beneficial.</td>
+                </tr>
+                <tr>
+                  <td><strong>Possible Industries</strong></td>
+                  <td>Software companies, banking, healthcare, government and IT companies.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="progression-box">
+            <h4 class="progression-title">Career Progression</h4>
+            <div class="progression-track">
+              <div class="prog-step">Junior Software Developer</div>
+              <span class="prog-arrow" aria-hidden="true">
+                <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#58287d" />
+                  <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#4f2272" />
+                  <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#451c66" />
+                  <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#d8a8ff" />
+                  <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#e6c4ff" />
+                </svg>
+              </span>
+              <div class="prog-step">Secure Software Developer</div>
+              <span class="prog-arrow" aria-hidden="true">
+                <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#58287d" />
+                  <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#4f2272" />
+                  <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#451c66" />
+                  <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#d8a8ff" />
+                  <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#e6c4ff" />
+                </svg>
+              </span>
+              <div class="prog-step">Senior Developer</div>
+              <span class="prog-arrow" aria-hidden="true">
+                <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#58287d" />
+                  <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#4f2272" />
+                  <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#451c66" />
+                  <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#d8a8ff" />
+                  <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#e6c4ff" />
+                </svg>
+              </span>
+              <div class="prog-step">Software Security Engineer</div>
+              <span class="prog-arrow" aria-hidden="true">
+                <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#58287d" />
+                  <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#4f2272" />
+                  <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#451c66" />
+                  <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#d8a8ff" />
+                  <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#e6c4ff" />
+                </svg>
+              </span>
+              <div class="prog-step">Security Architect</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. WEB APPLICATION SECURITY SPECIALIST -->
+        <article class="glass-card career-role-card">
+          <div class="role-header">
+            <span class="role-num">02</span>
+            <div>
+              <h3>Web Application Security Specialist</h3>
+              <p class="role-subtitle">Identifying web weaknesses, mitigating attacks, and safeguarding sensitive user data.</p>
+            </div>
+          </div>
+
+          <div class="career-table-wrap">
+            <table class="career-spec-table">
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Job Title</strong></td>
+                  <td>Web Application Security Specialist</td>
+                </tr>
+                <tr>
+                  <td><strong>Main Responsibilities</strong></td>
+                  <td>Test web applications, identify security vulnerabilities, prevent cyberattacks and protect user information.</td>
+                </tr>
+                <tr>
+                  <td><strong>Technical Skills</strong></td>
+                  <td>HTML, CSS, JavaScript, PHP, SQL, Burp Suite, OWASP ZAP and web security.</td>
+                </tr>
+                <tr>
+                  <td><strong>Personal/Professional Skills</strong></td>
+                  <td>Analytical thinking, problem-solving, communication, teamwork and attention to detail.</td>
+                </tr>
+                <tr>
+                  <td><strong>Qualifications/Certifications</strong></td>
+                  <td>Bachelor's Degree in Computer Science or IT. Certifications such as CompTIA Security+ or eWPT can be beneficial.</td>
+                </tr>
+                <tr>
+                  <td><strong>Possible Industries</strong></td>
+                  <td>Software companies, banking, e-commerce, government and cybersecurity firms.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="progression-box">
+            <h4 class="progression-title">Career Progression</h4>
+            <div class="progression-track">
+              <div class="prog-step">Junior Security Tester</div>
+              <span class="prog-arrow" aria-hidden="true">
+                <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#58287d" />
+                  <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#4f2272" />
+                  <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#451c66" />
+                  <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#d8a8ff" />
+                  <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#e6c4ff" />
+                </svg>
+              </span>
+              <div class="prog-step">Web Application Security Specialist</div>
+              <span class="prog-arrow" aria-hidden="true">
+                <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#58287d" />
+                  <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#4f2272" />
+                  <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#451c66" />
+                  <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#d8a8ff" />
+                  <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#e6c4ff" />
+                </svg>
+              </span>
+              <div class="prog-step">Senior Security Specialist</div>
+              <span class="prog-arrow" aria-hidden="true">
+                <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#58287d" />
+                  <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#4f2272" />
+                  <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#451c66" />
+                  <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#d8a8ff" />
+                  <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#e6c4ff" />
+                </svg>
+              </span>
+              <div class="prog-step">Application Security Engineer</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. APPLICATION SECURITY ENGINEER -->
+        <article class="glass-card career-role-card">
+          <div class="role-header">
+            <span class="role-num">03</span>
+            <div>
+              <h3>Application Security Engineer</h3>
+              <p class="role-subtitle">Designing defensive controls, reviewing code, and strengthening application posture across teams.</p>
+            </div>
+          </div>
+
+          <div class="career-table-wrap">
+            <table class="career-spec-table">
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Job Title</strong></td>
+                  <td>Application Security Engineer</td>
+                </tr>
+                <tr>
+                  <td><strong>Main Responsibilities</strong></td>
+                  <td>Design security measures, perform code reviews, identify application vulnerabilities and improve software security.</td>
+                </tr>
+                <tr>
+                  <td><strong>Technical Skills</strong></td>
+                  <td>Programming, Python, Java, SQL, secure coding, vulnerability assessment and security testing tools.</td>
+                </tr>
+                <tr>
+                  <td><strong>Personal/Professional Skills</strong></td>
+                  <td>Critical thinking, problem-solving, teamwork, communication and analytical skills.</td>
+                </tr>
+                <tr>
+                  <td><strong>Qualifications/Certifications</strong></td>
+                  <td>Bachelor's Degree in Computer Science or Software Engineering. Certifications such as CSSLP or CompTIA Security+ can be beneficial.</td>
+                </tr>
+                <tr>
+                  <td><strong>Possible Industries</strong></td>
+                  <td>Software companies, financial institutions, healthcare, government and technology companies.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="progression-box">
+            <h4 class="progression-title">Career Progression</h4>
+            <div class="progression-track">
+              <div class="prog-step">Junior Developer/Security Analyst</div>
+              <span class="prog-arrow" aria-hidden="true">
+                <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#58287d" />
+                  <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#4f2272" />
+                  <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#451c66" />
+                  <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#d8a8ff" />
+                  <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#e6c4ff" />
+                </svg>
+              </span>
+              <div class="prog-step">Application Security Engineer</div>
+              <span class="prog-arrow" aria-hidden="true">
+                <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#58287d" />
+                  <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#4f2272" />
+                  <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#451c66" />
+                  <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#d8a8ff" />
+                  <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#e6c4ff" />
+                </svg>
+              </span>
+              <div class="prog-step">Senior Application Security Engineer</div>
+              <span class="prog-arrow" aria-hidden="true">
+                <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#58287d" />
+                  <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#4f2272" />
+                  <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#451c66" />
+                  <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#d8a8ff" />
+                  <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#e6c4ff" />
+                </svg>
+              </span>
+              <div class="prog-step">Security Architect</div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- SECTION C: PATHWAY COMPARISON -->
+      <section class="section-panel" id="sec-c">
+        <div class="glass-card">
+          <div class="section-head">
+            <span class="sec-kicker">SECTION C</span>
+            <h2>Pathway Comparison</h2>
+            <p>Side-by-side comparison across Secure Software Developer, Web Application Security Specialist, and Application Security Engineer.</p>
+          </div>
+          <div class="table-wrap">
+            <table class="criteria-table">
+              <thead>
+                <tr>
+                  <th>Aspect</th>
+                  <th>Secure Software Developer</th>
+                  <th>Web App Security Specialist</th>
+                  <th>Application Security Engineer</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Primary Focus</strong></td>
+                  <td>Secure coding &amp; software build</td>
+                  <td>Web testing &amp; vulnerability discovery</td>
+                  <td>Security design, code review &amp; defense</td>
+                </tr>
+                <tr>
+                  <td><strong>Core Tools &amp; Stack</strong></td>
+                  <td>Java, Python, PHP, MySQL, Git</td>
+                  <td>HTML, CSS, JS, PHP, SQL, Burp Suite, OWASP ZAP</td>
+                  <td>Python, Java, SQL, secure coding &amp; testing tools</td>
+                </tr>
+                <tr>
+                  <td><strong>Helpful Certifications</strong></td>
+                  <td>CSSLP, CompTIA Security+</td>
+                  <td>CompTIA Security+, eWPT</td>
+                  <td>CSSLP, CompTIA Security+</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION D: CAREER PLAN -->
+      <section class="section-panel" id="sec-d">
+        <div class="glass-card">
+          <div class="section-head">
+            <span class="sec-kicker">SECTION D</span>
+            <h2>Personal Career Development Plan</h2>
+            <p>Structured steps toward building practical software security expertise.</p>
+          </div>
           <div class="grid-2">
             <div class="sub-glass">
-              <h4>1. Why I Selected This Career</h4>
-              <p>
-                I chose this career because I am interested in software development and cybersecurity. I want to develop software that is functional, reliable, and secure.
-              </p>
-            </div>
-
-            <div class="sub-glass">
-              <h4>2. How It Relates to My Interests</h4>
-              <p>
-                I enjoy programming, developing web systems, and learning new technologies. I am also interested in understanding how to protect software from security threats.
-              </p>
-            </div>
-
-            <div class="sub-glass">
-              <h4>3. How It Relates to My Academic Background</h4>
-              <p>
-                I am currently pursuing a Bachelor's Degree in Computer Science (Software Development) with Honours at UniSZA. I have basic skills in HTML, CSS, PHP, and MySQL, as well as experience developing web systems and mobile applications.
-              </p>
-            </div>
-
-            <div class="sub-glass">
-              <h4>4. Where Network Security Is Relevant</h4>
-              <p class="muted">
-                Network security is important to protect data exchanged between applications, users, and servers. Examples include:
-              </p>
+              <span class="step-num">SHORT-TERM</span>
+              <h4>Academic &amp; Foundational Skills</h4>
               <ul class="clean-list">
-                <li>HTTPS and secure communication.</li>
-                <li>Authentication and access control.</li>
-                <li>API security.</li>
-                <li>Firewall protection.</li>
-                <li>Data encryption.</li>
+                <li>Strengthen secure coding habits in web and application development projects.</li>
+                <li>Practice identifying common vulnerabilities and applying proper input/session/database protection.</li>
               </ul>
             </div>
-          </div>
-
-          <div class="sub-glass mt-gap">
-            <h4>5. Security Responsibilities</h4>
-            <ul class="clean-list">
-              <li>Apply secure coding practices.</li>
-              <li>Identify and fix software vulnerabilities.</li>
-              <li>Protect sensitive user information.</li>
-              <li>Implement secure authentication.</li>
-              <li>Perform security testing.</li>
-              <li>Ensure secure communication between systems.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- SECTION D -->
-      <section id="sec-d" class="section-panel">
-        <div class="glass-card">
-          <div class="section-head">
-            <span class="sec-kicker">SECTION D • INDUSTRY OUTLOOK</span>
-            <h2>d) Future Prospects and Emerging Developments</h2>
-            <p class="muted">
-              Future demand, emerging trends, and key skills for a <strong>Secure Software Developer</strong> in network and application security.
-            </p>
-          </div>
-
-          <div class="grid-2">
             <div class="sub-glass">
-              <h4>1. Future Prospects &amp; Career Demand</h4>
+              <span class="step-num">MEDIUM-TERM</span>
+              <h4>Testing, Tools &amp; Certification</h4>
               <ul class="clean-list">
-                <li>Growing need for developers who integrate security into web, mobile, cloud, and API systems.</li>
-                <li>Organizations prioritize preventing flaws early in development rather than fixing vulnerabilities late.</li>
-                <li>Strong value for graduates who combine software engineering skills with network and data protection awareness.</li>
+                <li>Gain hands-on experience with web security assessment tools and code review workflows.</li>
+                <li>Work toward relevant security certifications while building a strong portfolio.</li>
               </ul>
             </div>
-
-            <div class="sub-glass">
-              <h4>2. AI-Assisted Coding &amp; Security Automation</h4>
-              <ul class="clean-list">
-                <li>AI tools and automated scanners speed up coding, testing, and security checks.</li>
-                <li>Automated code can still introduce logic flaws, insecure defaults, or exposed secrets.</li>
-                <li><strong>Key Skills Needed:</strong> Careful code review, manual verification, and secure coding fundamentals.</li>
-              </ul>
-            </div>
-
-            <div class="sub-glass">
-              <h4>3. Zero Trust, API &amp; Transport Security</h4>
-              <ul class="clean-list">
-                <li>Modern systems rely on APIs and distributed services that require continuous verification and least privilege.</li>
-                <li>Protecting data across networks requires HTTPS/TLS, strong authentication, access control, and encryption.</li>
-                <li><strong>Key Skills Needed:</strong> Network/protocol basics, secure session/API handling, and safe configuration.</li>
-              </ul>
-            </div>
-
-            <div class="sub-glass">
-              <h4>4. Supply Chain &amp; Dependency Protection</h4>
-              <ul class="clean-list">
-                <li>Applications depend on third-party libraries, packages, and deployment pipelines.</li>
-                <li>Outdated dependencies or weak configurations can expose entire systems to known attacks.</li>
-                <li><strong>Key Skills Needed:</strong> Dependency updates, Git discipline, and basic security testing habits.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- SECTION E -->
-      <section id="sec-e" class="section-panel">
-        <div class="glass-card">
-          <div class="section-head">
-            <span class="sec-kicker">SECTION E • SELF-EVALUATION</span>
-            <h2>e) My Transferable Skills and Competency Gaps</h2>
-            <p class="muted">
-              Self-assessment comparing current strengths against the expectations of a Secure Software Developer.
-            </p>
-          </div>
-
-          <div class="grid-2">
-            <div class="sub-glass">
-              <h4>Existing &amp; Transferable Strengths</h4>
-              <ul class="clean-list">
-                <li><strong>Software &amp; System Fundamentals:</strong> Experience with HTML, CSS, JavaScript, PHP/frameworks, mobile apps, databases, and Git/GitHub.</li>
-                <li><strong>Structured Testing &amp; Debugging:</strong> Familiarity with functional/manual testing workflows, troubleshooting, and documenting results.</li>
-                <li><strong>Adaptability &amp; Teamwork:</strong> Comfortable learning new tools, collaborating on group tasks, and presenting findings clearly.</li>
-              </ul>
-            </div>
-
-            <div class="sub-glass">
-              <h4>Competency Gaps to Bridge</h4>
-              <ul class="clean-list">
-                <li><strong>Hands-On Vulnerability &amp; Code Review:</strong> Need practical experience identifying common software/web flaws and applying secure coding fixes.</li>
-                <li><strong>Network &amp; Protocol Security Depth:</strong> Need stronger practical understanding of HTTPS/TLS, API/authentication security, and network-level defense controls.</li>
-                <li><strong>Security Tooling &amp; Testing Automation:</strong> Need broader exposure to security testing tools and integrating security checks into development workflows.</li>
-              </ul>
-            </div>
-          </div>
-
-          <h3>Key Takeaway From Gap Analysis</h3>
-          <p>
-            My strongest foundation is <strong>understanding how applications are built and tested</strong>. Bridging the gap means moving from building features that work to <strong>verifying security controls, protecting data in transit and at rest, and writing defensive code consistently</strong>.
-          </p>
-        </div>
-      </section>
-
-      <!-- SECTION F -->
-      <section id="sec-f" class="section-panel">
-        <div class="glass-card">
-          <div class="section-head">
-            <span class="sec-kicker">SECTION F • ACTION ROADMAP</span>
-            <h2>f) My Personal Career Development Plan</h2>
-            <p class="muted">Ready for Section (f): Outline goals, actions, evidence, and timeline.</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- SECTION G -->
-      <section id="sec-g" class="section-panel">
-        <div class="glass-card">
-          <div class="section-head">
-            <span class="sec-kicker">SECTION G • REFLECTIVE INSIGHTS</span>
-            <h2>g) Personal Reflection</h2>
-            <p class="muted">Ready for Section (g): Reflect on learning, shifting views on network security, gaps, and first action.</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- SECTION H -->
-      <section id="sec-h" class="section-panel">
-        <div class="glass-card">
-          <div class="section-head">
-            <span class="sec-kicker">SECTION H • ARTIFACTS &amp; SOURCES</span>
-            <h2>h) Supporting Evidence and References</h2>
-            <p class="muted">Ready for Section (h): Compile job postings, certifications, projects, and references.</p>
           </div>
         </div>
       </section>
     </main>
 
     <!-- FOOTER -->
-    <footer class="footer">
+    <footer class="footer no-print">
       <div class="container footer-inner">
-        <span>© 2026 Siti Noor Alfatihah Binti Che Amid • CSA30203 Special Topics in Computer Network Security</span>
-        <span>Hosted on GitHub Pages</span>
+        <span>Alfatihah Amid • Security E-Portfolio</span>
+        <span>Software Development &amp; Application Security</span>
       </div>
     </footer>
   </div>
