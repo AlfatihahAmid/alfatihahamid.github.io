@@ -1,5 +1,8 @@
+/* ==========================================================================
+   SECTION 00: VARIABLES, RESET & BASE PAGE STYLES
+   ========================================================================== */
 :root {
-  --bg-deep: #07050f;
+  --bg-deep: #0b0419;
   --bg-mid: #0e0a1d;
   --glass: rgba(24, 18, 44, 0.66);
   --glass-strong: rgba(16, 12, 31, 0.88);
@@ -16,7 +19,9 @@
   --shadow-glow: 0 18px 48px rgba(88, 28, 135, 0.32);
 }
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -30,9 +35,9 @@ body {
   font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   background-color: var(--bg-deep);
   background-image:
-    radial-gradient(circle at 18% 8%, rgba(168, 85, 247, 0.28), transparent 42%),
-    radial-gradient(circle at 82% 18%, rgba(192, 132, 252, 0.18), transparent 40%),
-    radial-gradient(circle at 50% 85%, rgba(109, 40, 217, 0.22), transparent 52%);
+    radial-gradient(circle at 20% 15%, rgba(139, 92, 246, 0.25), transparent 46%),
+    radial-gradient(circle at 82% 22%, rgba(109, 40, 217, 0.28), transparent 48%),
+    linear-gradient(180deg, #130629 0%, #0b0419 55%, #070210 100%);
   color: var(--text);
   line-height: 1.65;
   min-height: 100vh;
@@ -45,7 +50,10 @@ body {
   padding-inline: clamp(16px, 4vw, 36px);
 }
 
-/* TOP NAVIGATION BAR */
+
+/* ==========================================================================
+   SECTION 01: TOP NAVIGATION BAR & BUTTONS
+   ========================================================================== */
 .topbar {
   position: sticky;
   top: 0;
@@ -187,7 +195,6 @@ body {
   filter: brightness(1.12);
 }
 
-/* HAMBURGER BUTTON */
 .menu-toggle {
   display: none;
   flex-direction: column;
@@ -209,19 +216,11 @@ body {
   background: var(--purple-bright);
   border-radius: 2px;
 }
-body {
-  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  background-color: #0b0419;
-  background-image:
-    radial-gradient(circle at 20% 15%, rgba(139, 92, 246, 0.25), transparent 46%),
-    radial-gradient(circle at 82% 22%, rgba(109, 40, 217, 0.28), transparent 48%),
-    linear-gradient(180deg, #130629 0%, #0b0419 55%, #070210 100%);
-  color: var(--text);
-  line-height: 1.65;
-  min-height: 100vh;
-}
 
-/* FULL-VIEWPORT OPENING BANNER (EXACT 1 FULL PAGE ON LAPTOP) */
+
+/* ==========================================================================
+   SECTION 02: OPENING BANNER, ROAMING SECURITY ICONS & SCROLL MOUSE
+   ========================================================================== */
 .opening-banner {
   position: relative;
   overflow: hidden;
@@ -259,7 +258,6 @@ body {
   pointer-events: none;
 }
 
-/* FREE-ROAMING PURPLE SECURITY ICONS BEHIND GLASS CARD */
 .bg-sec-icons {
   position: absolute;
   inset: 0;
@@ -286,7 +284,6 @@ body {
   display: block;
 }
 
-/* CENTER GLASS CARD ABOVE BACKGROUND ICONS */
 .opening-inner {
   position: relative;
   z-index: 2;
@@ -365,7 +362,6 @@ body {
   pointer-events: none;
 }
 
-/* ANIMATED SCROLL MOUSE BUTTON */
 .scroll-mouse-btn {
   position: relative;
   margin-top: clamp(10px, 2.5vh, 26px);
@@ -431,32 +427,10 @@ body {
   }
 }
 
-@media (max-width: 680px) {
-  .opening-banner {
-    height: auto;
-    min-height: 78vh;
-  }
 
-  .opening-glass-card {
-    min-height: 380px;
-  }
-
-  .bg-sec-icon {
-    width: 24px;
-    height: 24px;
-  }
-
-  .opening-big-word {
-    font-size: clamp(3.3rem, 16vw, 4.8rem);
-  }
-
-  .opening-script-name {
-    font-size: clamp(2.2rem, 9.5vw, 3.3rem);
-    top: 56%;
-  }
-}
-
-/* SECOND VIEW (ON SCROLL): HERO SECTION */
+/* ==========================================================================
+   SECTION 03: PROFILE HERO & FLOATING GLASS CARDS
+   ========================================================================== */
 .hero {
   position: relative;
   overflow: hidden;
@@ -572,7 +546,6 @@ body {
   box-shadow: 0 0 12px #d8b4fe;
 }
 
-/* HERO PHOTO & FLOATING GLASS CARDS */
 .hero-visual {
   position: relative;
   display: flex;
@@ -672,7 +645,10 @@ body {
   right: -12px;
 }
 
-/* MAIN GLASS CARDS & SECTIONS */
+
+/* ==========================================================================
+   SECTION 04: SHARED SECTION PANELS, CARDS, GRIDS & TABLES
+   ========================================================================== */
 .main-content {
   padding-block: clamp(24px, 4vw, 42px) 56px;
 }
@@ -713,7 +689,8 @@ body {
   border-bottom: 1px solid rgba(216, 180, 254, 0.16);
 }
 
-.sec-kicker {
+.sec-kicker,
+.sec-badge {
   display: inline-block;
   font-size: 0.72rem;
   letter-spacing: 1.4px;
@@ -723,7 +700,8 @@ body {
   margin-bottom: 6px;
 }
 
-.glass-card h2 {
+.glass-card h2,
+.section-head h2 {
   font-size: clamp(1.3rem, 2.4vw, 1.8rem);
   color: #ffffff;
   margin-bottom: 6px;
@@ -736,7 +714,8 @@ body {
   margin-bottom: 8px;
 }
 
-.muted {
+.muted,
+.section-head p {
   color: var(--muted);
   font-size: clamp(0.88rem, 1.15vw, 0.96rem);
 }
@@ -809,7 +788,69 @@ body {
   font-weight: 600;
 }
 
-/* CAREER EXPLORATION TABLE & THUMBNAIL */
+.table-wrap,
+.career-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.criteria-table,
+.career-spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(15, 9, 30, 0.74);
+  text-align: left;
+}
+
+.criteria-table th,
+.criteria-table td,
+.career-spec-table th,
+.career-spec-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid rgba(216, 180, 254, 0.15);
+  vertical-align: top;
+  font-size: clamp(0.84rem, 1.05vw, 0.92rem);
+}
+
+.criteria-table th,
+.career-spec-table th {
+  background: rgba(126, 34, 206, 0.38);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.criteria-table td:first-child,
+.career-spec-table td:first-child {
+  width: 30%;
+  color: var(--purple-bright);
+  background: rgba(168, 85, 247, 0.05);
+}
+
+.criteria-table tr:last-child td,
+.career-spec-table tr:last-child td {
+  border-bottom: none;
+}
+
+.table-list {
+  padding-left: 16px;
+  margin: 0;
+}
+
+.table-list li {
+  margin-bottom: 4px;
+  color: var(--text);
+}
+
+.table-list li:last-child {
+  margin-bottom: 0;
+}
+
+
+/* ==========================================================================
+   SECTION 05: CAREER EXPLORATION & GLOWING PROGRESSION ARROWS
+   ========================================================================== */
 .career-stack {
   display: flex;
   flex-direction: column;
@@ -817,13 +858,50 @@ body {
   margin-top: 16px;
 }
 
-.career-top {
+.career-role-card {
+  margin-bottom: 24px;
+  padding: clamp(20px, 3vw, 30px);
+}
+
+.career-top,
+.role-header {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
-  gap: 16px;
-  margin-bottom: 14px;
+  gap: 14px;
+  margin-bottom: 16px;
   flex-wrap: wrap;
+}
+
+.role-header {
+  justify-content: flex-start;
+}
+
+.role-num {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 0.92rem;
+  color: #f3e8ff;
+  background: rgba(126, 34, 206, 0.45);
+  border: 1px solid rgba(216, 180, 254, 0.42);
+  box-shadow: 0 0 16px rgba(168, 85, 247, 0.35);
+}
+
+.role-header h3 {
+  margin: 0;
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
+  color: #ffffff;
+}
+
+.role-subtitle {
+  margin: 4px 0 0;
+  font-size: 0.92rem;
+  color: #d8b4fe;
 }
 
 .career-thumb {
@@ -861,59 +939,92 @@ body {
   font-weight: 800;
 }
 
-.table-wrap {
-  width: 100%;
-  overflow-x: auto;
-  border-radius: 12px;
-  border: 1px solid var(--border);
+.progression-box {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px dashed rgba(216, 180, 254, 0.25);
 }
 
-.criteria-table {
-  width: 100%;
-  border-collapse: collapse;
-  background: rgba(15, 9, 30, 0.74);
-  text-align: left;
-}
-
-.criteria-table th,
-.criteria-table td {
-  padding: 12px 15px;
-  border-bottom: 1px solid rgba(216, 180, 254, 0.15);
-  vertical-align: top;
-  font-size: clamp(0.84rem, 1.05vw, 0.92rem);
-}
-
-.criteria-table th {
-  background: rgba(126, 34, 206, 0.38);
-  color: #ffffff;
+.progression-title {
+  margin: 0 0 12px;
+  font-size: 0.98rem;
   font-weight: 700;
+  color: #f3e8ff;
+  letter-spacing: 0.4px;
 }
 
-.criteria-table td:first-child {
-  width: 32%;
-  color: var(--purple-bright);
-  background: rgba(168, 85, 247, 0.05);
+.progression-track {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 12px;
 }
 
-.criteria-table tr:last-child td {
-  border-bottom: none;
+.prog-step {
+  padding: 10px 15px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(88, 28, 135, 0.65), rgba(59, 7, 100, 0.78));
+  border: 1px solid rgba(216, 180, 254, 0.42);
+  color: #ffffff;
+  font-size: 0.86rem;
+  font-weight: 600;
+  box-shadow:
+    0 6px 18px rgba(14, 3, 29, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
 }
 
-.table-list {
-  padding-left: 16px;
-  margin: 0;
+.prog-arrow {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: #e9d5ff;
+  text-shadow:
+    0 0 8px rgba(255, 255, 255, 0.9),
+    0 0 18px rgba(192, 132, 252, 0.95),
+    0 0 32px rgba(168, 85, 247, 0.85);
+  animation: arrowGlowPulse 1.6s ease-in-out infinite;
+  user-select: none;
 }
 
-.table-list li {
-  margin-bottom: 4px;
-  color: var(--text);
+.prog-arrow::before {
+  content: "";
+  position: absolute;
+  left: -8px;
+  right: -8px;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(192, 132, 252, 0.25), rgba(243, 232, 255, 0.95));
+  box-shadow: 0 0 10px rgba(192, 132, 252, 0.9);
+  pointer-events: none;
 }
 
-.table-list li:last-child {
-  margin-bottom: 0;
+@keyframes arrowGlowPulse {
+  0%, 100% {
+    transform: translateX(0px) scale(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: translateX(4px) scale(1.14);
+    opacity: 1;
+    text-shadow:
+      0 0 12px #ffffff,
+      0 0 24px #e9d5ff,
+      0 0 38px #c084fc;
+  }
 }
 
-/* FOOTER */
+
+/* ==========================================================================
+   SECTION 06: NEW SECTIONS TEMPLATE (COPY & RENAME FOR FUTURE SECTIONS)
+   ========================================================================== */
+/* Contoh: Tambah kelas section baharu di sini apabila mahu buat bahagian tambahan */
+
+
+/* ==========================================================================
+   SECTION 07: FOOTER & QUICK EDIT MODE
+   ========================================================================== */
 .footer {
   border-top: 1px solid rgba(216, 180, 254, 0.16);
   padding: 20px 0 32px;
@@ -928,7 +1039,6 @@ body {
   gap: 10px;
 }
 
-/* QUICK EDIT MODE */
 .editable-active [contenteditable="true"] {
   outline: 2px dashed var(--purple-bright);
   background: rgba(168, 85, 247, 0.12);
@@ -936,7 +1046,10 @@ body {
   padding: 2px 6px;
 }
 
-/* RESPONSIVE BREAKPOINTS */
+
+/* ==========================================================================
+   SECTION 08: RESPONSIVE BREAKPOINTS & PRINT STYLES
+   ========================================================================== */
 @media (max-width: 1080px) {
   .menu-toggle {
     display: flex;
@@ -999,13 +1112,31 @@ body {
 }
 
 @media (max-width: 680px) {
-  .grid-2 {
-    grid-template-columns: 1fr;
+  .opening-banner {
+    height: auto;
+    min-height: 78vh;
+  }
+
+  .opening-glass-card {
+    min-height: 380px;
+  }
+
+  .bg-sec-icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .opening-big-word {
+    font-size: clamp(3.3rem, 16vw, 4.8rem);
   }
 
   .opening-script-name {
-    font-size: clamp(1.55rem, 7vw, 2.3rem);
-    top: 58%;
+    font-size: clamp(1.95rem, 8.5vw, 3.1rem);
+    top: 56%;
+  }
+
+  .grid-2 {
+    grid-template-columns: 1fr;
   }
 
   .float-card {
@@ -1019,7 +1150,8 @@ body {
     gap: 12px;
   }
 
-  .criteria-table td:first-child {
+  .criteria-table td:first-child,
+  .career-spec-table td:first-child {
     width: 38%;
   }
 
@@ -1027,13 +1159,19 @@ body {
     width: 100%;
     height: 150px;
   }
+
+  .prog-step {
+    font-size: 0.8rem;
+    padding: 8px 12px;
+  }
 }
 
 @media print {
   .topbar,
   .no-print,
   .hero-aurora,
-  .opening-glow {
+  .opening-glow,
+  .bg-sec-icons {
     display: none !important;
   }
 
@@ -1046,7 +1184,8 @@ body {
   .glass-card,
   .sub-glass,
   .float-card,
-  .criteria-table {
+  .criteria-table,
+  .career-spec-table {
     background: #ffffff;
     color: #111111;
     border: 1px solid #cccccc;
@@ -1054,9 +1193,7 @@ body {
   }
 
   .opening-big-word,
-  .opening-script-name,
-  .opening-caption,
-  .opening-tag {
+  .opening-script-name {
     color: #111111;
     text-shadow: none;
     filter: none;
