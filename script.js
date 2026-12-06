@@ -9,7 +9,11 @@ const menuToggle = document.getElementById("menuToggle");
 const navWrap = document.getElementById("navWrap");
 const brandHome = document.getElementById("brandHome");
 
+const STORAGE_KEY = "alfatihah_eportfolio_edits_v1";
+
 function openSection(targetId, scrollToMain = false) {
+  if (!targetId) return;
+
   navButtons.forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.target === targetId);
   });
@@ -18,13 +22,18 @@ function openSection(targetId, scrollToMain = false) {
     panel.classList.toggle("active", panel.id === targetId);
   });
 
-  if (navWrap.classList.contains("open")) {
+  if (navWrap && navWrap.classList.contains("open")) {
     navWrap.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
+    if (menuToggle) {
+      menuToggle.setAttribute("aria-expanded", "false");
+    }
   }
 
   if (scrollToMain) {
-    document.querySelector(".main-content").scrollIntoView({ behavior: "smooth" });
+    const mainEl = document.querySelector(".main-content");
+    if (mainEl) {
+      mainEl.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
   } else {
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
@@ -42,32 +51,199 @@ jumpButtons.forEach((btn) => {
   });
 });
 
-brandHome.addEventListener("click", (e) => {
-  e.preventDefault();
-  openSection("sec-a", false);
-});
+if (brandHome) {
+  brandHome.addEventListener("click", (e) => {
+    e.preventDefault();
+    openSection("sec-a", false);
+  });
+}
 
-menuToggle.addEventListener("click", () => {
-  const isOpen = navWrap.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded", String(isOpen));
-});
+if (menuToggle && navWrap) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = navWrap.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+  });
+}
+
+// SAVE & RESTORE QUICK EDIT TEXT IN LOCALSTORAGE
+function saveEdits() {
+  const editableTargets = document.querySelectorAll("h1, h2, h3, h4, p, li");
+  const saved = [];
+  editableTargets.forEach((el, index) => {
+    saved.push({ idx: index, html: el.innerHTML });
+  });
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+  } catch (_) {
+    // Ignore storage quota/privacy errors
+  }
+}
+
+function restoreEdits() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return;
+    const saved = JSON.parse(raw);
+    const editableTargets = document.querySelectorAll("h1, h2, h3, h4, p, li");
+    saved.forEach((item) => {
+      if (editableTargets[item.idx] && typeof item.html === "string") {
+        editableTargets[item.idx].innerHTML = item.html;
+      }
+    });
+  } catch (_) {
+    // Ignore invalid stored data
+  }
+}
+
+restoreEdits();
 
 let isEditing = false;
-toggleEditBtn.addEventListener("click", () => {
-  isEditing = !isEditing;
-  const editableTargets = document.querySelectorAll("h1, h2, h3, h4, p, li");
+if (toggleEditBtn) {
+  toggleEditBtn.addEventListener("click", () => {
+    isEditing = !isEditing;
+    const editableTargets = document.querySelectorAll("h1, h2, h3, h4, p, li");
 
-  editableTargets.forEach((el) => {
-    el.setAttribute("contenteditable", isEditing ? "true" : "false");
+    editableTargets.forEach((el) => {
+      el.setAttribute("contenteditable", isEditing ? "true" : "false");
+      if (isEditing) {
+        el.addEventListener("input", saveEdits);
+      } else {
+        el.removeEventListener("input", saveEdits);
+      }
+    });
+
+    if (!isEditing) {
+      saveEdits();
+    }
+
+    if (appLayout) {
+      appLayout.classList.toggle("editable-active", isEditing);
+    }
+
+    toggleEditBtn.textContent = isEditing ? "Done Edit" : "Quick Edit";
+    if (editStatus) {
+      editStatus.textContent = isEditing
+        ? "Quick Edit Mode — edits auto-saved"
+        : "View Mode • Ready for Review";
+    }
   });
+}
 
-  appLayout.classList.toggle("editable-active", isEditing);
-  toggleEditBtn.textContent = isEditing ? "Done Edit" : "Quick Edit";
-  editStatus.textContent = isEditing
-    ? "Quick Edit Mode — click any text to edit"
-    : "View Mode • Ready for Review";
-});
+if (printBtn) {
+  printBtn.addEventListener("click", () => {
+    window.print();
+  });
+}
 
-printBtn.addEventListener("click", () => {
-  window.print();
-});
+// SMOOTH SCROLL FOR MOUSE SCROLL BUTTON
+const scrollMouseBtn = document.querySelector(".scroll-mouse-btn");
+if (scrollMouseBtn) {
+  scrollMouseBtn.addEventListener("click", (e) => {
+    const href = scrollMouseBtn.getAttribute("href");
+    if (href && href.startsWith("#")) {
+      const target = document.querySelector(href);
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+  });
+}
+
+// FREE-ROAMING BACKGROUND SECURITY ICONS IN OPENING BANNER
+(function initRoamingSecurityIcons() {
+  const container = document.getElementById("bgSecIcons");
+  if (!container) return;
+
+  const iconTemplates = [
+    `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+      <rect x="5" y="11" width="14" height="10" rx="2.5" />
+      <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+      <circle cx="12" cy="16" r="1.3" />
+    </svg>`,
+    `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+      <path d="M9 10V7a3 3 0 0 1 6 0v3" />
+      <rect x="4" y="10" width="16" height="9" rx="2" />
+      <circle cx="8.5" cy="14.5" r="1" fill="currentColor" />
+      <circle cx="12" cy="14.5" r="1" fill="currentColor" />
+      <circle cx="15.5" cy="14.5" r="1" fill="currentColor" />
+    </svg>`,
+    `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+      <path d="M12 2.5L4.5 6v6.2c0 5.1 3.2 9.7 7.5 11.3 4.3-1.6 7.5-6.2 7.5-11.3V6L12 2.5z" />
+      <path d="M8.8 12.2l2.2 2.2 4.3-4.5" />
+    </svg>`,
+    `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+      <circle cx="8" cy="14" r="4" />
+      <path d="M11.5 11.5L20 3" />
+      <path d="M17 6l2.5 2.5" />
+      <path d="M14.5 8.5L17 11" />
+    </svg>`,
+    `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+      <circle cx="12" cy="12" r="3" />
+      <path d="M12 3v6M12 15v6M3 12h6M15 12h6" />
+    </svg>`,
+    `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+      <path d="M12 2.5L4.5 6v6.2c0 5.1 3.2 9.7 7.5 11.3 4.3-1.6 7.5-6.2 7.5-11.3V6L12 2.5z" />
+      <rect x="9.5" y="11" width="5" height="4.5" rx="1" />
+      <path d="M10.7 11V9.5a1.3 1.3 0 0 1 2.6 0V11" />
+    </svg>`
+  ];
+
+  const totalIcons = 16;
+  const items = [];
+
+  for (let i = 0; i < totalIcons; i++) {
+    const el = document.createElement("span");
+    el.className = "bg-sec-icon";
+    el.innerHTML = iconTemplates[i % iconTemplates.length];
+    container.appendChild(el);
+
+    const rect = container.getBoundingClientRect();
+    const maxW = Math.max(rect.width - 42, 240);
+    const maxH = Math.max(rect.height - 42, 240);
+
+    items.push({
+      el,
+      x: Math.random() * maxW,
+      y: Math.random() * maxH,
+      vx: (Math.random() * 0.75 + 0.35) * (Math.random() < 0.5 ? -1 : 1),
+      vy: (Math.random() * 0.75 + 0.35) * (Math.random() < 0.5 ? -1 : 1),
+      rot: (Math.random() - 0.5) * 24,
+      vrot: (Math.random() - 0.5) * 0.25
+    });
+  }
+
+  function animate() {
+    const rect = container.getBoundingClientRect();
+    const maxW = Math.max(rect.width - 40, 200);
+    const maxH = Math.max(rect.height - 40, 200);
+
+    for (const item of items) {
+      item.x += item.vx;
+      item.y += item.vy;
+      item.rot += item.vrot;
+
+      if (item.x <= 0) {
+        item.x = 0;
+        item.vx *= -1;
+      } else if (item.x >= maxW) {
+        item.x = maxW;
+        item.vx *= -1;
+      }
+
+      if (item.y <= 0) {
+        item.y = 0;
+        item.vy *= -1;
+      } else if (item.y >= maxH) {
+        item.y = maxH;
+        item.vy *= -1;
+      }
+
+      item.el.style.transform = `translate3d(${item.x.toFixed(1)}px, ${item.y.toFixed(1)}px, 0) rotate(${item.rot.toFixed(1)}deg)`;
+    }
+
+    requestAnimationFrame(animate);
+  }
+
+  requestAnimationFrame(animate);
+})();

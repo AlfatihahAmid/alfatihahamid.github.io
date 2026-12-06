@@ -221,16 +221,17 @@ body {
   min-height: 100vh;
 }
 
-/* FULL-SCREEN OPENING BANNER WITH GRID + FREE-ROAMING PURPLE SECURITY ICONS */
+/* FULL-VIEWPORT OPENING BANNER (EXACT 1 FULL PAGE ON LAPTOP) */
 .opening-banner {
   position: relative;
   overflow: hidden;
-  min-height: calc(100vh - 64px);
+  height: calc(100vh - 64px);
+  min-height: 540px;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: clamp(28px, 4vw, 52px) 0;
-  border-bottom: 1px solid rgba(192, 132, 252, 0.22);
+  padding: clamp(20px, 3vw, 36px) 0;
+  border-bottom: 1px solid rgba(192, 132, 252, 0.24);
   background: linear-gradient(180deg, #190734 0%, #110424 100%);
 }
 
@@ -248,8 +249,8 @@ body {
 .opening-glow {
   position: absolute;
   z-index: 0;
-  width: 920px;
-  height: 520px;
+  width: 960px;
+  height: 540px;
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
@@ -263,96 +264,58 @@ body {
   position: absolute;
   inset: 0;
   z-index: 1;
+  overflow: hidden;
   pointer-events: none;
 }
 
 .bg-sec-icon {
   position: absolute;
-  width: clamp(28px, 2.8vw, 38px);
-  height: clamp(28px, 2.8vw, 38px);
+  top: 0;
+  left: 0;
+  width: clamp(28px, 2.8vw, 40px);
+  height: clamp(28px, 2.8vw, 40px);
   color: #d8b4fe;
   opacity: 0.72;
-  filter: drop-shadow(0 0 10px rgba(192, 132, 252, 0.52));
+  filter: drop-shadow(0 0 10px rgba(192, 132, 252, 0.58));
+  will-change: transform;
 }
 
 .bg-sec-icon svg {
   width: 100%;
   height: 100%;
-}
-
-.roam-1  { top: 5%;  left: 4%;   animation: roamPathA 9s ease-in-out infinite; }
-.roam-2  { top: 4%;  left: 28%;  animation: roamPathB 10.5s ease-in-out infinite; }
-.roam-3  { top: 5%;  left: 52%;  animation: roamPathC 8.5s ease-in-out infinite; }
-.roam-4  { top: 4%;  right: 22%; animation: roamPathB 11s ease-in-out infinite; }
-.roam-5  { top: 5%;  right: 4%;  animation: roamPathA 9.5s ease-in-out infinite; }
-
-.roam-6  { top: 46%; left: 1.5%; animation: roamPathC 10s ease-in-out infinite; }
-.roam-7  { top: 46%; right: 1.5%;animation: roamPathA 10.2s ease-in-out infinite; }
-
-.roam-8  { bottom: 5%; left: 4%;   animation: roamPathB 9.2s ease-in-out infinite; }
-.roam-9  { bottom: 4%; left: 26%;  animation: roamPathA 11.2s ease-in-out infinite; }
-.roam-10 { bottom: 5%; left: 50%;  animation: roamPathC 9.8s ease-in-out infinite; }
-.roam-11 { bottom: 4%; right: 20%; animation: roamPathA 10.8s ease-in-out infinite; }
-.roam-12 { bottom: 5%; right: 4%;  animation: roamPathB 8.8s ease-in-out infinite; }
-
-@keyframes roamPathA {
-  0%, 100% {
-    transform: translate(0px, 0px) rotate(-6deg);
-  }
-  33% {
-    transform: translate(26px, -16px) rotate(8deg);
-  }
-  66% {
-    transform: translate(-18px, 18px) rotate(-10deg);
-  }
-}
-
-@keyframes roamPathB {
-  0%, 100% {
-    transform: translate(0px, 0px) rotate(6deg);
-  }
-  33% {
-    transform: translate(-24px, 16px) rotate(-8deg);
-  }
-  66% {
-    transform: translate(20px, -14px) rotate(10deg);
-  }
-}
-
-@keyframes roamPathC {
-  0%, 100% {
-    transform: translate(0px, 0px) scale(1) rotate(0deg);
-  }
-  50% {
-    transform: translate(16px, 20px) scale(1.12) rotate(12deg);
-  }
+  display: block;
 }
 
 /* CENTER GLASS CARD ABOVE BACKGROUND ICONS */
 .opening-inner {
   position: relative;
   z-index: 2;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .opening-glass-card {
   width: 100%;
-  min-height: clamp(420px, 68vh, 660px);
+  height: 100%;
+  max-height: 760px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: clamp(24px, 4vh, 42px);
+  gap: clamp(22px, 3.8vh, 42px);
   background: linear-gradient(
     135deg,
     rgba(104, 65, 165, 0.72),
     rgba(82, 46, 140, 0.68) 55%,
     rgba(118, 76, 182, 0.62) 100%
   );
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(216, 180, 254, 0.36);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(216, 180, 254, 0.38);
   border-radius: 28px;
-  padding: clamp(36px, 5vw, 68px) clamp(16px, 3vw, 40px);
+  padding: clamp(28px, 4vw, 56px) clamp(14px, 2.5vw, 32px);
   text-align: center;
   box-shadow:
     0 24px 60px rgba(10, 3, 24, 0.56),
@@ -371,10 +334,10 @@ body {
 .opening-big-word {
   display: block;
   width: 100%;
-  font-size: clamp(4.8rem, 16.5vw, 12.6rem);
+  font-size: clamp(5.2rem, 18.2vw, 14.2rem);
   font-weight: 900;
-  line-height: 0.9;
-  letter-spacing: -0.03em;
+  line-height: 0.88;
+  letter-spacing: -0.035em;
   background: linear-gradient(180deg, #2d0954 0%, #190433 60%, #0e021d 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -389,7 +352,7 @@ body {
   top: 55%;
   transform: translate(-48%, -38%) rotate(-6deg);
   font-family: "Great Vibes", cursive;
-  font-size: clamp(3.3rem, 8.8vw, 6.8rem);
+  font-size: clamp(3.6rem, 9.6vw, 7.6rem);
   font-weight: 400;
   line-height: 1;
   color: #ffffff;
@@ -469,11 +432,12 @@ body {
 
 @media (max-width: 680px) {
   .opening-banner {
-    min-height: auto;
+    height: auto;
+    min-height: 78vh;
   }
 
   .opening-glass-card {
-    min-height: 360px;
+    min-height: 380px;
   }
 
   .bg-sec-icon {
@@ -482,11 +446,11 @@ body {
   }
 
   .opening-big-word {
-    font-size: clamp(3.1rem, 15.5vw, 4.6rem);
+    font-size: clamp(3.3rem, 16vw, 4.8rem);
   }
 
   .opening-script-name {
-    font-size: clamp(2.1rem, 9.2vw, 3.2rem);
+    font-size: clamp(2.2rem, 9.5vw, 3.3rem);
     top: 56%;
   }
 }
