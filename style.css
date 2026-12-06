@@ -1,5 +1,5 @@
 /* ==========================================================================
-   CSS SECTION 00: VARIABLES, RESET & BASE PAGE STYLES
+   SECTION 00: VARIABLES, RESET & BASE PAGE STYLES
    ========================================================================== */
 :root {
   --bg-deep: #0b0419;
@@ -52,7 +52,7 @@ body {
 
 
 /* ==========================================================================
-   CSS SECTION 01: TOP NAVIGATION BAR & BUTTONS
+   SECTION 01: TOP NAVIGATION BAR & BUTTONS
    ========================================================================== */
 .topbar {
   position: sticky;
@@ -647,7 +647,7 @@ body {
 
 
 /* ==========================================================================
-   CSS SECTION 04: SHARED SECTION PANELS, CARDS, GRIDS & TABLES
+   SECTION 04: SHARED SECTION PANELS, CARDS, GRIDS & TABLES
    ========================================================================== */
 .main-content {
   padding-block: clamp(24px, 4vw, 42px) 56px;
@@ -684,7 +684,7 @@ body {
 }
 
 .section-head {
-  margin-bottom: 20px;
+  margin-bottom: 18px;
   padding-bottom: 14px;
   border-bottom: 1px solid rgba(216, 180, 254, 0.16);
 }
@@ -718,10 +718,6 @@ body {
 .section-head p {
   color: var(--muted);
   font-size: clamp(0.88rem, 1.15vw, 0.96rem);
-}
-
-.section-head p + p {
-  margin-top: 6px;
 }
 
 .grid-2 {
@@ -834,15 +830,11 @@ body {
 
 
 /* ==========================================================================
-   CSS SECTION 05: PANEL SEC-B (CAREER EXPLORATION & CHEVRON ARROWS)
+   SECTION 05: CAREER EXPLORATION & GRADIENT CHEVRON PROGRESSION ARROWS
    ========================================================================== */
 .career-role-card {
   margin-bottom: 24px;
   padding: clamp(20px, 3vw, 30px);
-}
-
-.career-role-card:last-child {
-  margin-bottom: 0;
 }
 
 .role-header {
@@ -957,7 +949,7 @@ body {
 
 
 /* ==========================================================================
-   CSS SECTION 06: PANEL SEC-C & SEC-G (3 TOP, 2 BOTTOM, FULL BOTTOM)
+   SECTION 06: PANEL SEC-C & SEC-G (3 TOP ALIGNED, 2 BOTTOM, FULL BOTTOM)
    ========================================================================== */
 .sec-c-top-grid {
   display: grid;
@@ -1063,7 +1055,7 @@ body {
 
 
 /* ==========================================================================
-   CSS SECTION 07: PANEL SEC-D (FUTURE IMPACT LEFT, SKILLS STACK RIGHT)
+   SECTION 06B: PANEL SEC-D (FUTURE IMPACT LEFT, SKILLS STACK RIGHT)
    ========================================================================== */
 .sec-d-block {
   margin-bottom: clamp(18px, 2.6vw, 28px);
@@ -1170,7 +1162,7 @@ body {
 
 
 /* ==========================================================================
-   CSS SECTION 08: PANEL SEC-E & SEC-F (MATRICES, BADGES & REFLECTIONS)
+   SECTION 06C & 06D: PANEL SEC-E & SEC-F (TABLES, BADGES & REFLECTIONS)
    ========================================================================== */
 .sec-e-table-card,
 .sec-f-table-card {
@@ -1193,7 +1185,8 @@ body {
   background: rgba(168, 85, 247, 0.08);
 }
 
-.gap-pill {
+.gap-pill,
+.time-pill {
   display: inline-block;
   padding: 4px 11px;
   border-radius: 999px;
@@ -1224,13 +1217,6 @@ body {
 }
 
 .time-pill {
-  display: inline-block;
-  padding: 4px 11px;
-  border-radius: 999px;
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.3px;
-  white-space: nowrap;
   color: #e9d5ff;
   background: rgba(126, 34, 206, 0.34);
   border: 1px solid rgba(216, 180, 254, 0.42);
@@ -1257,7 +1243,7 @@ body {
 
 
 /* ==========================================================================
-   CSS SECTION 09: FOOTER, QUICK EDIT, RESPONSIVE & PRINT STYLES
+   SECTION 07: FOOTER & QUICK EDIT MODE
    ========================================================================== */
 .footer {
   border-top: 1px solid rgba(216, 180, 254, 0.16);
@@ -1280,6 +1266,10 @@ body {
   padding: 2px 6px;
 }
 
+
+/* ==========================================================================
+   SECTION 08: RESPONSIVE BREAKPOINTS & PRINT STYLES
+   ========================================================================== */
 @media (max-width: 1080px) {
   .menu-toggle {
     display: flex;

@@ -1,6 +1,3 @@
-/* ==========================================================================
-   SCRIPT SECTION 01: DOM REFERENCES & STORAGE KEY
-   ========================================================================== */
 const navButtons = document.querySelectorAll(".nav-btn");
 const jumpButtons = document.querySelectorAll("[data-jump]");
 const panels = document.querySelectorAll(".section-panel");
@@ -14,10 +11,6 @@ const brandHome = document.getElementById("brandHome");
 
 const STORAGE_KEY = "alfatihah_eportfolio_edits_v1";
 
-
-/* ==========================================================================
-   SCRIPT SECTION 02: SINGLE-SECTION NAVIGATION & MOBILE MENU
-   ========================================================================== */
 function syncNavButton(targetId) {
   navButtons.forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.target === targetId);
@@ -79,7 +72,6 @@ if (menuToggle && navWrap) {
   });
 }
 
-// Ensure initial active panel and active nav button stay in sync on load
 (function syncInitialActivePanel() {
   const activePanel = document.querySelector(".section-panel.active");
   if (activePanel && activePanel.id) {
@@ -90,10 +82,7 @@ if (menuToggle && navWrap) {
   }
 })();
 
-
-/* ==========================================================================
-   SCRIPT SECTION 03: QUICK EDIT MODE & LOCALSTORAGE PERSISTENCE
-   ========================================================================== */
+// Quick edit mode with localStorage persistence
 const EDITABLE_SELECTOR = "h1, h2, h3, h4, p, li, td";
 
 function saveEdits() {
@@ -105,9 +94,7 @@ function saveEdits() {
   });
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
-  } catch (_) {
-    // Ignore storage quota or private mode restrictions
-  }
+  } catch (_) {}
 }
 
 function restoreEdits() {
@@ -122,9 +109,7 @@ function restoreEdits() {
         target.innerHTML = item.html;
       }
     });
-  } catch (_) {
-    // Ignore malformed localStorage data
-  }
+  } catch (_) {}
 }
 
 restoreEdits();
@@ -168,10 +153,7 @@ if (printBtn) {
   });
 }
 
-
-/* ==========================================================================
-   SCRIPT SECTION 04: SMOOTH SCROLL FOR OPENING MOUSE BUTTON
-   ========================================================================== */
+// Smooth scroll for the opening mouse button
 const scrollMouseBtn = document.querySelector(".scroll-mouse-btn");
 if (scrollMouseBtn) {
   scrollMouseBtn.addEventListener("click", (e) => {
@@ -186,22 +168,17 @@ if (scrollMouseBtn) {
   });
 }
 
-
-/* ==========================================================================
-   SCRIPT SECTION 05: FREE-ROAMING BACKGROUND SECURITY ICONS
-   ========================================================================== */
+// Free-roaming background security icons inside opening banner
 (function initRoamingSecurityIcons() {
   const container = document.getElementById("bgSecIcons");
   if (!container) return;
 
   const iconTemplates = [
-    // 1. Padlock
     `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
       <rect x="5" y="11" width="14" height="10" rx="2.5" />
       <path d="M8 11V7a4 4 0 0 1 8 0v4" />
       <circle cx="12" cy="16" r="1.3" />
     </svg>`,
-    // 2. Password Lock
     `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
       <path d="M9 10V7a3 3 0 0 1 6 0v3" />
       <rect x="4" y="10" width="16" height="9" rx="2" />
@@ -209,24 +186,20 @@ if (scrollMouseBtn) {
       <circle cx="12" cy="14.5" r="1" fill="currentColor" />
       <circle cx="15.5" cy="14.5" r="1" fill="currentColor" />
     </svg>`,
-    // 3. Shield Check
     `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
       <path d="M12 2.5L4.5 6v6.2c0 5.1 3.2 9.7 7.5 11.3 4.3-1.6 7.5-6.2 7.5-11.3V6L12 2.5z" />
       <path d="M8.8 12.2l2.2 2.2 4.3-4.5" />
     </svg>`,
-    // 4. Security Key
     `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
       <circle cx="8" cy="14" r="4" />
       <path d="M11.5 11.5L20 3" />
       <path d="M17 6l2.5 2.5" />
       <path d="M14.5 8.5L17 11" />
     </svg>`,
-    // 5. Network Security Node
     `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
       <circle cx="12" cy="12" r="3" />
       <path d="M12 3v6M12 15v6M3 12h6M15 12h6" />
     </svg>`,
-    // 6. Shield Lock
     `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
       <path d="M12 2.5L4.5 6v6.2c0 5.1 3.2 9.7 7.5 11.3 4.3-1.6 7.5-6.2 7.5-11.3V6L12 2.5z" />
       <rect x="9.5" y="11" width="5" height="4.5" rx="1" />
