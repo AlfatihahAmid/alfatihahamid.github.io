@@ -11,6 +11,40 @@ const brandHome = document.getElementById("brandHome");
 
 const STORAGE_KEY = "alfatihah_eportfolio_edits_v1";
 
+function animateSkillBars() {
+  const skillItems = document.querySelectorAll("#sec-a .skill-bar-item");
+  if (!skillItems.length) return;
+
+  skillItems.forEach((item, index) => {
+    const targetPct = parseInt(item.dataset.percent || "0", 10);
+    const pctEl = item.querySelector(".skill-pct");
+
+    item.classList.remove("animated");
+    if (pctEl) pctEl.textContent = "0%";
+
+    setTimeout(() => {
+      item.classList.add("animated");
+
+      if (pctEl) {
+        const duration = 1000;
+        const startTime = performance.now();
+
+        function updateCounter(now) {
+          const progress = Math.min((now - startTime) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          const current = Math.round(eased * targetPct);
+          pctEl.textContent = `${current}%`;
+          if (progress < 1) {
+            requestAnimationFrame(updateCounter);
+          }
+        }
+
+        requestAnimationFrame(updateCounter);
+      }
+    }, 90 * index);
+  });
+}
+
 function syncNavButton(targetId) {
   navButtons.forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.target === targetId);
@@ -28,6 +62,10 @@ function openSection(targetId, scrollToMain = false) {
   });
 
   syncNavButton(targetId);
+
+  if (targetId === "sec-a") {
+    setTimeout(animateSkillBars, 60);
+  }
 
   if (navWrap && navWrap.classList.contains("open")) {
     navWrap.classList.remove("open");
@@ -76,9 +114,15 @@ if (menuToggle && navWrap) {
   const activePanel = document.querySelector(".section-panel.active");
   if (activePanel && activePanel.id) {
     syncNavButton(activePanel.id);
+    if (activePanel.id === "sec-a") {
+      animateSkillBars();
+    }
   } else if (panels.length > 0) {
     panels[0].classList.add("active");
     syncNavButton(panels[0].id);
+    if (panels[0].id === "sec-a") {
+      animateSkillBars();
+    }
   }
 })();
 

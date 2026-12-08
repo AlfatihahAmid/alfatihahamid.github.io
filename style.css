@@ -52,7 +52,7 @@ body {
 
 
 /* ==========================================================================
-   SECTION 01: TOP NAVIGATION BAR & BUTTONS
+   SECTION 01: TOP NAVIGATION BAR, GLOWING BUTTERFLY LOGO & BUTTONS
    ========================================================================== */
 .topbar {
   position: sticky;
@@ -803,6 +803,102 @@ body {
   border-radius: 999px;
   font-size: 0.78rem;
   font-weight: 600;
+}
+
+/* SKILL PROGRESS BARS (SECTION A: TECHNICAL & PERSONAL SKILLS) */
+.skills-showcase-grid {
+  margin-top: clamp(18px, 2.6vw, 26px);
+}
+
+.skill-group-card h4 {
+  margin-bottom: 4px;
+}
+
+.skill-group-sub {
+  font-size: 0.84rem;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.skill-bars-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.skill-bar-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.skill-bar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.skill-name {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.skill-pct {
+  font-size: 0.86rem;
+  font-weight: 800;
+  color: var(--purple-bright);
+  text-shadow: 0 0 10px rgba(192, 132, 252, 0.55);
+  font-variant-numeric: tabular-nums;
+}
+
+.skill-track {
+  width: 100%;
+  height: 12px;
+  border-radius: 999px;
+  background: rgba(15, 9, 32, 0.82);
+  border: 1px solid rgba(216, 180, 254, 0.22);
+  overflow: hidden;
+  padding: 1px;
+}
+
+.skill-fill {
+  position: relative;
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #6d28d9 0%, #a855f7 55%, #e9d5ff 100%);
+  box-shadow: 0 0 14px rgba(192, 132, 252, 0.65);
+  transition: width 1.15s cubic-bezier(0.22, 1, 0.36, 1);
+  overflow: hidden;
+}
+
+.skill-bar-item.animated .skill-fill {
+  width: var(--target-width);
+}
+
+.skill-fill::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.42) 50%,
+    transparent 100%
+  );
+  transform: translateX(-100%);
+  animation: skillShimmer 2.4s ease-in-out infinite;
+}
+
+@keyframes skillShimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  60%, 100% {
+    transform: translateX(120%);
+  }
 }
 
 .table-wrap,
