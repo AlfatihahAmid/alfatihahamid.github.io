@@ -1,6 +1,8 @@
 const navButtons = document.querySelectorAll(".nav-btn");
 const jumpButtons = document.querySelectorAll("[data-jump]");
 const panels = document.querySelectorAll(".section-panel");
+const aboutTabButtons = document.querySelectorAll(".about-tab-btn");
+const aboutSubpanels = document.querySelectorAll(".about-subpanel");
 const toggleEditBtn = document.getElementById("toggleEditBtn");
 const printBtn = document.getElementById("printBtn");
 const editStatus = document.getElementById("editStatus");
@@ -12,7 +14,7 @@ const brandHome = document.getElementById("brandHome");
 const STORAGE_KEY = "alfatihah_eportfolio_edits_v1";
 
 function animateSkillBars() {
-  const skillItems = document.querySelectorAll("#sec-a .skill-bar-item");
+  const skillItems = document.querySelectorAll("#about-skills .skill-bar-item");
   if (!skillItems.length) return;
 
   skillItems.forEach((item, index) => {
@@ -45,6 +47,28 @@ function animateSkillBars() {
   });
 }
 
+function openAboutSubpanel(tabId) {
+  if (!tabId) return;
+
+  aboutSubpanels.forEach((panel) => {
+    panel.classList.toggle("active", panel.id === tabId);
+  });
+
+  aboutTabButtons.forEach((btn) => {
+    btn.classList.toggle("active", btn.dataset.aboutTab === tabId);
+  });
+
+  if (tabId === "about-skills") {
+    setTimeout(animateSkillBars, 40);
+  }
+}
+
+aboutTabButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    openAboutSubpanel(btn.dataset.aboutTab);
+  });
+});
+
 function syncNavButton(targetId) {
   navButtons.forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.target === targetId);
@@ -64,7 +88,10 @@ function openSection(targetId, scrollToMain = false) {
   syncNavButton(targetId);
 
   if (targetId === "sec-a") {
-    setTimeout(animateSkillBars, 60);
+    const activeAboutPanel = document.querySelector(".about-subpanel.active");
+    if (activeAboutPanel && activeAboutPanel.id === "about-skills") {
+      setTimeout(animateSkillBars, 60);
+    }
   }
 
   if (navWrap && navWrap.classList.contains("open")) {
@@ -114,15 +141,9 @@ if (menuToggle && navWrap) {
   const activePanel = document.querySelector(".section-panel.active");
   if (activePanel && activePanel.id) {
     syncNavButton(activePanel.id);
-    if (activePanel.id === "sec-a") {
-      animateSkillBars();
-    }
   } else if (panels.length > 0) {
     panels[0].classList.add("active");
     syncNavButton(panels[0].id);
-    if (panels[0].id === "sec-a") {
-      animateSkillBars();
-    }
   }
 })();
 

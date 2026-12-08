@@ -70,7 +70,7 @@
 
         <div class="nav-wrap" id="navWrap">
           <ul class="nav-list">
-            <li><button class="nav-btn" type="button" data-target="sec-a">Overview</button></li>
+            <li><button class="nav-btn" type="button" data-target="sec-a">About</button></li>
             <li><button class="nav-btn active" type="button" data-target="sec-b">Career Exploration</button></li>
             <li><button class="nav-btn" type="button" data-target="sec-c">Selected Career</button></li>
             <li><button class="nav-btn" type="button" data-target="sec-d">Future Prospects</button></li>
@@ -168,182 +168,218 @@
 
     <!-- MAIN CONTENT SECTIONS -->
     <main class="container main-content">
-      <!-- SECTION A: OVERVIEW -->
+      <!-- SECTION A: ABOUT / PORTFOLIO OVERVIEW -->
       <section class="section-panel" id="sec-a">
         <div class="glass-card">
           <div class="section-head">
-            <span class="sec-kicker">SECTION A</span>
+            <span class="sec-kicker">SECTION A • ABOUT</span>
             <h2>Portfolio Overview</h2>
-            <p>Academic foundation, technical interests, self-rated skill levels, and career aspirations.</p>
+            <p>Select a category below to view specific details cleanly.</p>
           </div>
 
-          <div class="grid-2">
-            <div class="sub-glass">
-              <span class="step-num">01</span>
-              <h4>Academic &amp; Technical Focus</h4>
-              <ul class="clean-list">
-                <li>Bachelor of Computer Science (Software Development) with Honours, UniSZA (Semester 5).</li>
-                <li>Strong interest in full-stack/web &amp; mobile software engineering and application security.</li>
-                <li>Focused on writing clean, tested, and resilient code from early development stages.</li>
+          <!-- SUB-SECTION FILTER TABS -->
+          <div class="about-tabs-bar" role="tablist" aria-label="Portfolio Overview Sub-sections">
+            <button class="about-tab-btn active" type="button" data-about-tab="about-academic">
+              Current Academic Background
+            </button>
+            <button class="about-tab-btn" type="button" data-about-tab="about-computing">
+              Computing Areas That Interest You
+            </button>
+            <button class="about-tab-btn" type="button" data-about-tab="about-skills">
+              Existing Technical and Personal Skills
+            </button>
+            <button class="about-tab-btn" type="button" data-about-tab="about-work">
+              Type of Work That Interests You
+            </button>
+            <button class="about-tab-btn" type="button" data-about-tab="about-aspiration">
+              Initial Career Aspiration
+            </button>
+          </div>
+
+          <!-- 1. CURRENT ACADEMIC BACKGROUND -->
+          <div class="about-subpanel active" id="about-academic">
+            <div class="sub-glass about-single-card">
+              <span class="step-num">A1 • ACADEMIC</span>
+              <h4>Current Academic Background</h4>
+              <p class="sec-c-text">
+                I am currently a Semester 5 student pursuing a <strong>Bachelor of Computer Science (Software Development) with Honours</strong> at <strong>Universiti Sultan Zainal Abidin (UniSZA)</strong>, Kampus Besut.
+              </p>
+              <ul class="clean-list" style="margin-top: 12px;">
+                <li>Built foundational web systems and mobile applications through university coursework and team projects.</li>
+                <li>Gained practical exposure to HTML, CSS, PHP, MySQL, Flutter/Dart, version control, and software testing.</li>
+                <li>Bridging software engineering fundamentals with application and network security principles.</li>
               </ul>
             </div>
-            <div class="sub-glass">
-              <span class="step-num">02</span>
-              <h4>Target Roles Explored</h4>
-              <ul class="clean-list">
-                <li>Secure Software Developer</li>
-                <li>Web Application Security Specialist</li>
-                <li>Application Security Engineer</li>
+          </div>
+
+          <!-- 2. COMPUTING AREAS THAT INTEREST YOU -->
+          <div class="about-subpanel" id="about-computing">
+            <div class="sub-glass about-single-card">
+              <span class="step-num">A2 • COMPUTING AREAS</span>
+              <h4>Computing Areas That Interest You</h4>
+              <p class="sec-c-text">
+                My core computing interests revolve around building reliable software applications and securing how systems process, store, and transmit data.
+              </p>
+              <ul class="clean-list" style="margin-top: 12px;">
+                <li><strong>Software &amp; Web Development:</strong> Designing and developing structured web systems and mobile applications.</li>
+                <li><strong>Application &amp; Network Security:</strong> Secure coding, authentication, access control, API protection, and preventing vulnerabilities such as SQL Injection.</li>
+                <li><strong>Emerging Security Technologies:</strong> Understanding security risks in AI-assisted development and cloud-hosted applications.</li>
               </ul>
               <div class="tag-row">
+                <span class="tag">Software Development</span>
                 <span class="tag">Secure Coding</span>
-                <span class="tag">Web Security</span>
-                <span class="tag">AppSec</span>
+                <span class="tag">Web &amp; App Security</span>
+                <span class="tag">Network Security</span>
               </div>
             </div>
           </div>
 
-          <!-- A4. EXISTING TECHNICAL SKILLS & PERSONAL SKILLS -->
-          <div class="grid-2 skills-showcase-grid">
-            <!-- CARD 1: EXISTING TECHNICAL SKILLS -->
-            <div class="sub-glass skill-group-card">
-              <span class="step-num">A4</span>
-              <h4>Existing Technical Skills</h4>
-              <p class="skill-group-sub">Technical Skill Self-Rated Level</p>
+          <!-- 3. EXISTING TECHNICAL AND PERSONAL SKILLS -->
+          <div class="about-subpanel" id="about-skills">
+            <div class="grid-2" style="margin-top: 0;">
+              <!-- CARD 1: EXISTING TECHNICAL SKILLS -->
+              <div class="sub-glass skill-group-card">
+                <span class="step-num">A4 • TECHNICAL</span>
+                <h4>Existing Technical Skills</h4>
+                <p class="skill-group-sub">Technical Skill Self-Rated Level</p>
 
-              <div class="skill-bars-list">
-                <div class="skill-bar-item" data-percent="75">
-                  <div class="skill-bar-top">
-                    <span class="skill-name">HTML</span>
-                    <span class="skill-pct">75%</span>
+                <div class="skill-bars-list">
+                  <div class="skill-bar-item" data-percent="75">
+                    <div class="skill-bar-top">
+                      <span class="skill-name">HTML</span>
+                      <span class="skill-pct">75%</span>
+                    </div>
+                    <div class="skill-track">
+                      <div class="skill-fill" style="--target-width: 75%;"></div>
+                    </div>
                   </div>
-                  <div class="skill-track">
-                    <div class="skill-fill" style="--target-width: 75%;"></div>
-                  </div>
-                </div>
 
-                <div class="skill-bar-item" data-percent="70">
-                  <div class="skill-bar-top">
-                    <span class="skill-name">CSS</span>
-                    <span class="skill-pct">70%</span>
+                  <div class="skill-bar-item" data-percent="70">
+                    <div class="skill-bar-top">
+                      <span class="skill-name">CSS</span>
+                      <span class="skill-pct">70%</span>
+                    </div>
+                    <div class="skill-track">
+                      <div class="skill-fill" style="--target-width: 70%;"></div>
+                    </div>
                   </div>
-                  <div class="skill-track">
-                    <div class="skill-fill" style="--target-width: 70%;"></div>
-                  </div>
-                </div>
 
-                <div class="skill-bar-item" data-percent="65">
-                  <div class="skill-bar-top">
-                    <span class="skill-name">PHP</span>
-                    <span class="skill-pct">65%</span>
+                  <div class="skill-bar-item" data-percent="65">
+                    <div class="skill-bar-top">
+                      <span class="skill-name">PHP</span>
+                      <span class="skill-pct">65%</span>
+                    </div>
+                    <div class="skill-track">
+                      <div class="skill-fill" style="--target-width: 65%;"></div>
+                    </div>
                   </div>
-                  <div class="skill-track">
-                    <div class="skill-fill" style="--target-width: 65%;"></div>
-                  </div>
-                </div>
 
-                <div class="skill-bar-item" data-percent="65">
-                  <div class="skill-bar-top">
-                    <span class="skill-name">MySQL</span>
-                    <span class="skill-pct">65%</span>
+                  <div class="skill-bar-item" data-percent="65">
+                    <div class="skill-bar-top">
+                      <span class="skill-name">MySQL</span>
+                      <span class="skill-pct">65%</span>
+                    </div>
+                    <div class="skill-track">
+                      <div class="skill-fill" style="--target-width: 65%;"></div>
+                    </div>
                   </div>
-                  <div class="skill-track">
-                    <div class="skill-fill" style="--target-width: 65%;"></div>
-                  </div>
-                </div>
 
-                <div class="skill-bar-item" data-percent="50">
-                  <div class="skill-bar-top">
-                    <span class="skill-name">Java</span>
-                    <span class="skill-pct">50%</span>
-                  </div>
-                  <div class="skill-track">
-                    <div class="skill-fill" style="--target-width: 50%;"></div>
+                  <div class="skill-bar-item" data-percent="50">
+                    <div class="skill-bar-top">
+                      <span class="skill-name">Java</span>
+                      <span class="skill-pct">50%</span>
+                    </div>
+                    <div class="skill-track">
+                      <div class="skill-fill" style="--target-width: 50%;"></div>
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
 
-            <!-- CARD 2: PERSONAL SKILLS -->
-            <div class="sub-glass skill-group-card">
-              <span class="step-num">SOFT SKILLS</span>
-              <h4>Personal Skills</h4>
-              <p class="skill-group-sub">Core Interpersonal &amp; Professional Strengths</p>
+              <!-- CARD 2: PERSONAL SKILLS -->
+              <div class="sub-glass skill-group-card">
+                <span class="step-num">SOFT SKILLS</span>
+                <h4>Personal Skills</h4>
+                <p class="skill-group-sub">Core Interpersonal &amp; Professional Strengths</p>
 
-              <div class="skill-bars-list">
-                <div class="skill-bar-item" data-percent="90">
-                  <div class="skill-bar-top">
-                    <span class="skill-name">Teamwork</span>
-                    <span class="skill-pct">90%</span>
+                <div class="skill-bars-list">
+                  <div class="skill-bar-item" data-percent="90">
+                    <div class="skill-bar-top">
+                      <span class="skill-name">Teamwork</span>
+                      <span class="skill-pct">90%</span>
+                    </div>
+                    <div class="skill-track">
+                      <div class="skill-fill" style="--target-width: 90%;"></div>
+                    </div>
                   </div>
-                  <div class="skill-track">
-                    <div class="skill-fill" style="--target-width: 90%;"></div>
-                  </div>
-                </div>
 
-                <div class="skill-bar-item" data-percent="80">
-                  <div class="skill-bar-top">
-                    <span class="skill-name">Communication</span>
-                    <span class="skill-pct">80%</span>
+                  <div class="skill-bar-item" data-percent="80">
+                    <div class="skill-bar-top">
+                      <span class="skill-name">Communication</span>
+                      <span class="skill-pct">80%</span>
+                    </div>
+                    <div class="skill-track">
+                      <div class="skill-fill" style="--target-width: 80%;"></div>
+                    </div>
                   </div>
-                  <div class="skill-track">
-                    <div class="skill-fill" style="--target-width: 80%;"></div>
-                  </div>
-                </div>
 
-                <div class="skill-bar-item" data-percent="70">
-                  <div class="skill-bar-top">
-                    <span class="skill-name">Problem-solving</span>
-                    <span class="skill-pct">70%</span>
+                  <div class="skill-bar-item" data-percent="70">
+                    <div class="skill-bar-top">
+                      <span class="skill-name">Problem-solving</span>
+                      <span class="skill-pct">70%</span>
+                    </div>
+                    <div class="skill-track">
+                      <div class="skill-fill" style="--target-width: 70%;"></div>
+                    </div>
                   </div>
-                  <div class="skill-track">
-                    <div class="skill-fill" style="--target-width: 70%;"></div>
-                  </div>
-                </div>
 
-                <div class="skill-bar-item" data-percent="75">
-                  <div class="skill-bar-top">
-                    <span class="skill-name">Time Management</span>
-                    <span class="skill-pct">75%</span>
+                  <div class="skill-bar-item" data-percent="75">
+                    <div class="skill-bar-top">
+                      <span class="skill-name">Time Management</span>
+                      <span class="skill-pct">75%</span>
+                    </div>
+                    <div class="skill-track">
+                      <div class="skill-fill" style="--target-width: 75%;"></div>
+                    </div>
                   </div>
-                  <div class="skill-track">
-                    <div class="skill-fill" style="--target-width: 75%;"></div>
-                  </div>
-                </div>
 
-                <div class="skill-bar-item" data-percent="80">
-                  <div class="skill-bar-top">
-                    <span class="skill-name">Adaptability</span>
-                    <span class="skill-pct">80%</span>
-                  </div>
-                  <div class="skill-track">
-                    <div class="skill-fill" style="--target-width: 80%;"></div>
+                  <div class="skill-bar-item" data-percent="80">
+                    <div class="skill-bar-top">
+                      <span class="skill-name">Adaptability</span>
+                      <span class="skill-pct">80%</span>
+                    </div>
+                    <div class="skill-track">
+                      <div class="skill-fill" style="--target-width: 80%;"></div>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
 
-<!-- A5. TYPE OF WORK THAT INTERESTS ME & A6. INITIAL CAREER ASPIRATION -->
-          <div class="skills-showcase-grid" style="display: flex; flex-direction: column; gap: 18px;">
-            <div class="sub-glass">
-              <span class="step-num">A5</span>
-              <h4>Type of Work That Interests Me</h4>
+          <!-- 4. TYPE OF WORK THAT INTERESTS YOU -->
+          <div class="about-subpanel" id="about-work">
+            <div class="sub-glass about-single-card">
+              <span class="step-num">A5 • WORK INTEREST</span>
+              <h4>Type of Work That Interests You</h4>
               <p class="sec-c-text">
                 I have been interested in developing systems and applications since my first semester at university. As I learn more about software development throughout my studies, my interest continues to grow. I enjoy creating systems, designing user interfaces and seeing how my ideas gradually turn into working applications. I also feel excited when solving technical problems and improving system functionality. The more I explore software development, the more I enjoy the process of creating useful and user-friendly systems.
               </p>
             </div>
+          </div>
 
-            <div class="sub-glass">
-              <span class="step-num">A6</span>
+          <!-- 5. INITIAL CAREER ASPIRATION -->
+          <div class="about-subpanel" id="about-aspiration">
+            <div class="sub-glass about-single-card">
+              <span class="step-num">A6 • ASPIRATION</span>
               <h4>Initial Career Aspiration</h4>
               <p class="sec-c-text">
                 My initial career aspiration is to become a <strong>Software Developer</strong>. My interest in this career began when I entered university and started studying Software Development. As I gained more knowledge and experience through lectures, assignments and practical projects, I began to understand how to develop systems and applications independently.
               </p>
-              <p class="sec-c-text" style="margin-top: 10px;">
+              <p class="sec-c-text" style="margin-top: 12px;">
                 I feel a great sense of satisfaction whenever I successfully complete a system that I have developed myself. Although I know that my work still has room for improvement, every project motivates me to learn more, improve my skills and create better systems.
               </p>
-              <p class="sec-c-text" style="margin-top: 10px;">
+              <p class="sec-c-text" style="margin-top: 12px;">
                 I hope that one day I will become a successful and professional software developer who works with integrity, responsibility and dedication. I will continue learning and improving myself to achieve this dream.
               </p>
             </div>

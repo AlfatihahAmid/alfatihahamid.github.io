@@ -179,12 +179,6 @@ body {
   box-shadow: 0 0 18px rgba(168, 85, 247, 0.28);
 }
 
-.nav-actions {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
 .btn {
   border-radius: 999px;
   padding: 7px 14px;
@@ -193,27 +187,6 @@ body {
   cursor: pointer;
   transition: all 0.2s ease;
   white-space: nowrap;
-}
-
-.btn-glass {
-  background: rgba(255, 255, 255, 0.05);
-  color: var(--purple-bright);
-  border: 1px solid var(--border);
-}
-
-.btn-glass:hover {
-  background: rgba(192, 132, 252, 0.16);
-}
-
-.btn-glow {
-  background: linear-gradient(135deg, #7e22ce, #a855f7);
-  color: #ffffff;
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  box-shadow: 0 0 18px rgba(168, 85, 247, 0.35);
-}
-
-.btn-glow:hover {
-  filter: brightness(1.12);
 }
 
 .menu-toggle {
@@ -741,6 +714,52 @@ body {
   font-size: clamp(0.88rem, 1.15vw, 0.96rem);
 }
 
+/* ABOUT SUB-SECTION FILTER TABS & PANELS */
+.about-tabs-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.about-tab-btn {
+  background: rgba(34, 24, 62, 0.62);
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 8px 15px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.about-tab-btn:hover {
+  color: #ffffff;
+  border-color: var(--border-strong);
+  background: rgba(168, 85, 247, 0.18);
+}
+
+.about-tab-btn.active {
+  color: #ffffff;
+  background: linear-gradient(135deg, rgba(126, 34, 206, 0.72), rgba(168, 85, 247, 0.42));
+  border-color: var(--purple-bright);
+  box-shadow: 0 0 18px rgba(168, 85, 247, 0.35);
+}
+
+.about-subpanel {
+  display: none;
+}
+
+.about-subpanel.active {
+  display: block;
+  animation: fadeIn 0.24s ease;
+}
+
+.about-single-card {
+  width: 100%;
+}
+
 .grid-2 {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -792,7 +811,7 @@ body {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: 12px;
+  margin-top: 14px;
 }
 
 .tag {
@@ -806,10 +825,6 @@ body {
 }
 
 /* SKILL PROGRESS BARS (SECTION A: TECHNICAL & PERSONAL SKILLS) */
-.skills-showcase-grid {
-  margin-top: clamp(18px, 2.6vw, 26px);
-}
-
 .skill-group-card h4 {
   margin-bottom: 4px;
 }
