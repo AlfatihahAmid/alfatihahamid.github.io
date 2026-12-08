@@ -170,16 +170,15 @@
     <main class="container main-content">
       <!-- SECTION A: ABOUT / PORTFOLIO OVERVIEW -->
       <section class="section-panel" id="sec-a">
-        <div class="glass-card">
-          <div class="section-head">
-            <span class="sec-kicker">SECTION A • ABOUT</span>
+        <div class="glass-card sec-a-main-card">
+          <div class="section-head sec-a-head">
+            <span class="sec-kicker">SECTION A • PORTFOLIO OVERVIEW</span>
             <h2>Portfolio Overview</h2>
-            <p>Select a category below to view specific details cleanly.</p>
           </div>
 
           <!-- SUB-SECTION FILTER TABS -->
           <div class="about-tabs-bar" role="tablist" aria-label="Portfolio Overview Sub-sections">
-            <button class="about-tab-btn active" type="button" data-about-tab="about-academic">
+            <button class="about-tab-btn tab-academic active" type="button" data-about-tab="about-academic">
               Academic Background
             </button>
             <button class="about-tab-btn" type="button" data-about-tab="about-computing">
@@ -198,24 +197,48 @@
 
           <!-- 1. ACADEMIC BACKGROUND -->
           <div class="about-subpanel active" id="about-academic">
-            <div class="sub-glass about-single-card">
-              <span class="step-num">01 • ACADEMIC</span>
-              <h4>Academic Background</h4>
-              <p class="sec-c-text">
-                I am currently a Semester 5 student pursuing a <strong>Bachelor of Computer Science (Software Development) with Honours</strong> at <strong>Universiti Sultan Zainal Abidin (UniSZA)</strong>, Kampus Besut.
-              </p>
-              <ul class="clean-list" style="margin-top: 12px;">
-                <li>Built foundational web systems and mobile applications through university coursework and team projects.</li>
-                <li>Gained practical exposure to HTML, CSS, PHP, MySQL, Flutter/Dart, version control, and software testing.</li>
-                <li>Bridging software engineering fundamentals with application and network security principles.</li>
-              </ul>
+            <div class="sub-glass about-single-card academic-showcase-card">
+              <div class="academic-card-top">
+                <span class="step-num academic-pill">ACADEMIC BACKGROUND</span>
+                <div class="academic-orbit-wrap" aria-hidden="true">
+                  <span class="academic-orbit-ring"></span>
+                  <span class="academic-orbit-dot"></span>
+                </div>
+              </div>
+
+              <h3 class="academic-main-title">My Academic Background</h3>
+
+              <div class="academic-highlight-banner">
+                <span class="academic-moving-orb" aria-hidden="true"></span>
+                <div>
+                  <p class="academic-student-name"><strong>Siti Noor Alfatihah binti Che Amid</strong></p>
+                  <p class="academic-uni-sub"><strong>Universiti Sultan Zainal Abidin (UniSZA)</strong></p>
+                </div>
+              </div>
+
+              <div class="academic-detail-grid">
+                <div class="academic-detail-item">
+                  <span class="academic-detail-label">University</span>
+                  <strong>Universiti Sultan Zainal Abidin (UniSZA)</strong>
+                </div>
+
+                <div class="academic-detail-item">
+                  <span class="academic-detail-label">Programme</span>
+                  <strong>Bachelor of Computer Science (Software Development) with Honours</strong>
+                </div>
+
+                <div class="academic-detail-item">
+                  <span class="academic-detail-label">Current Semester</span>
+                  <strong>Semester 5</strong>
+                </div>
+              </div>
             </div>
           </div>
 
           <!-- 2. COMPUTING AREAS OF INTEREST -->
           <div class="about-subpanel" id="about-computing">
             <div class="sub-glass about-single-card">
-              <span class="step-num">02 • COMPUTING AREAS</span>
+              <span class="step-num">COMPUTING AREAS OF INTEREST</span>
               <h4>Computing Areas of Interest</h4>
               <p class="sec-c-text">
                 My core computing interests revolve around building reliable software applications and securing how systems process, store, and transmit data.
@@ -234,7 +257,7 @@
             </div>
           </div>
 
-<!-- 3. TECHNICAL AND PERSONAL SKILLS -->
+          <!-- 3. TECHNICAL AND PERSONAL SKILLS -->
           <div class="about-subpanel" id="about-skills">
             <div class="grid-2" style="margin-top: 0;">
               <!-- CARD 1: TECHNICAL SKILL -->
@@ -353,7 +376,7 @@
             </div>
           </div>
 
-<!-- 4. WORK INTERESTS -->
+          <!-- 4. WORK INTERESTS -->
           <div class="about-subpanel" id="about-work">
             <div class="sub-glass about-single-card">
               <span class="step-num">WORK INTERESTS</span>
