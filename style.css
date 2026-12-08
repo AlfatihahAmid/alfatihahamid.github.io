@@ -52,7 +52,7 @@ body {
 
 
 /* ==========================================================================
-   SECTION 01: TOP NAVIGATION BAR & BUTTONS
+   SECTION 01: TOP NAVIGATION BAR, GLOWING BUTTERFLY LOGO & BUTTONS
    ========================================================================== */
 .topbar {
   position: sticky;
@@ -138,8 +138,110 @@ body {
   text-shadow: 0 0 14px rgba(192, 132, 252, 0.45);
 }
 
+.nav-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--muted);
+  font-size: clamp(0.76rem, 0.9vw, 0.84rem);
+  font-weight: 500;
+  padding: 7px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.nav-btn:hover {
+  color: #ffffff;
+  background: rgba(192, 132, 252, 0.14);
+}
+
+.nav-btn.active {
+  color: #ffffff;
+  background: linear-gradient(135deg, rgba(147, 51, 234, 0.42), rgba(192, 132, 252, 0.22));
+  border-color: var(--border-strong);
+  font-weight: 600;
+  box-shadow: 0 0 18px rgba(168, 85, 247, 0.28);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn {
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.btn-glass {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--purple-bright);
+  border: 1px solid var(--border);
+}
+
+.btn-glass:hover {
+  background: rgba(192, 132, 252, 0.16);
+}
+
+.btn-glow {
+  background: linear-gradient(135deg, #7e22ce, #a855f7);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 0 18px rgba(168, 85, 247, 0.35);
+}
+
+.btn-glow:hover {
+  filter: brightness(1.12);
+}
+
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  background: var(--glass);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.menu-toggle span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background: var(--purple-bright);
+  border-radius: 2px;
+}
+
+
 /* ==========================================================================
-   CSS SECTION 02: OPENING BANNER, ROAMING SECURITY ICONS & SCROLL MOUSE
+   SECTION 02: OPENING BANNER, ROAMING SECURITY ICONS & SCROLL MOUSE
    ========================================================================== */
 .opening-banner {
   position: relative;
@@ -349,7 +451,7 @@ body {
 
 
 /* ==========================================================================
-   CSS SECTION 03: PROFILE HERO & FLOATING GLASS CARDS
+   SECTION 03: PROFILE HERO & FLOATING GLASS CARDS
    ========================================================================== */
 .hero {
   position: relative;
@@ -755,6 +857,10 @@ body {
 .career-role-card {
   margin-bottom: 24px;
   padding: clamp(20px, 3vw, 30px);
+}
+
+.career-role-card:last-child {
+  margin-bottom: 0;
 }
 
 .role-header {
