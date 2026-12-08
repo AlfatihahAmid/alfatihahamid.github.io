@@ -52,7 +52,7 @@ body {
 
 
 /* ==========================================================================
-   SECTION 01: TOP NAVIGATION BAR, GLOWING BUTTERFLY LOGO & BUTTONS
+   SECTION 01: TOP NAVIGATION BAR & BUTTONS
    ========================================================================== */
 .topbar {
   position: sticky;
@@ -77,7 +77,7 @@ body {
 .brand {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 11px;
   text-decoration: none;
   color: var(--text);
   flex-shrink: 0;
@@ -131,11 +131,10 @@ body {
 }
 
 .brand-title {
-  font-size: 0.98rem;
+  font-size: 0.96rem;
   font-weight: 800;
   letter-spacing: 1.4px;
   color: #ffffff;
-  text-shadow: 0 0 14px rgba(192, 132, 252, 0.45);
 }
 
 .nav-wrap {
@@ -241,7 +240,7 @@ body {
 
 
 /* ==========================================================================
-   SECTION 02: OPENING BANNER, ROAMING SECURITY ICONS & SCROLL MOUSE
+   CSS SECTION 02: OPENING BANNER, ROAMING SECURITY ICONS & SCROLL MOUSE
    ========================================================================== */
 .opening-banner {
   position: relative;
@@ -451,7 +450,7 @@ body {
 
 
 /* ==========================================================================
-   SECTION 03: PROFILE HERO & FLOATING GLASS CARDS
+   CSS SECTION 03: PROFILE HERO & FLOATING GLASS CARDS
    ========================================================================== */
 .hero {
   position: relative;
