@@ -154,6 +154,9 @@ body {
 }
 
 .nav-btn {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
   background: transparent;
   border: 1px solid transparent;
   color: var(--muted);
@@ -180,6 +183,10 @@ body {
 }
 
 .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
   border-radius: 999px;
   padding: 7px 14px;
   font-size: 0.8rem;
@@ -729,7 +736,7 @@ body {
   font-size: clamp(0.88rem, 1.15vw, 0.96rem);
 }
 
-/* ABOUT SUB-SECTION FILTER TABS & PANELS (STATIC 5-BUTTON ROW, SINGLE PINK THEME) */
+/* ABOUT SUB-SECTION FILTER TABS & PANELS */
 .about-tabs-bar {
   display: flex;
   flex-wrap: nowrap;
@@ -956,6 +963,9 @@ body {
 }
 
 .sub-glass {
+  display: block;
+  text-decoration: none;
+  color: inherit;
   background: var(--glass-soft);
   border: 1px solid var(--border);
   border-radius: 16px;
@@ -1666,6 +1676,12 @@ body {
   }
 }
 
+@media (max-width: 768px) {
+  .about-tabs-bar {
+    justify-content: flex-start;
+  }
+}
+
 @media (max-width: 680px) {
   .opening-banner {
     height: auto;
@@ -1739,7 +1755,9 @@ body {
 
   .opening-big-word,
   .opening-script-name {
-    color: #111111;
+    background: none !important;
+    -webkit-text-fill-color: #111111 !important;
+    color: #111111 !important;
     text-shadow: none;
     filter: none;
   }

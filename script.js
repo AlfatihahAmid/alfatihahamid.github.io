@@ -7,6 +7,7 @@ const appLayout = document.getElementById("appLayout");
 const menuToggle = document.getElementById("menuToggle");
 const navWrap = document.getElementById("navWrap");
 
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const pageSlug = (window.location.pathname.split("/").pop() || "index.html").replace(/[^a-zA-Z0-9_-]/g, "_");
 const STORAGE_KEY = `alfatihah_eportfolio_edits_${pageSlug}_v1`;
 
@@ -19,6 +20,13 @@ function animateSkillBars() {
     const pctEl = item.querySelector(".skill-pct");
 
     item.classList.remove("animated");
+
+    if (prefersReducedMotion) {
+      item.classList.add("animated");
+      if (pctEl) pctEl.textContent = `${targetPct}%`;
+      return;
+    }
+
     if (pctEl) pctEl.textContent = "0%";
 
     setTimeout(() => {
@@ -66,7 +74,6 @@ aboutTabButtons.forEach((btn) => {
   });
 });
 
-// If opened directly with #about-skills in URL hash
 if (window.location.hash === "#about-skills") {
   openAboutSubpanel("about-skills");
 }
@@ -76,10 +83,25 @@ if (menuToggle && navWrap) {
     const isOpen = navWrap.classList.toggle("open");
     menuToggle.setAttribute("aria-expanded", String(isOpen));
   });
+
+  navWrap.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      navWrap.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+    });
+  });
+
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 1080 && navWrap.classList.contains("open")) {
+      navWrap.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+    }
+  });
 }
 
 // Quick edit mode with per-page localStorage persistence
 const EDITABLE_SELECTOR = "h1, h2, h3, h4, p, li, td";
+let isEditing = false;
 
 function saveEdits() {
   const editableTargets = document.querySelectorAll(EDITABLE_SELECTOR);
@@ -108,9 +130,17 @@ function restoreEdits() {
   } catch (_) {}
 }
 
+if (appLayout) {
+  appLayout.addEventListener("input", (e) => {
+    if (!isEditing) return;
+    if (e.target && e.target.matches(EDITABLE_SELECTOR) && !e.target.closest(".no-print")) {
+      saveEdits();
+    }
+  });
+}
+
 restoreEdits();
 
-let isEditing = false;
 if (toggleEditBtn) {
   toggleEditBtn.addEventListener("click", () => {
     isEditing = !isEditing;
@@ -119,11 +149,6 @@ if (toggleEditBtn) {
     editableTargets.forEach((el) => {
       if (el.closest(".no-print")) return;
       el.setAttribute("contenteditable", isEditing ? "true" : "false");
-      if (isEditing) {
-        el.addEventListener("input", saveEdits);
-      } else {
-        el.removeEventListener("input", saveEdits);
-      }
     });
 
     if (!isEditing) {
@@ -158,7 +183,10 @@ if (scrollMouseBtn) {
       const target = document.querySelector(href);
       if (target) {
         e.preventDefault();
-        target.scrollIntoView({ behavior: "smooth", block: "start" });
+        target.scrollIntoView({
+          behavior: prefersReducedMotion ? "auto" : "smooth",
+          block: "start"
+        });
       }
     }
   });
@@ -222,16 +250,24 @@ if (scrollMouseBtn) {
     container.appendChild(el);
 
     const bounds = getBounds();
+    const x = Math.random() * bounds.maxW;
+    const y = Math.random() * bounds.maxH;
+    const rot = (Math.random() - 0.5) * 24;
+
+    el.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) rotate(${rot.toFixed(1)}deg)`;
+
     items.push({
       el,
-      x: Math.random() * bounds.maxW,
-      y: Math.random() * bounds.maxH,
+      x,
+      y,
       vx: (Math.random() * 0.75 + 0.35) * (Math.random() < 0.5 ? -1 : 1),
       vy: (Math.random() * 0.75 + 0.35) * (Math.random() < 0.5 ? -1 : 1),
-      rot: (Math.random() - 0.5) * 24,
+      rot,
       vrot: (Math.random() - 0.5) * 0.25
     });
   }
+
+  if (prefersReducedMotion) return;
 
   function animate() {
     const { maxW, maxH } = getBounds();
