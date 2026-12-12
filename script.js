@@ -1,6 +1,3 @@
-const navButtons = document.querySelectorAll(".nav-btn");
-const jumpButtons = document.querySelectorAll("[data-jump]");
-const panels = document.querySelectorAll(".section-panel");
 const aboutTabButtons = document.querySelectorAll(".about-tab-btn");
 const aboutSubpanels = document.querySelectorAll(".about-subpanel");
 const toggleEditBtn = document.getElementById("toggleEditBtn");
@@ -9,9 +6,9 @@ const editStatus = document.getElementById("editStatus");
 const appLayout = document.getElementById("appLayout");
 const menuToggle = document.getElementById("menuToggle");
 const navWrap = document.getElementById("navWrap");
-const brandHome = document.getElementById("brandHome");
 
-const STORAGE_KEY = "alfatihah_eportfolio_edits_v1";
+const pageSlug = (window.location.pathname.split("/").pop() || "index.html").replace(/[^a-zA-Z0-9_-]/g, "_");
+const STORAGE_KEY = `alfatihah_eportfolio_edits_${pageSlug}_v1`;
 
 function animateSkillBars() {
   const skillItems = document.querySelectorAll("#about-skills .skill-bar-item");
@@ -69,65 +66,9 @@ aboutTabButtons.forEach((btn) => {
   });
 });
 
-function syncNavButton(targetId) {
-  navButtons.forEach((btn) => {
-    btn.classList.toggle("active", btn.dataset.target === targetId);
-  });
-}
-
-function openSection(targetId, scrollToMain = false) {
-  if (!targetId) return;
-
-  const targetPanel = document.getElementById(targetId);
-  if (!targetPanel) return;
-
-  panels.forEach((panel) => {
-    panel.classList.toggle("active", panel.id === targetId);
-  });
-
-  syncNavButton(targetId);
-
-  if (targetId === "sec-a") {
-    const activeAboutPanel = document.querySelector(".about-subpanel.active");
-    if (activeAboutPanel && activeAboutPanel.id === "about-skills") {
-      setTimeout(animateSkillBars, 60);
-    }
-  }
-
-  if (navWrap && navWrap.classList.contains("open")) {
-    navWrap.classList.remove("open");
-    if (menuToggle) {
-      menuToggle.setAttribute("aria-expanded", "false");
-    }
-  }
-
-  if (scrollToMain) {
-    const mainEl = document.querySelector(".main-content");
-    if (mainEl) {
-      mainEl.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-  } else {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-}
-
-navButtons.forEach((btn) => {
-  btn.addEventListener("click", () => {
-    openSection(btn.dataset.target, true);
-  });
-});
-
-jumpButtons.forEach((btn) => {
-  btn.addEventListener("click", () => {
-    openSection(btn.dataset.jump, true);
-  });
-});
-
-if (brandHome) {
-  brandHome.addEventListener("click", (e) => {
-    e.preventDefault();
-    openSection("sec-a", false);
-  });
+// If opened directly with #about-skills in URL hash
+if (window.location.hash === "#about-skills") {
+  openAboutSubpanel("about-skills");
 }
 
 if (menuToggle && navWrap) {
@@ -137,17 +78,7 @@ if (menuToggle && navWrap) {
   });
 }
 
-(function syncInitialActivePanel() {
-  const activePanel = document.querySelector(".section-panel.active");
-  if (activePanel && activePanel.id) {
-    syncNavButton(activePanel.id);
-  } else if (panels.length > 0) {
-    panels[0].classList.add("active");
-    syncNavButton(panels[0].id);
-  }
-})();
-
-// Quick edit mode with localStorage persistence
+// Quick edit mode with per-page localStorage persistence
 const EDITABLE_SELECTOR = "h1, h2, h3, h4, p, li, td";
 
 function saveEdits() {
@@ -218,7 +149,7 @@ if (printBtn) {
   });
 }
 
-// Smooth scroll for the opening mouse button
+// Smooth scroll for same-page hash links (such as #profile-hero)
 const scrollMouseBtn = document.querySelector(".scroll-mouse-btn");
 if (scrollMouseBtn) {
   scrollMouseBtn.addEventListener("click", (e) => {
