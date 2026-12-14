@@ -9,7 +9,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="home.css" />
-  <link rel="stylesheet" href="career.css" />
   <link rel="stylesheet" href="project.css" />
 </head>
 <body>
@@ -87,91 +86,126 @@
     </div>
 
     <main class="container main-content project-main">
+      <!-- BAHAGIAN ATAS: 3 KAD PROJEK UTAMA DENGAN GAMBAR BOLEH BESAR -->
       <section class="glass-card project-shell-card pop-motion-box" id="sec-project">
         <div class="section-head">
-          <span class="sec-badge">PORTFOLIO WORKS</span>
-          <h2>Projects &amp; Practical Builds</h2>
+          <span class="sec-badge">PROJECTS</span>
+          <h2>Featured Projects</h2>
         </div>
 
-        <!-- 3 KOTAK PILIHAN DI ATAS -->
-        <div class="focus-tabs-row project-top-tabs" role="tablist" aria-label="Project categories">
-          <button type="button" class="focus-pill-btn is-active" data-target="panel-all-projects">
-            All Projects
-          </button>
-          <button type="button" class="focus-pill-btn" data-target="panel-web-systems">
-            Web &amp; ML Systems
-          </button>
-          <button type="button" class="focus-pill-btn" data-target="panel-mobile-security">
-            Mobile &amp; Security
-          </button>
+        <div class="showcase-three-grid">
+          <!-- KAD 1 -->
+          <article class="pink-showcase-card pop-motion-box">
+            <button
+              type="button"
+              class="showcase-img-btn"
+              data-full-src="images/web.png"
+              data-caption="Web-Based System — DesignVisual Platform"
+              aria-label="Zoom Web-Based System preview"
+            >
+              <img
+                src="images/web.png"
+                alt="DesignVisual Web-Based System preview"
+                class="showcase-thumb-img"
+              />
+              <span class="zoom-hint-badge">Click to enlarge</span>
+            </button>
+
+            <h3 class="pink-cap-heading showcase-card-title">WEB-BASED SYSTEM</h3>
+            <p class="showcase-card-stack">HTML · CSS · PHP · MySQL</p>
+            <p class="showcase-card-desc">
+              Developed a web-based platform that allows users to connect with graphic designers and access various design services.
+            </p>
+            <a
+              class="showcase-ext-link"
+              href="https://designbantu.unisza.work/designvisual/public/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open Live System →
+            </a>
+          </article>
+
+          <!-- KAD 2 -->
+          <article class="pink-showcase-card pop-motion-box">
+            <button
+              type="button"
+              class="showcase-img-btn"
+              data-full-src="images/app.png"
+              data-caption="Smart Study Timer — Flutter Mobile Application"
+              aria-label="Zoom Smart Study Timer preview"
+            >
+              <img
+                src="images/app.png"
+                alt="Smart Study Timer mobile app preview"
+                class="showcase-thumb-img"
+              />
+              <span class="zoom-hint-badge">Click to enlarge</span>
+            </button>
+
+            <h3 class="pink-cap-heading showcase-card-title">SMART STUDY TIMER</h3>
+            <p class="showcase-card-stack">Flutter · Mobile Application</p>
+            <p class="showcase-card-desc">
+              A study timer application designed to help students manage their study sessions.
+            </p>
+            <a
+              class="showcase-ext-link"
+              href="https://alfatihahamid.github.io/smartstudytimer/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open Study App →
+            </a>
+          </article>
+
+          <!-- KAD 3 -->
+          <article class="pink-showcase-card pop-motion-box">
+            <button
+              type="button"
+              class="showcase-img-btn"
+              data-full-src="images/figma.png"
+              data-caption="Mobile App for Sustainable Water Management — Figma Prototype"
+              aria-label="Zoom Mobile App for Sustainable Water Management preview"
+            >
+              <img
+                src="images/figma.png"
+                alt="Mobile App for Sustainable Water Management prototype preview"
+                class="showcase-thumb-img"
+              />
+              <span class="zoom-hint-badge">Click to enlarge</span>
+            </button>
+
+            <h3 class="pink-cap-heading showcase-card-title">MOBILE APP FOR SUSTAINABLE WATER MANAGEMENT</h3>
+            <p class="showcase-card-stack">Figma · UI/UX Design · Prototyping</p>
+            <p class="showcase-card-desc">
+              Designed an interactive prototype using Figma, focusing on user-friendly interfaces and smooth navigation.
+            </p>
+            <a
+              class="showcase-ext-link"
+              href="https://www.figma.com/proto/M51UuWHVAhsutnUpNdnAdU/Figma-basics?node-id=667-91&starting-point-node-id=667%3A91&scaling=scale-down&content-scaling=fixed&t=sSGk1Y0VkweIGbT2-1"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Figma Prototype →
+            </a>
+          </article>
         </div>
 
-        <!-- PANEL 1: ALL PROJECTS -->
-        <div class="focus-panel is-visible" id="panel-all-projects">
-          <div class="project-cards-grid">
-            <!-- KAD UTAMA 1: DESIGNVISUAL (LIVE LINK) -->
-            <article class="sub-glass project-item-card project-featured-card pop-motion-box">
-              <div class="project-card-top">
+        <!-- BAHAGIAN BAWAH: KAD PROJEK SEDIA ADA -->
+        <div class="more-projects-wrap">
+          <div class="section-head more-projects-head">
+            <span class="sec-badge">ADDITIONAL BUILDS</span>
+            <h3 class="pink-cap-heading more-projects-title">MORE SYSTEMS &amp; TECHNICAL WORK</h3>
+          </div>
+
+          <div class="more-projects-grid">
+            <article class="sub-glass more-project-card pop-motion-box">
+              <div class="more-card-top">
                 <span class="step-num">01</span>
-                <span class="project-tag">LIVE WEB PLATFORM</span>
+                <span class="project-tag">WEB &amp; ML</span>
               </div>
-              <h3 class="pink-cap-heading">DESIGNVISUAL FREELANCE PLATFORM</h3>
-              <p class="project-desc">
-                Web platform connecting clients with freelance student designers, built with CodeIgniter 4, Bootstrap 5, MySQL, and structured role-based access control.
-              </p>
-              <div class="project-stack-list">
-                <span class="stack-chip">CodeIgniter 4</span>
-                <span class="stack-chip">Bootstrap 5</span>
-                <span class="stack-chip">MySQL</span>
-              </div>
-              <div class="project-action-row">
-                <a
-                  class="project-live-link"
-                  href="https://designbantu.unisza.work/designvisual/public/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <span>Visit Live System</span>
-                  <span aria-hidden="true">→</span>
-                </a>
-              </div>
-            </article>
-
-            <!-- KAD UTAMA 2: SMARTSTUDYTIMER (LIVE APP LINK) -->
-            <article class="sub-glass project-item-card project-featured-card pop-motion-box">
-              <div class="project-card-top">
-                <span class="step-num">02</span>
-                <span class="project-tag">LIVE STUDY APP</span>
-              </div>
-              <h3 class="pink-cap-heading">SMARTSTUDYTIMER POMODORO APP</h3>
-              <p class="project-desc">
-                Flutter study timer and Pomodoro web/mobile app featuring Firebase authentication, role-based menus, QR code scanning, and camera integration.
-              </p>
-              <div class="project-stack-list">
-                <span class="stack-chip">Flutter &amp; Dart</span>
-                <span class="stack-chip">Firebase Auth</span>
-                <span class="stack-chip">QR &amp; Camera</span>
-              </div>
-              <div class="project-action-row">
-                <a
-                  class="project-live-link"
-                  href="https://alfatihahamid.github.io/smartstudytimer/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <span>Open SmartStudyTimer</span>
-                  <span aria-hidden="true">→</span>
-                </a>
-              </div>
-            </article>
-
-            <article class="sub-glass project-item-card pop-motion-box">
-              <div class="project-card-top">
-                <span class="step-num">03</span>
-                <span class="project-tag">WEB &amp; ML SYSTEM</span>
-              </div>
-              <h3 class="pink-cap-heading">PEDIATRIC BRAIN TUMOR MONITORING &amp; PREDICTION</h3>
-              <p class="project-desc">
+              <h4 class="pink-cap-heading">PEDIATRIC BRAIN TUMOR MONITORING &amp; PREDICTION</h4>
+              <p class="more-card-desc">
                 Web-based symptom monitoring and health record system supporting Admin, Caregiver, and Medical Expert roles alongside a Random Forest model for tumor grade prediction.
               </p>
               <div class="project-stack-list">
@@ -181,13 +215,13 @@
               </div>
             </article>
 
-            <article class="sub-glass project-item-card pop-motion-box">
-              <div class="project-card-top">
-                <span class="step-num">04</span>
+            <article class="sub-glass more-project-card pop-motion-box">
+              <div class="more-card-top">
+                <span class="step-num">02</span>
                 <span class="project-tag">MOBILE APP</span>
               </div>
-              <h3 class="pink-cap-heading">MELATI TRAVEL AGENCY APP</h3>
-              <p class="project-desc">
+              <h4 class="pink-cap-heading">MELATI TRAVEL AGENCY APP</h4>
+              <p class="more-card-desc">
                 Mobile travel agency application built in Flutter with drawer navigation, package listings, destination views, and structured presentation flows.
               </p>
               <div class="project-stack-list">
@@ -197,131 +231,35 @@
               </div>
             </article>
 
-            <article class="sub-glass project-item-card pop-motion-box">
-              <div class="project-card-top">
-                <span class="step-num">05</span>
-                <span class="project-tag">ALGORITHMS &amp; ANALYSIS</span>
+            <article class="sub-glass more-project-card pop-motion-box">
+              <div class="more-card-top">
+                <span class="step-num">03</span>
+                <span class="project-tag">ALGORITHMS &amp; SECURITY</span>
               </div>
-              <h3 class="pink-cap-heading">ACADEMIC RANKING ALGORITHM BENCHMARK</h3>
-              <p class="project-desc">
-                Comparative numerical performance evaluation of Merge Sort, Bubble Sort, Binary Search, and Linear Search applied to a student academic ranking and search system.
+              <h4 class="pink-cap-heading">ALGORITHM BENCHMARK &amp; SECURITY WORK</h4>
+              <p class="more-card-desc">
+                Sorting/search numerical performance benchmarks, manual software testing workflows, and cybersecurity incident &amp; network access analyses.
               </p>
               <div class="project-stack-list">
-                <span class="stack-chip">Sorting &amp; Search</span>
-                <span class="stack-chip">Complexity</span>
-                <span class="stack-chip">Performance</span>
-              </div>
-            </article>
-
-            <article class="sub-glass project-item-card pop-motion-box">
-              <div class="project-card-top">
-                <span class="step-num">06</span>
-                <span class="project-tag">SECURITY &amp; TESTING</span>
-              </div>
-              <h3 class="pink-cap-heading">SOFTWARE TESTING &amp; SECURITY ANALYSIS</h3>
-              <p class="project-desc">
-                Manual testing workflows covering authentication, record CRUD, search/sorting, and password updates, paired with cybersecurity case studies and network restriction analysis.
-              </p>
-              <div class="project-stack-list">
+                <span class="stack-chip">Algorithms</span>
                 <span class="stack-chip">QA &amp; Testing</span>
-                <span class="stack-chip">Access Control</span>
-                <span class="stack-chip">Case Analysis</span>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <!-- PANEL 2: WEB & ML SYSTEMS -->
-        <div class="focus-panel" id="panel-web-systems">
-          <div class="career-panel-stack">
-            <article class="sub-glass career-role-card pop-motion-box">
-              <div class="role-header">
-                <span class="role-num">01</span>
-                <div>
-                  <h3 class="pink-cap-heading">WEB APPLICATIONS &amp; DATABASE SYSTEMS</h3>
-                  <p class="role-subtitle">Full-stack web builds emphasizing clean data modeling, role permissions, and maintainable workflows.</p>
-                </div>
-              </div>
-
-              <div class="career-table-wrap">
-                <table class="career-spec-table">
-                  <thead>
-                    <tr>
-                      <th>Project / Module</th>
-                      <th>Key Focus &amp; Capabilities</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td>
-                        <strong>DesignVisual Platform</strong><br />
-                        <a class="table-inline-link" href="https://designbantu.unisza.work/designvisual/public/" target="_blank" rel="noopener noreferrer">
-                          designbantu.unisza.work/designvisual/public/ →
-                        </a>
-                      </td>
-                      <td>Client-to-designer matching platform built with CodeIgniter 4, Bootstrap 5, MySQL, and role-based access control.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Pediatric Brain Tumor Monitoring System</strong></td>
-                      <td>Multi-role health record and symptom tracking (Admin, Caregiver, Medical Expert) integrated with a Random Forest prediction model.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Relational Database &amp; SQL Systems</strong></td>
-                      <td>Entity-Relationship Diagrams (ERD), relational schemas, SQL joins, and XAMPP/MySQL web system implementations.</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <!-- PANEL 3: MOBILE & SECURITY -->
-        <div class="focus-panel" id="panel-mobile-security">
-          <div class="career-panel-stack">
-            <article class="sub-glass career-role-card pop-motion-box">
-              <div class="role-header">
-                <span class="role-num">02</span>
-                <div>
-                  <h3 class="pink-cap-heading">MOBILE APPS, ALGORITHMS &amp; SECURITY WORK</h3>
-                  <p class="role-subtitle">Cross-platform mobile development, algorithmic efficiency, and security-minded system evaluation.</p>
-                </div>
-              </div>
-
-              <div class="career-table-wrap">
-                <table class="career-spec-table">
-                  <thead>
-                    <tr>
-                      <th>Area</th>
-                      <th>Summary of Work</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td>
-                        <strong>SmartStudyTimer (Flutter)</strong><br />
-                        <a class="table-inline-link" href="https://alfatihahamid.github.io/smartstudytimer/" target="_blank" rel="noopener noreferrer">
-                          alfatihahamid.github.io/smartstudytimer/ →
-                        </a>
-                      </td>
-                      <td>Pomodoro study timer app with Firebase authentication, role-based menus, QR scanning, and camera integration.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Melati Travel Agency (Flutter)</strong></td>
-                      <td>Mobile travel experience featuring drawer navigation, curated packages, and destination views.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Algorithm &amp; Security Studies</strong></td>
-                      <td>Sorting/search benchmarks, manual software testing workflows, and cybersecurity incident &amp; access restriction analysis.</td>
-                    </tr>
-                  </tbody>
-                </table>
+                <span class="stack-chip">Security</span>
               </div>
             </article>
           </div>
         </div>
       </section>
     </main>
+
+    <!-- MODAL BESARKAN GAMBAR BILA DITEKAN -->
+    <div class="image-lightbox" id="imageLightbox" role="dialog" aria-modal="true" aria-label="Enlarged project image" aria-hidden="true">
+      <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+      <div class="lightbox-dialog">
+        <button type="button" class="lightbox-close-btn" id="lightboxClose" aria-label="Close enlarged image">×</button>
+        <img src="" alt="" id="lightboxImg" class="lightbox-full-img" />
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+      </div>
+    </div>
 
     <footer class="footer no-print">
       <div class="container footer-inner">
@@ -340,35 +278,55 @@
       sunBtn.addEventListener("click", () => document.body.classList.add("sunlit-mode"));
     }
 
-    const projectBtns = document.querySelectorAll(".project-top-tabs .focus-pill-btn");
-    const projectPanels = document.querySelectorAll("#sec-project .focus-panel");
+    const lightbox = document.getElementById("imageLightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxCaption = document.getElementById("lightboxCaption");
+    const lightboxClose = document.getElementById("lightboxClose");
+    const lightboxBackdrop = document.getElementById("lightboxBackdrop");
+    const zoomButtons = document.querySelectorAll(".showcase-img-btn");
 
-    function replayProjectPanelMotion(panel) {
-      const animatedBoxes = panel.querySelectorAll(".project-item-card, .career-role-card");
-      animatedBoxes.forEach((box) => {
-        box.style.animation = "none";
-      });
-
-      void panel.offsetWidth;
-
-      animatedBoxes.forEach((box) => {
-        box.style.animation = "";
-      });
+    function openLightbox(src, captionText, altText) {
+      if (!lightbox || !lightboxImg) return;
+      lightboxImg.src = src;
+      lightboxImg.alt = altText || captionText || "Enlarged preview";
+      if (lightboxCaption) {
+        lightboxCaption.textContent = captionText || "";
+      }
+      lightbox.classList.add("is-open");
+      lightbox.setAttribute("aria-hidden", "false");
     }
 
-    projectBtns.forEach((btn) => {
+    function closeLightbox() {
+      if (!lightbox || !lightboxImg) return;
+      lightbox.classList.remove("is-open");
+      lightbox.setAttribute("aria-hidden", "true");
+      lightboxImg.src = "";
+    }
+
+    zoomButtons.forEach((btn) => {
       btn.addEventListener("click", () => {
-        const targetId = btn.getAttribute("data-target");
-        projectBtns.forEach((b) => b.classList.remove("is-active"));
-        btn.classList.add("is-active");
-        projectPanels.forEach((panel) => {
-          const isMatch = panel.id === targetId;
-          panel.classList.toggle("is-visible", isMatch);
-          if (isMatch) {
-            replayProjectPanelMotion(panel);
-          }
-        });
+        const thumb = btn.querySelector("img");
+        const fullSrc = btn.getAttribute("data-full-src") || (thumb ? thumb.src : "");
+        const caption = btn.getAttribute("data-caption") || (thumb ? thumb.alt : "");
+        const altText = thumb ? thumb.alt : caption;
+        if (fullSrc) {
+          openLightbox(fullSrc, caption, altText);
+        }
       });
+    });
+
+    if (lightboxClose) {
+      lightboxClose.addEventListener("click", closeLightbox);
+    }
+
+    if (lightboxBackdrop) {
+      lightboxBackdrop.addEventListener("click", closeLightbox);
+    }
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && lightbox && lightbox.classList.contains("is-open")) {
+        closeLightbox();
+      }
     });
   </script>
 </body>
