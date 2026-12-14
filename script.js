@@ -301,3 +301,33 @@ if (scrollMouseBtn) {
 
   requestAnimationFrame(animate);
 })();
+
+// 1. Selaraskan kedudukan tepat .celestial-bar di bawah .topbar
+function syncCelestialPosition() {
+  const topbar = document.querySelector(".topbar");
+  const celestialBar = document.querySelector(".celestial-bar");
+  if (topbar && celestialBar) {
+    celestialBar.style.top = `${topbar.offsetHeight}px`;
+  }
+}
+
+window.addEventListener("load", syncCelestialPosition);
+window.addEventListener("resize", syncCelestialPosition);
+
+// 2. Kawalan butang Moon & Sun (lebih kemas & konsisten)
+const moonTrigger = document.getElementById("moonTrigger");
+const sunTrigger = document.getElementById("sunTrigger");
+
+if (moonTrigger && sunTrigger) {
+  moonTrigger.addEventListener("click", () => {
+    document.body.classList.remove("sunlit-mode");
+    moonTrigger.classList.add("is-active");
+    sunTrigger.classList.remove("is-active");
+  });
+
+  sunTrigger.addEventListener("click", () => {
+    document.body.classList.add("sunlit-mode");
+    sunTrigger.classList.add("is-active");
+    moonTrigger.classList.remove("is-active");
+  });
+}

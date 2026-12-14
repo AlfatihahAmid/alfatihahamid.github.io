@@ -1,0 +1,219 @@
+/* ==========================================================================
+   HOME.CSS — GAYA KHAS HALAMAN HOME (INDEX.HTML)
+   ========================================================================== */
+
+/* 2-TONE NAV BAR (DARK AT TOP, BRIGHTER AT BOTTOM) */
+.topbar {
+  background: linear-gradient(
+    180deg,
+    rgba(12, 3, 15, 0.96) 0%,
+    rgba(68, 19, 76, 0.9) 100%
+  ) !important;
+  border-bottom: 1px solid rgba(251, 207, 232, 0.35) !important;
+}
+
+/* BULAN & MATAHARI DI BAWAH NAV BAR */
+.celestial-bar {
+  position: sticky;
+  top: 66px;
+  z-index: 990;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    rgba(16, 5, 20, 0.92) 0%,
+    rgba(92, 27, 94, 0.8) 50%,
+    rgba(244, 114, 182, 0.28) 100%
+  );
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(249, 168, 212, 0.24);
+  padding: 5px 16px;
+}
+
+.celestial-track {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.celestial-divider {
+  width: 48px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(251, 207, 232, 0.2),
+    rgba(255, 255, 255, 0.85),
+    rgba(253, 224, 71, 0.75)
+  );
+}
+
+@keyframes gentleDrift {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-2px) rotate(6deg);
+  }
+}
+
+.celestial-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(251, 207, 232, 0.3);
+  color: #fff7fb;
+  border-radius: 999px;
+  padding: 3px 11px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.celestial-btn svg {
+  width: 14px;
+  height: 14px;
+  animation: gentleDrift 3.6s ease-in-out infinite;
+}
+
+.moon-btn svg {
+  color: #fbcfe8;
+  filter: drop-shadow(0 0 6px rgba(251, 207, 232, 0.8));
+}
+
+.sun-btn svg {
+  color: #fde047;
+  filter: drop-shadow(0 0 7px rgba(253, 224, 71, 0.85));
+  animation-delay: 1.5s;
+}
+
+.celestial-btn:hover,
+.celestial-btn:active {
+  transform: translateY(-2px) scale(1.05);
+  background: rgba(244, 114, 182, 0.25);
+  box-shadow: 0 0 14px rgba(249, 168, 212, 0.45);
+}
+
+body.sunlit-mode {
+  background-color: #2b0d33;
+  background-image:
+    radial-gradient(circle at 20% 15%, rgba(251, 207, 232, 0.38), transparent 48%),
+    radial-gradient(circle at 80% 18%, rgba(253, 224, 71, 0.22), transparent 45%),
+    linear-gradient(180deg, #4a1554 0%, #260b2e 60%, #17061c 100%);
+}
+
+/* SUSUNAN SEKSYEN HOME */
+.home-sections-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+/* GERAKAN TIMBUL / BERDENYUT LEMBUT PADA GAMBAR & KOTAK */
+@keyframes softPopDrift {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-7px) scale(1.012);
+  }
+}
+
+.photo-float-anim {
+  animation: softPopDrift 4.2s ease-in-out infinite;
+}
+
+.pop-motion-box {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.28s ease,
+              border-color 0.28s ease;
+}
+
+.pop-motion-box:hover,
+.pop-motion-box:active,
+.pop-motion-box.is-popped {
+  transform: translateY(-6px) scale(1.012);
+  border-color: var(--border-strong);
+  box-shadow:
+    0 20px 48px rgba(236, 72, 153, 0.34),
+    0 0 24px rgba(249, 168, 212, 0.24);
+}
+
+/* SKILLS DENGAN GARISAN BERSINAR & BERGERAK */
+.skill-line-track {
+  position: relative;
+  overflow: hidden;
+  padding-block: 16px;
+  mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+}
+
+.glow-rail {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 2px;
+  transform: translateY(-50%);
+  background: linear-gradient(
+    90deg,
+    rgba(236, 72, 153, 0.18),
+    rgba(249, 168, 212, 0.9),
+    rgba(236, 72, 153, 0.95),
+    rgba(249, 168, 212, 0.9),
+    rgba(236, 72, 153, 0.18)
+  );
+  box-shadow: 0 0 14px rgba(244, 114, 182, 0.75);
+  z-index: 0;
+}
+
+@keyframes moveSkillsTrack {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.skill-marquee {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: max-content;
+  animation: moveSkillsTrack 24s linear infinite;
+}
+
+.skill-line-track:hover .skill-marquee {
+  animation-play-state: paused;
+}
+
+.skill-pill-node {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  background: rgba(24, 9, 28, 0.96);
+  border: 1px solid var(--border-strong);
+  color: #ffffff;
+  font-size: 0.84rem;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 0 16px rgba(236, 72, 153, 0.32);
+}
+
+.skill-pill-node::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #fbcfe8;
+  box-shadow: 0 0 8px #fbcfe8;
+}
