@@ -343,10 +343,24 @@ body.sunlit-mode {
 }
 
 /* ==========================================================================
-   BAHAGIAN BAWAH (GAYA GAMBAR 1 + WARNA TEMA ASAL)
+   BAHAGIAN BAWAH (SECTION A : INTERESTS AND CAREER DIRECTION)
    ========================================================================== */
 .next-focus-sec {
   padding-top: 14px;
+}
+
+.section-a-header {
+  margin-bottom: 14px;
+  padding-inline: 4px;
+}
+
+.section-a-title {
+  color: #ffffff;
+  font-size: clamp(1.1rem, 2.2vw, 1.55rem);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-shadow: 0 0 14px rgba(244, 114, 182, 0.35);
 }
 
 .next-focus-card {
