@@ -1,241 +1,285 @@
 /* ==========================================================================
-   CONTACT.CSS — GAYA HALAMAN CONTACT (CONTACT.HTML)
+   CONTACT.CSS — GAYA HALAMAN CONTACT ME (CONTACT.HTML)
    ========================================================================== */
 
 .contact-main {
   padding-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 
-.contact-shell-card {
-  padding: clamp(24px, 4vw, 40px);
+/* BANNER KOMPUTER DI ATAS */
+.contact-banner-card {
+  padding: clamp(14px, 2.5vw, 22px);
+  border-radius: 22px;
+  overflow: hidden;
 }
 
-.contact-layout-grid {
+.contact-computer-frame {
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(249, 168, 212, 0.35);
+  box-shadow: 0 12px 28px rgba(219, 39, 119, 0.22);
+}
+
+.contact-computer-img {
+  display: block;
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.contact-computer-frame:hover .contact-computer-img {
+  transform: scale(1.03);
+}
+
+/* KAD UTAMA CONTACT ME */
+.contact-me-card {
+  padding: clamp(26px, 4vw, 44px);
+  border-radius: 22px;
+}
+
+.contact-me-header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 32px;
+}
+
+.contact-me-title {
+  font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  margin-bottom: 12px;
+}
+
+.contact-me-intro {
+  color: var(--text);
+  font-size: clamp(0.94rem, 1.4vw, 1.04rem);
+  line-height: 1.7;
+}
+
+/* SUSUNAN KIRI (PAUTAN) & KANAN (GAMBAR SENDIRI) */
+.contact-me-grid {
   display: grid;
-  grid-template-columns: 0.92fr 1.18fr;
-  gap: 22px;
-  align-items: start;
-  margin-top: 8px;
+  grid-template-columns: 1fr 0.95fr;
+  gap: 32px;
+  align-items: center;
 }
 
-.contact-info-stack {
+.contact-channels-col {
   display: flex;
   flex-direction: column;
   gap: 18px;
 }
 
-.contact-info-card,
-.contact-form-card {
-  padding: clamp(20px, 3vw, 28px);
-  border-radius: 18px;
+.contact-channel-item {
   display: flex;
-  flex-direction: column;
+  align-items: center;
   gap: 18px;
-}
-
-.contact-item-list {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
-.contact-item-row {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  padding: 12px 14px;
-  border-radius: 12px;
+  padding: 12px 16px;
+  border-radius: 16px;
   background: rgba(244, 114, 182, 0.08);
-  border: 1px solid rgba(249, 168, 212, 0.22);
-  transition: transform 0.22s ease, border-color 0.22s ease;
+  border: 1px solid rgba(249, 168, 212, 0.24);
+  text-decoration: none;
+  color: #ffffff;
+  transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
-.contact-item-row:hover {
-  transform: translateY(-2px);
-  border-color: rgba(251, 207, 232, 0.45);
+.contact-channel-item:hover {
+  transform: translateX(6px);
+  background: rgba(244, 114, 182, 0.16);
+  border-color: rgba(251, 207, 232, 0.55);
+  box-shadow: 0 8px 20px rgba(219, 39, 119, 0.22);
 }
 
-.contact-icon {
+.channel-badge {
   flex: 0 0 auto;
-  width: 36px;
-  height: 36px;
-  border-radius: 10px;
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  color: #f9a8d4;
-  background: rgba(244, 114, 182, 0.16);
-  border: 1px solid rgba(249, 168, 212, 0.34);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  transition: transform 0.25s ease;
 }
 
-.contact-icon svg {
-  width: 18px;
-  height: 18px;
+.contact-channel-item:hover .channel-badge {
+  transform: scale(1.06) rotate(-2deg);
 }
 
-.contact-label {
-  display: block;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  color: #f9a8d4;
-  margin-bottom: 2px;
+.channel-badge svg {
+  width: 26px;
+  height: 26px;
 }
 
-.contact-value,
-.contact-value-link {
+.channel-github {
+  background: #ffffff;
+  color: #111827;
+}
+
+.channel-linkedin {
+  background: #0a66c2;
   color: #ffffff;
-  font-size: 0.9rem;
-  line-height: 1.5;
-  text-decoration: none;
 }
 
-.contact-value-link:hover {
-  color: #fbcfe8;
-  text-decoration: underline;
+.channel-instagram {
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285aeb 90%);
+  color: #ffffff;
 }
 
-.contact-links-stack {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
+.channel-email {
+  background: #ffffff;
+  color: #111827;
 }
 
-.contact-link-pill {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 12px 16px;
-  border-radius: 12px;
-  background: rgba(244, 114, 182, 0.12);
-  border: 1px solid rgba(249, 168, 212, 0.32);
-  color: #fbcfe8;
-  font-size: 0.9rem;
+.channel-text {
+  font-size: clamp(0.95rem, 1.5vw, 1.08rem);
   font-weight: 600;
-  text-decoration: none;
-  transition: transform 0.22s ease, background 0.22s ease, box-shadow 0.22s ease;
-}
-
-.contact-link-pill:hover {
-  transform: translateX(3px);
-  background: rgba(244, 114, 182, 0.22);
-  box-shadow: 0 0 14px rgba(244, 114, 182, 0.28);
-}
-
-.contact-arrow {
-  color: #f9a8d4;
-  font-weight: 700;
-}
-
-/* BORANG HUBUNGAN */
-.contact-form {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.form-row-two {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-}
-
-.form-field {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.form-field label {
   color: #fbcfe8;
-  font-size: 0.86rem;
-  font-weight: 700;
+  word-break: break-word;
 }
 
-.form-field input,
-.form-field select,
-.form-field textarea {
-  width: 100%;
-  padding: 11px 14px;
-  border-radius: 12px;
-  border: 1px solid rgba(249, 168, 212, 0.32);
-  background: rgba(20, 6, 25, 0.55);
-  color: #ffffff;
-  font-family: inherit;
-  font-size: 0.9rem;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
-}
-
-.form-field input::placeholder,
-.form-field textarea::placeholder {
-  color: rgba(251, 207, 232, 0.52);
-}
-
-.form-field input:focus,
-.form-field select:focus,
-.form-field textarea:focus {
-  outline: none;
-  border-color: #f9a8d4;
-  box-shadow: 0 0 0 3px rgba(244, 114, 182, 0.2);
-}
-
-.form-actions {
+/* GAMBAR SENDIRI + AKSEN PINK + IKON TELEFON BERGERAK */
+.contact-portrait-col {
   display: flex;
   align-items: center;
-  justify-content: flex-end;
+  justify-content: center;
 }
 
-.contact-submit-btn {
-  padding: 11px 22px;
-  border-radius: 999px;
-  border: 1px solid rgba(251, 207, 232, 0.65);
-  background: linear-gradient(135deg, rgba(219, 39, 119, 0.72), rgba(244, 114, 182, 0.58));
-  color: #ffffff;
-  font-family: inherit;
-  font-size: 0.9rem;
-  font-weight: 700;
-  cursor: pointer;
-  box-shadow: 0 0 16px rgba(244, 114, 182, 0.3);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+.portrait-stage {
+  position: relative;
+  width: 100%;
+  max-width: 340px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.contact-submit-btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 0 22px rgba(244, 114, 182, 0.5);
+.portrait-back-shape {
+  position: absolute;
+  inset: 24px 10px 10px 24px;
+  border-radius: 34px;
+  background: linear-gradient(135deg, rgba(244, 114, 182, 0.42), rgba(219, 39, 119, 0.28));
+  border: 1px solid rgba(251, 207, 232, 0.45);
+  transform: rotate(-8deg);
+  z-index: 0;
+  animation: portraitBlobDrift 4.5s ease-in-out infinite;
 }
 
-.form-status-box {
-  display: none;
-  padding: 12px 14px;
-  border-radius: 12px;
-  font-size: 0.88rem;
-  line-height: 1.5;
+.portrait-photo-card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  border-radius: 28px;
+  overflow: hidden;
+  border: 2px solid rgba(251, 207, 232, 0.65);
+  box-shadow: 0 14px 30px rgba(219, 39, 119, 0.3);
+  background: rgba(20, 6, 25, 0.5);
 }
 
-.form-status-box.is-visible {
+.portrait-photo-img {
   display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center top;
 }
 
-.form-status-box.is-success {
-  background: rgba(244, 114, 182, 0.16);
-  border: 1px solid rgba(251, 207, 232, 0.55);
-  color: #ffffff;
-}
-
-.form-status-box.is-error {
-  background: rgba(219, 39, 119, 0.28);
-  border: 1px solid rgba(249, 168, 212, 0.7);
+.phone-float-icon {
+  position: absolute;
+  z-index: 2;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   color: #fbcfe8;
+  background: rgba(244, 114, 182, 0.22);
+  border: 1px solid rgba(251, 207, 232, 0.6);
+  box-shadow: 0 0 18px rgba(244, 114, 182, 0.4);
+  backdrop-filter: blur(8px);
 }
 
-@media (max-width: 900px) {
-  .contact-layout-grid {
-    grid-template-columns: 1fr;
+.phone-float-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.phone-top-right {
+  top: 4px;
+  right: 4px;
+  animation: phonePopTop 2.6s ease-in-out infinite;
+}
+
+.phone-bottom-left {
+  bottom: 6px;
+  left: 4px;
+  animation: phonePopBottom 2.8s ease-in-out infinite;
+}
+
+@keyframes portraitBlobDrift {
+  0%, 100% {
+    transform: rotate(-8deg) scale(1);
+  }
+  50% {
+    transform: rotate(-5deg) scale(1.03);
   }
 }
 
-@media (max-width: 600px) {
-  .form-row-two {
+@keyframes phonePopTop {
+  0%, 100% {
+    transform: translate(0, 0) scale(1) rotate(0deg);
+  }
+  50% {
+    transform: translate(4px, -6px) scale(1.1) rotate(8deg);
+  }
+}
+
+@keyframes phonePopBottom {
+  0%, 100% {
+    transform: translate(0, 0) scale(1) rotate(0deg);
+  }
+  50% {
+    transform: translate(-4px, 6px) scale(1.1) rotate(-8deg);
+  }
+}
+
+@media (max-width: 860px) {
+  .contact-me-grid {
     grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .portrait-stage {
+    max-width: 290px;
+  }
+}
+
+@media (max-width: 540px) {
+  .channel-badge {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+  }
+
+  .channel-badge svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .phone-float-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .phone-float-icon svg {
+    width: 20px;
+    height: 20px;
   }
 }
