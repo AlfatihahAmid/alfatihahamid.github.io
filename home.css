@@ -74,6 +74,12 @@
   transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
 }
 
+.celestial-btn.is-active {
+  background: rgba(244, 114, 182, 0.26);
+  border-color: rgba(251, 207, 232, 0.65);
+  box-shadow: 0 0 12px rgba(249, 168, 212, 0.35);
+}
+
 .celestial-btn svg {
   width: 14px;
   height: 14px;
@@ -107,7 +113,7 @@ body.sunlit-mode {
 }
 
 /* ==========================================================================
-   SUSUNAN PROFIL IKUT RUJUKAN (WARNA TEMA ASAL)
+   SUSUNAN PROFIL IKUT RUJUKAN (WARNA TEMA ASAL + IKON RAMA-RAMA TERBANG)
    ========================================================================== */
 .profile-layout-sec {
   padding-top: 24px;
@@ -125,7 +131,7 @@ body.sunlit-mode {
   align-items: center;
 }
 
-/* KIRI: GAMBAR + KOTAK CONDONG BELAKANG + RAMA-RAMA KECIL */
+/* KIRI: GAMBAR + KOTAK CONDONG BELAKANG + IKON RAMA-RAMA BERGERAK */
 .ref-photo-col {
   position: relative;
   display: flex;
@@ -168,41 +174,86 @@ body.sunlit-mode {
 
 .ref-butterfly {
   position: absolute;
-  width: 28px;
-  height: 26px;
+  width: 30px;
+  height: 28px;
   z-index: 3;
   pointer-events: none;
+  filter: drop-shadow(0 0 8px rgba(244, 114, 182, 0.45));
 }
 
-.ref-bf-top {
-  top: 2px;
-  right: 12px;
-  transform: rotate(15deg);
-  animation: bfDriftTop 4s ease-in-out infinite;
+.bf-wing-left {
+  transform-origin: 24px 23px;
+  animation: wingFlapLeft 0.9s ease-in-out infinite;
 }
 
-.ref-bf-bottom {
-  bottom: 2px;
-  left: 6px;
-  transform: rotate(-18deg);
-  animation: bfDriftBottom 4.5s ease-in-out infinite;
+.bf-wing-right {
+  transform-origin: 24px 23px;
+  animation: wingFlapRight 0.9s ease-in-out infinite;
 }
 
-@keyframes bfDriftTop {
+@keyframes wingFlapLeft {
   0%, 100% {
-    transform: translateY(0px) rotate(15deg);
+    transform: rotateY(0deg) rotate(0deg);
   }
   50% {
-    transform: translateY(-4px) rotate(21deg);
+    transform: rotateY(42deg) rotate(-4deg);
   }
 }
 
-@keyframes bfDriftBottom {
+@keyframes wingFlapRight {
   0%, 100% {
-    transform: translateY(0px) rotate(-18deg);
+    transform: rotateY(0deg) rotate(0deg);
   }
   50% {
-    transform: translateY(-4px) rotate(-12deg);
+    transform: rotateY(-42deg) rotate(4deg);
+  }
+}
+
+.ref-bf-fly-1 {
+  top: 4px;
+  right: 10px;
+  animation: flyAroundTop 7.5s ease-in-out infinite;
+}
+
+.ref-bf-fly-2 {
+  bottom: 4px;
+  left: 4px;
+  animation: flyAroundBottom 8.5s ease-in-out infinite;
+}
+
+@keyframes flyAroundTop {
+  0% {
+    transform: translate(0px, 0px) rotate(14deg);
+  }
+  25% {
+    transform: translate(12px, -10px) rotate(22deg);
+  }
+  50% {
+    transform: translate(4px, -18px) rotate(8deg);
+  }
+  75% {
+    transform: translate(-10px, -8px) rotate(-6deg);
+  }
+  100% {
+    transform: translate(0px, 0px) rotate(14deg);
+  }
+}
+
+@keyframes flyAroundBottom {
+  0% {
+    transform: translate(0px, 0px) rotate(-16deg);
+  }
+  25% {
+    transform: translate(-12px, 8px) rotate(-24deg);
+  }
+  50% {
+    transform: translate(-4px, 16px) rotate(-10deg);
+  }
+  75% {
+    transform: translate(10px, 6px) rotate(4deg);
+  }
+  100% {
+    transform: translate(0px, 0px) rotate(-16deg);
   }
 }
 
