@@ -434,97 +434,143 @@ body.sunlit-mode {
 }
 
 /* ==========================================================================
-   PANEL SKILLS — TECHNICAL & PERSONAL (BUKAN TABLE, ADA GARISAN & BERGERAK)
+   PANEL SKILLS — GARISAN WARNA BERGERAK SETIAP KALI DIBUKA
    ========================================================================== */
 .skills-split-wrap {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
-  gap: 24px;
+  gap: 28px;
   align-items: stretch;
 }
 
 .skills-column {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 14px;
 }
 
-.skills-col-title {
+.skills-subhead-row {
   text-align: center;
-  color: #fbcfe8;
-  font-size: 1.08rem;
-  font-weight: 700;
-  margin-bottom: 4px;
 }
 
-.skills-motion-list {
+.skills-col-heading {
+  display: inline-block;
+  color: #ffffff;
+  font-size: 1.12rem;
+  font-weight: 700;
+  padding-bottom: 4px;
+  border-bottom: 2px solid rgba(244, 114, 182, 0.55);
+}
+
+.skills-cols-caption {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.84rem;
+  color: var(--muted);
+  padding: 4px 2px 8px;
+  border-bottom: 1px solid rgba(249, 168, 212, 0.16);
+}
+
+.skill-bar-list {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 16px;
+  padding-top: 4px;
 }
 
-.skill-motion-row {
-  position: relative;
-  display: flex;
+.skill-bar-item {
+  display: grid;
+  grid-template-columns: 132px 1fr 48px;
   align-items: center;
-  justify-content: space-between;
-  padding: 13px 18px;
-  border-radius: 14px;
-  border-left: 3px solid rgba(249, 168, 212, 0.75);
+  gap: 14px;
 }
 
-.skill-name {
+.skill-bar-label {
   color: #ffffff;
-  font-size: 0.94rem;
+  font-size: 0.92rem;
   font-weight: 600;
 }
 
-.skill-level-pill {
-  padding: 4px 12px;
+.skill-line-track-wrap {
+  position: relative;
+  height: 7px;
   border-radius: 999px;
-  background: rgba(244, 114, 182, 0.18);
-  border: 1px solid rgba(249, 168, 212, 0.45);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(249, 168, 212, 0.2);
+  overflow: hidden;
+}
+
+.skill-line-fill {
+  position: relative;
+  display: block;
+  width: 0%;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    #ec4899 0%,
+    #f472b6 50%,
+    #fbcfe8 100%
+  );
+  background-size: 200% 100%;
+  box-shadow: 0 0 12px rgba(244, 114, 182, 0.75);
+  transition: width 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.focus-panel.is-visible .skill-line-fill {
+  width: var(--target-w);
+  animation: skillColorShift 2.6s ease-in-out infinite;
+}
+
+.skill-line-fill::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 24px;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.85));
+  animation: skillSparkSweep 1.8s ease-in-out infinite;
+}
+
+@keyframes skillColorShift {
+  0%, 100% {
+    background-position: 0% 50%;
+    filter: brightness(1);
+  }
+  50% {
+    background-position: 100% 50%;
+    filter: brightness(1.18);
+  }
+}
+
+@keyframes skillSparkSweep {
+  0% {
+    opacity: 0.25;
+    transform: translateX(-18px);
+  }
+  50% {
+    opacity: 1;
+    transform: translateX(0px);
+  }
+  100% {
+    opacity: 0.25;
+    transform: translateX(18px);
+  }
+}
+
+.skill-bar-pct {
+  text-align: right;
   color: #fbcfe8;
-  font-size: 0.84rem;
+  font-size: 0.88rem;
   font-weight: 700;
-  box-shadow: 0 0 12px rgba(244, 114, 182, 0.25);
-}
-
-@keyframes skillRowDriftA {
-  0%, 100% {
-    transform: translateX(0px);
-  }
-  50% {
-    transform: translateX(6px);
-  }
-}
-
-@keyframes skillRowDriftB {
-  0%, 100% {
-    transform: translateX(0px);
-  }
-  50% {
-    transform: translateX(-6px);
-  }
-}
-
-.skill-drift-a {
-  animation: skillRowDriftA 4.6s ease-in-out infinite;
-}
-
-.skill-drift-b {
-  animation: skillRowDriftB 5.2s ease-in-out infinite;
-}
-
-.skills-motion-list:hover .skill-motion-row {
-  animation-play-state: paused;
 }
 
 /* GARISAN PEMISAH TENGAH BERSINAR & BERGERAK */
 .skills-center-divider {
   position: relative;
   width: 2px;
-  min-height: 260px;
+  min-height: 240px;
   background: rgba(249, 168, 212, 0.22);
   border-radius: 999px;
   overflow: hidden;
