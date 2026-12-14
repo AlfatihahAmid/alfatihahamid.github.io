@@ -3,162 +3,293 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Part H — Supporting Evidence and References | Alfatihah Amid</title>
+  <title>Evidence — Supporting Evidence &amp; References | Alfatihah Amid</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="career.css" />
+  <link rel="stylesheet" href="evidence.css" />
 </head>
 <body>
   <div class="app-layout" id="appLayout">
+    <!-- TOP NAVIGATION BAR (7 TABS, 2-TONE DARK & BRIGHT) -->
     <header class="topbar no-print">
       <div class="topbar-inner">
-        <a href="index.html" class="brand">
+        <a href="index.html" class="brand" id="brandHome">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M35 35C29 22 18 11 14 14C10 17 17 29 26 35C18 35 12 39 14 44C16 49 26 46 35 37" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M35 35C41 21 51 12 53 16C55 20 46 29 37 35C45 36 50 40 47 45C44 49 38 45 35 37" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M35 36C34 42 32 47 30 51" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" />
+              <path d="M35 35C38 30 42 27 45 28C47 29 46 32 43 32C41 32 41 30 42 29" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+              <path d="M28 45C20 45 11 49 12 55C13 60 24 60 31 56C37 52 37 46 33 45C29 44 27 48 30 51" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-dasharray="3.2 3.2" />
+              <path d="M12 24L13.3 27.2L16.5 28.5L13.3 29.8L12 33L10.7 29.8L7.5 28.5L10.7 27.2L12 24Z" fill="currentColor" />
+              <path d="M51 22L51.9 24.3L54.2 25.2L51.9 26.1L51 28.4L50.1 26.1L47.8 25.2L50.1 24.3L51 22Z" fill="currentColor" />
+              <path d="M46 49L46.8 51L48.8 51.8L46.8 52.6L46 54.6L45.2 52.6L43.2 51.8L45.2 51L46 49Z" fill="currentColor" />
+              <circle cx="56" cy="30" r="1.6" fill="currentColor" />
+              <circle cx="21" cy="54" r="1.4" fill="currentColor" />
+            </svg>
+          </span>
           <span class="brand-text">
             <span class="brand-title">ALFATIHAH AMID</span>
           </span>
         </a>
+
         <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
           <span></span>
           <span></span>
           <span></span>
         </button>
+
         <div class="nav-wrap" id="navWrap">
           <ul class="nav-list">
-            <li><a class="nav-btn" href="index.html#profile-hero">Profile</a></li>
-            <li><a class="nav-btn" href="part-a.html">About</a></li>
-            <li><a class="nav-btn" href="part-b.html">Career Exploration</a></li>
-            <li><a class="nav-btn" href="part-c.html">Selected Career</a></li>
-            <li><a class="nav-btn" href="part-d.html">Future Prospects</a></li>
-            <li><a class="nav-btn" href="part-e.html">Skills &amp; Gaps</a></li>
-            <li><a class="nav-btn" href="part-f.html">Career Plan</a></li>
-            <li><a class="nav-btn" href="part-g.html">Reflection</a></li>
-            <li><a class="nav-btn active" href="part-h.html">Evidence &amp; Refs</a></li>
+            <li><a class="nav-btn" href="index.html">Home</a></li>
+            <li><a class="nav-btn" href="career.html">Career</a></li>
+            <li><a class="nav-btn" href="growth.html">Growth</a></li>
+            <li><a class="nav-btn" href="project.html">Projects</a></li>
+            <li><a class="nav-btn" href="highlights.html">Highlights</a></li>
+            <li><a class="nav-btn active" href="evidence.html">Evidence</a></li>
+            <li><a class="nav-btn" href="contact.html">Contact</a></li>
           </ul>
         </div>
       </div>
     </header>
 
-    <main class="container main-content">
-      <section class="section-panel active" id="sec-h">
+    <!-- JALUR BULAN & MATAHARI DI BAWAH NAV BAR -->
+    <div class="celestial-bar no-print" aria-label="Moon and sun day-night accent">
+      <div class="celestial-track">
+        <button type="button" class="celestial-btn moon-btn" id="moonTrigger" title="Dark / Night Mode" aria-label="Dark / Night Mode">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span>Moon</span>
+        </button>
+
+        <span class="celestial-divider"></span>
+
+        <button type="button" class="celestial-btn sun-btn" id="sunTrigger" title="Bright / Day Mode" aria-label="Bright / Day Mode">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <span>Sun</span>
+        </button>
+      </div>
+    </div>
+
+    <main class="container main-content evidence-main">
+      <section class="glass-card evidence-shell-card pop-motion-box" id="sec-evidence">
         <div class="section-head">
-          <span class="sec-badge">SECTION H</span>
-          <h2>Supporting Evidence and References</h2>
-          <p><strong>Selected Career:</strong> Secure Software Developer</p>
+          <span class="sec-badge">SUPPORTING PROOF &amp; SOURCES</span>
+          <h2>Evidence &amp; References</h2>
         </div>
 
-        <div class="grid-2">
-          <article class="sub-glass">
-            <span class="step-num">01</span>
-            <h4>Actual Job Advertisements</h4>
-            <p class="sec-c-text">
-              Job postings for Software Developer, Secure Software Developer, and Application Security roles showing industry requirements such as programming, SQL, Git, secure coding, and vulnerability remediation.
-            </p>
-            <p class="sec-c-sublabel">Evidence: [Add job ad title, company, URL &amp; date accessed]</p>
-          </article>
-
-          <article class="sub-glass">
-            <span class="step-num">02</span>
-            <h4>Screenshots from Career Websites</h4>
-            <p class="sec-c-text">
-              Screenshots and notes from career portals or job boards illustrating role expectations, required skills, and career progression pathways.
-            </p>
-            <p class="sec-c-sublabel">Evidence: [Add screenshot image path / portal link]</p>
-          </article>
-
-          <article class="sub-glass">
-            <span class="step-num">03</span>
-            <h4>Professional-Body Information</h4>
-            <ul class="clean-list">
-              <li><strong>OWASP Foundation:</strong> Application security standards, secure coding guidelines, and OWASP Top 10 web risks.</li>
-              <li><strong>ISC2:</strong> Cybersecurity standards and secure software development lifecycle (SDLC) resources.</li>
-            </ul>
-          </article>
-
-          <article class="sub-glass">
-            <span class="step-num">04</span>
-            <h4>Certification Requirements</h4>
-            <ul class="clean-list">
-              <li><strong>CompTIA Security+:</strong> Foundational knowledge in network security, access control, cryptography, and threat mitigation.</li>
-              <li><strong>CSSLP (ISC2):</strong> Security integration across software requirements, design, coding, testing, and deployment.</li>
-            </ul>
-          </article>
-
-          <article class="sub-glass">
-            <span class="step-num">05</span>
-            <h4>Industry Reports</h4>
-            <p class="sec-c-text">
-              Reports and articles highlighting trends in cloud computing security, AI-assisted coding risks, and increasing cyber threats.
-            </p>
-            <p class="sec-c-sublabel">Evidence: [Add report title, publisher, year &amp; URL]</p>
-          </article>
-
-          <article class="sub-glass">
-            <span class="step-num">06</span>
-            <h4>Training Opportunities</h4>
-            <p class="sec-c-text">
-              Online courses, secure coding exercises, workshops, and digital learning modules that support continuous skill development.
-            </p>
-            <p class="sec-c-sublabel">Evidence: [Add course/workshop name, platform &amp; date]</p>
-          </article>
-
-          <article class="sub-glass">
-            <span class="step-num">07</span>
-            <h4>CV / Resume</h4>
-            <p class="sec-c-text">
-              Updated CV / Resume highlighting academic background at UniSZA, technical skills, work experience, and software projects.
-            </p>
-            <p class="sec-c-sublabel">Evidence: [Add CV file link or summary]</p>
-          </article>
-
-          <article class="sub-glass">
-            <span class="step-num">08</span>
-            <h4>LinkedIn or Professional Profile</h4>
-            <p class="sec-c-text">
-              Professional profile displaying academic track, computing competencies, and completed projects.
-            </p>
-            <p class="sec-c-sublabel">Evidence: [Add LinkedIn / GitHub profile URL]</p>
-          </article>
-
-          <article class="sub-glass">
-            <span class="step-num">09</span>
-            <h4>Certificates</h4>
-            <p class="sec-c-text">
-              Certificates of completion or participation from courses, seminars, or technical programmes.
-            </p>
-            <p class="sec-c-sublabel">Evidence: [Add certificate names &amp; dates]</p>
-          </article>
-
-          <article class="sub-glass">
-            <span class="step-num">10</span>
-            <h4>Relevant Personal Projects</h4>
-            <ul class="clean-list">
-              <li><strong>Childhood Brain Tumor Symptom Monitoring &amp; Health Record System:</strong> Role-based web platform with health record tracking, report generation, and predictive modeling.</li>
-              <li><strong>MeowHaven &amp; DesignBantu:</strong> Multi-role applications built with structured databases and role-based access control.</li>
-              <li><strong>Software Testing &amp; Cybersecurity Case Study:</strong> Manual test cases/execution reports and cybersecurity incident analysis.</li>
-            </ul>
-          </article>
+        <!-- 3 KOTAK PILIHAN DI ATAS -->
+        <div class="focus-tabs-row evidence-top-tabs" role="tablist" aria-label="Evidence sections">
+          <button type="button" class="focus-pill-btn is-active" data-target="panel-supporting-evidence">
+            Supporting Evidence
+          </button>
+          <button type="button" class="focus-pill-btn" data-target="panel-references">
+            References
+          </button>
+          <button type="button" class="focus-pill-btn" data-target="panel-verification">
+            Portfolio Verification
+          </button>
         </div>
 
-        <article class="glass-card sec-c-conclusion" style="margin-top: 22px;">
-          <div class="sec-c-card-head">
-            <span class="step-num">REFERENCES</span>
-            <h3>References</h3>
+        <!-- PANEL 1: SUPPORTING EVIDENCE -->
+        <div class="focus-panel is-visible" id="panel-supporting-evidence">
+          <div class="career-panel-stack">
+            <article class="sub-glass career-role-card pop-motion-box">
+              <div class="role-header">
+                <span class="role-num">01</span>
+                <div>
+                  <h3 class="pink-cap-heading">ACADEMIC, SYSTEM &amp; SECURITY ARTIFACTS</h3>
+                  <p class="role-subtitle">Evidence supporting technical foundations, software builds, testing reports, and security studies.</p>
+                </div>
+              </div>
+
+              <div class="career-table-wrap">
+                <table class="career-spec-table evidence-matrix-table">
+                  <thead>
+                    <tr>
+                      <th>Evidence Category</th>
+                      <th>Artifact / Proof</th>
+                      <th>Related Competency</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Academic Record</strong></td>
+                      <td>Bachelor of Computer Science (Software Development) with Honours coursework and projects at UniSZA.</td>
+                      <td><span class="evidence-badge">Core Foundation</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Web &amp; ML Systems</strong></td>
+                      <td>CodeIgniter 4 web platform (DesignVisual), relational database schemas, and pediatric brain tumor monitoring &amp; prediction system.</td>
+                      <td><span class="evidence-badge">Full-Stack &amp; Data</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Mobile Applications</strong></td>
+                      <td>Flutter applications including SmartStudyTimer (Firebase auth, QR/camera) and Melati Travel Agency.</td>
+                      <td><span class="evidence-badge">Mobile &amp; Auth</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Testing &amp; Security Work</strong></td>
+                      <td>Manual software testing documentation, sorting/search performance reports, and cybersecurity incident &amp; access analyses.</td>
+                      <td><span class="evidence-badge">QA &amp; Security</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Documentation &amp; Outreach</strong></td>
+                      <td>SDLC/SPM documentation, consumer awareness visuals, GPS UniSZA paperwork, and digital branding deliverables.</td>
+                      <td><span class="evidence-badge">Communication</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
           </div>
-          <ol class="clean-list" style="padding-left: 20px;">
-            <li>OWASP Foundation. <em>OWASP Top Ten</em>. https://owasp.org/www-project-top-ten/</li>
-            <li>ISC2. <em>CSSLP – Certified Secure Software Lifecycle Professional</em>. https://www.isc2.org/certifications/csslp</li>
-            <li>CompTIA. <em>CompTIA Security+</em>. https://www.comptia.org/certifications/security</li>
-            <li>[Add specific job advertisements, reports, training links, or profile URLs used]</li>
-          </ol>
-        </article>
+        </div>
+
+        <!-- PANEL 2: REFERENCES -->
+        <div class="focus-panel" id="panel-references">
+          <div class="career-panel-stack">
+            <div class="evidence-ref-grid">
+              <article class="sub-glass evidence-ref-card pop-motion-box">
+                <div class="sec-c-card-head">
+                  <span class="step-num">01</span>
+                  <h3 class="pink-cap-heading">APPLICATION &amp; WEB SECURITY</h3>
+                </div>
+                <p class="sec-c-text">
+                  OWASP Top 10 web application security risks, secure coding principles, input validation, authentication/session protection, and SQL injection prevention practices.
+                </p>
+              </article>
+
+              <article class="sub-glass evidence-ref-card pop-motion-box">
+                <div class="sec-c-card-head">
+                  <span class="step-num">02</span>
+                  <h3 class="pink-cap-heading">CAREER &amp; CERTIFICATION PATHWAYS</h3>
+                </div>
+                <p class="sec-c-text">
+                  Software engineering and application security role expectations, secure SDLC workflows, and foundational credentials such as CompTIA Security+ and CSSLP.
+                </p>
+              </article>
+
+              <article class="sub-glass evidence-ref-card pop-motion-box">
+                <div class="sec-c-card-head">
+                  <span class="step-num">03</span>
+                  <h3 class="pink-cap-heading">ACADEMIC &amp; TECHNICAL SOURCES</h3>
+                </div>
+                <p class="sec-c-text">
+                  UniSZA software development coursework, software testing and project management methodologies, algorithm analysis benchmarks, and documented cyber incident case studies.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- PANEL 3: PORTFOLIO VERIFICATION -->
+        <div class="focus-panel" id="panel-verification">
+          <div class="career-panel-stack">
+            <article class="sub-glass career-role-card pop-motion-box">
+              <div class="role-header">
+                <span class="role-num">03</span>
+                <div>
+                  <h3 class="pink-cap-heading">SECTION ALIGNMENT &amp; VERIFICATION</h3>
+                  <p class="role-subtitle">Quick overview linking portfolio sections to supporting evidence and next steps.</p>
+                </div>
+              </div>
+
+              <div class="career-table-wrap">
+                <table class="career-spec-table evidence-matrix-table">
+                  <thead>
+                    <tr>
+                      <th>Portfolio Section</th>
+                      <th>Purpose in E-Portfolio</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Career (`career.html`)</strong></td>
+                      <td>Explores target roles, selected career (Secure Software Developer), network security relevance, and future prospects.</td>
+                      <td><span class="evidence-badge">Aligned</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Growth (`growth.html`)</strong></td>
+                      <td>Assesses competency gaps, outlines short/medium/long-term career plan, and records personal reflection.</td>
+                      <td><span class="evidence-badge">Aligned</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Projects &amp; Highlights</strong></td>
+                      <td>Showcases practical software builds, testing/security work, academic milestones, and community/branding activities.</td>
+                      <td><span class="evidence-badge">Aligned</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+        </div>
       </section>
     </main>
 
     <footer class="footer no-print">
       <div class="container footer-inner">
-        <a href="part-g.html" style="color:inherit;text-decoration:none;">← Previous: Part G — Reflection</a>
-        <a href="index.html" style="color:inherit;text-decoration:none;">Back to Home • Index →</a>
+        <span>Alfatihah Amid • Security E-Portfolio</span>
+        <a href="contact.html" style="color:inherit;text-decoration:none;">Next: Contact →</a>
       </div>
     </footer>
   </div>
+
   <script src="script.js"></script>
+  <script>
+    const moonBtn = document.getElementById("moonTrigger");
+    const sunBtn = document.getElementById("sunTrigger");
+    if (moonBtn && sunBtn) {
+      moonBtn.addEventListener("click", () => document.body.classList.remove("sunlit-mode"));
+      sunBtn.addEventListener("click", () => document.body.classList.add("sunlit-mode"));
+    }
+
+    const evidenceBtns = document.querySelectorAll(".evidence-top-tabs .focus-pill-btn");
+    const evidencePanels = document.querySelectorAll("#sec-evidence .focus-panel");
+
+    function replayEvidencePanelMotion(panel) {
+      const animatedBoxes = panel.querySelectorAll(".career-role-card, .evidence-ref-card");
+      animatedBoxes.forEach((box) => {
+        box.style.animation = "none";
+      });
+
+      void panel.offsetWidth;
+
+      animatedBoxes.forEach((box) => {
+        box.style.animation = "";
+      });
+    }
+
+    evidenceBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const targetId = btn.getAttribute("data-target");
+        evidenceBtns.forEach((b) => b.classList.remove("is-active"));
+        btn.classList.add("is-active");
+        evidencePanels.forEach((panel) => {
+          const isMatch = panel.id === targetId;
+          panel.classList.toggle("is-visible", isMatch);
+          if (isMatch) {
+            replayEvidencePanelMotion(panel);
+          }
+        });
+      });
+    });
+  </script>
 </body>
 </html>
