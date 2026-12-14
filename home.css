@@ -113,7 +113,7 @@ body.sunlit-mode {
 }
 
 /* ==========================================================================
-   SUSUNAN PROFIL IKUT RUJUKAN (WARNA TEMA ASAL + IKON RAMA-RAMA TERBANG)
+   SUSUNAN PROFIL IKUT RUJUKAN (WARNA TEMA ASAL)
    ========================================================================== */
 .profile-layout-sec {
   padding-top: 24px;
@@ -131,13 +131,13 @@ body.sunlit-mode {
   align-items: center;
 }
 
-/* KIRI: GAMBAR TETAP KEMAS + KOTAK CONDONG BELAKANG + IKON RAMA-RAMA TERBANG */
+/* KIRI: GAMBAR BERGERAK + KOTAK CONDONG + RAMA-RAMA & IKON LAIN */
 .ref-photo-col {
   position: relative;
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 16px;
+  padding: 18px;
 }
 
 .ref-tilted-back {
@@ -149,6 +149,19 @@ body.sunlit-mode {
   border: 1px solid rgba(249, 168, 212, 0.35);
   transform: rotate(-8deg) translate(-12px, -6px);
   z-index: 0;
+}
+
+@keyframes photoSoftFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.photo-float-anim {
+  animation: photoSoftFloat 4.2s ease-in-out infinite;
 }
 
 .ref-photo-frame {
@@ -172,6 +185,7 @@ body.sunlit-mode {
   display: block;
 }
 
+/* RAMA-RAMA TERBANG & SAYAP BERDENYUT */
 .ref-butterfly {
   position: absolute;
   width: 30px;
@@ -210,14 +224,14 @@ body.sunlit-mode {
 }
 
 .ref-bf-fly-1 {
-  top: 4px;
-  right: 10px;
+  top: 2px;
+  right: 8px;
   animation: flyAroundTop 7.5s ease-in-out infinite;
 }
 
 .ref-bf-fly-2 {
-  bottom: 4px;
-  left: 4px;
+  bottom: 2px;
+  left: 2px;
   animation: flyAroundBottom 8.5s ease-in-out infinite;
 }
 
@@ -257,27 +271,68 @@ body.sunlit-mode {
   }
 }
 
-/* KANAN: TAJUK TEKS (BUKAN GAMBAR) & PERENGGAN ASAL */
+/* IKON TAMBAHAN BERGERAK (SHIELD & SPARKLE) */
+.extra-float-icon {
+  position: absolute;
+  z-index: 3;
+  pointer-events: none;
+  filter: drop-shadow(0 0 8px rgba(249, 168, 212, 0.45));
+}
+
+.extra-icon-shield {
+  width: 22px;
+  height: 22px;
+  top: 28px;
+  left: 2px;
+  animation: extraShieldDrift 6.2s ease-in-out infinite;
+}
+
+.extra-icon-sparkle {
+  width: 18px;
+  height: 18px;
+  bottom: 34px;
+  right: 4px;
+  animation: extraSparkleDrift 5.4s ease-in-out infinite;
+}
+
+@keyframes extraShieldDrift {
+  0%, 100% {
+    transform: translate(0px, 0px) rotate(-8deg);
+  }
+  50% {
+    transform: translate(-8px, -10px) rotate(8deg);
+  }
+}
+
+@keyframes extraSparkleDrift {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+    opacity: 0.75;
+  }
+  50% {
+    transform: translate(8px, -9px) scale(1.18);
+    opacity: 1;
+  }
+}
+
+/* KANAN: TAJUK TEKS TANPA BOX & PERENGGAN ASAL */
 .ref-bio-col {
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 18px;
+  gap: 16px;
 }
 
-.ref-title-badge {
-  display: inline-block;
-  background: rgba(24, 7, 29, 0.92);
-  border: 1px solid var(--border-strong);
+.ref-title-plain {
+  background: none;
+  border: none;
+  box-shadow: none;
+  padding: 0;
   color: #ffffff;
-  font-size: clamp(1.35rem, 2.9vw, 2.1rem);
+  font-size: clamp(1.45rem, 3vw, 2.2rem);
   font-weight: 800;
   line-height: 1.2;
-  padding: 12px 22px;
-  border-radius: 10px;
-  text-align: left;
-  box-shadow: 0 10px 26px rgba(219, 39, 119, 0.25);
 }
 
 .ref-italic {
@@ -292,7 +347,14 @@ body.sunlit-mode {
   line-height: 1.72;
 }
 
-.ref-bio-text strong {
+/* NAMA BOLD IKUT WARNA TEMA */
+.theme-bold-name {
+  color: var(--purple-bright);
+  font-weight: 700;
+  text-shadow: 0 0 12px rgba(244, 114, 182, 0.35);
+}
+
+.ref-bio-text strong:not(.theme-bold-name) {
   color: #ffffff;
 }
 
@@ -430,10 +492,6 @@ body.sunlit-mode {
 @media (max-width: 820px) {
   .ref-profile-top {
     grid-template-columns: 1fr;
-    text-align: center;
-  }
-
-  .ref-title-badge {
     text-align: center;
   }
 

@@ -104,12 +104,12 @@
       </div>
     </section>
 
-<!-- 2. PROFIL (GAYA SUSUNAN RUJUKAN + IKON RAMA-RAMA BERGERAK MACAM PORTFOLIO) -->
+    <!-- 2. PROFIL (SUSUNAN RUJUKAN + RAMA-RAMA & IKON LAIN + GAMBAR BERGERAK) -->
     <section class="profile-layout-sec" id="profile-layout-sec">
       <div class="container">
         <div class="glass-card ref-profile-card pop-motion-box">
           <div class="ref-profile-top">
-            <!-- KIRI: GAMBAR + KOTAK CONDONG BELAKANG + IKON RAMA-RAMA BERGERAK -->
+            <!-- KIRI: GAMBAR BERGERAK + KOTAK CONDONG + RAMA-RAMA & IKON LAIN -->
             <div class="ref-photo-col">
               <!-- Ikon rama-rama 1 (terbang melayang atas kanan) -->
               <svg class="ref-butterfly ref-bf-fly-1" viewBox="0 0 48 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -121,6 +121,17 @@
                 </g>
                 <path d="M24 14V31" stroke="#fbcfe8" stroke-width="1.4" stroke-linecap="round" />
                 <path d="M24 14C22 10 19.5 9 18.5 9.8M24 14C26 10 28.5 9 29.5 9.8" stroke="#fbcfe8" stroke-width="1.2" stroke-linecap="round" />
+              </svg>
+
+              <!-- Ikon tambahan 1: Shield kecil bergerak -->
+              <svg class="extra-float-icon extra-icon-shield" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 2.5L4.5 5.8V11.5C4.5 16.4 7.7 20.9 12 22.2C16.3 20.9 19.5 16.4 19.5 11.5V5.8L12 2.5Z" fill="rgba(244, 114, 182, 0.2)" stroke="#fbcfe8" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M9.3 12.1L11.2 14L14.9 10.2" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+
+              <!-- Ikon tambahan 2: Sparkle / Star kecil bergerak -->
+              <svg class="extra-float-icon extra-icon-sparkle" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 3L14.2 9.8L21 12L14.2 14.2L12 21L9.8 14.2L3 12L9.8 9.8L12 3Z" fill="rgba(251, 207, 232, 0.3)" stroke="#f9a8d4" stroke-width="1.5" stroke-linejoin="round" />
               </svg>
 
               <div class="ref-tilted-back"></div>
@@ -150,15 +161,15 @@
               </svg>
             </div>
 
-            <!-- KANAN: TAJUK TEKS (BUKAN GAMBAR) & PERENGGAN ASAL -->
+            <!-- KANAN: TAJUK TEKS TANPA BOX & PERENGGAN ASAL -->
             <div class="ref-bio-col">
-              <h1 class="ref-title-badge">
+              <h1 class="ref-title-plain">
                 Building <span class="ref-italic">secure systems</span><br />
                 for a connected future.
               </h1>
 
               <p class="ref-bio-text">
-                My name is <strong>Siti Noor Alfatihah binti Che Amid</strong>. I am currently a <strong>Semester 5</strong> student at <strong>Universiti Sultan Zainal Abidin (UniSZA)</strong>, pursuing a <strong>Bachelor of Computer Science (Software Development) with Honours</strong>. I am interested in programming, software development, and cybersecurity. I am passionate about improving my technical knowledge and exploring new technologies.
+                My name is <strong class="theme-bold-name">Siti Noor Alfatihah binti Che Amid</strong>. I am currently a <strong>Semester 5</strong> student at <strong>Universiti Sultan Zainal Abidin (UniSZA)</strong>, pursuing a <strong>Bachelor of Computer Science (Software Development) with Honours</strong>. I am interested in programming, software development, and cybersecurity. I am passionate about improving my technical knowledge and exploring new technologies.
               </p>
             </div>
           </div>
@@ -185,7 +196,8 @@
         </div>
       </div>
     </section>
-    
+
+    <main class="container main-content home-sections-stack">
       <!-- 3. COMPUTING AREA -->
       <section class="glass-card home-block pop-motion-box" id="computing-area">
         <div class="section-head">
