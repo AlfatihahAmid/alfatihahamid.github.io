@@ -434,7 +434,7 @@ body.sunlit-mode {
 }
 
 /* ==========================================================================
-   PANEL SKILLS — GARISAN WARNA BERGERAK SETIAP KALI DIBUKA
+   PANEL SKILLS — GARISAN BERWARNA ADA TULISAN DI DALAM & BERGERAK
    ========================================================================== */
 .skills-split-wrap {
   display: grid;
@@ -446,20 +446,15 @@ body.sunlit-mode {
 .skills-column {
   display: flex;
   flex-direction: column;
-  gap: 14px;
-}
-
-.skills-subhead-row {
-  text-align: center;
+  gap: 12px;
 }
 
 .skills-col-heading {
-  display: inline-block;
+  text-align: center;
   color: #ffffff;
   font-size: 1.12rem;
   font-weight: 700;
-  padding-bottom: 4px;
-  border-bottom: 2px solid rgba(244, 114, 182, 0.55);
+  margin-bottom: 2px;
 }
 
 .skills-cols-caption {
@@ -467,99 +462,95 @@ body.sunlit-mode {
   justify-content: space-between;
   font-size: 0.84rem;
   color: var(--muted);
-  padding: 4px 2px 8px;
-  border-bottom: 1px solid rgba(249, 168, 212, 0.16);
+  padding: 6px 2px 10px;
+  border-bottom: 1px solid rgba(249, 168, 212, 0.22);
 }
 
-.skill-bar-list {
+.skill-ribbon-list {
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  padding-top: 4px;
-}
-
-.skill-bar-item {
-  display: grid;
-  grid-template-columns: 132px 1fr 48px;
-  align-items: center;
   gap: 14px;
+  padding-top: 6px;
 }
 
-.skill-bar-label {
+.skill-ribbon-row {
+  display: grid;
+  grid-template-columns: 128px 1fr 48px;
+  align-items: center;
+  gap: 12px;
+}
+
+.skill-left-name {
   color: #ffffff;
   font-size: 0.92rem;
   font-weight: 600;
 }
 
-.skill-line-track-wrap {
+.skill-ribbon-track {
   position: relative;
-  height: 7px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(249, 168, 212, 0.2);
+  height: 22px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(249, 168, 212, 0.22);
   overflow: hidden;
 }
 
-.skill-line-fill {
-  position: relative;
-  display: block;
+.skill-ribbon-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 0%;
   height: 100%;
-  border-radius: 999px;
+  border-radius: 6px;
   background: linear-gradient(
     90deg,
-    #ec4899 0%,
-    #f472b6 50%,
+    #be185d 0%,
+    #ec4899 45%,
+    #f472b6 80%,
     #fbcfe8 100%
   );
   background-size: 200% 100%;
-  box-shadow: 0 0 12px rgba(244, 114, 182, 0.75);
-  transition: width 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 0 14px rgba(244, 114, 182, 0.55);
+  overflow: hidden;
+  white-space: nowrap;
+  transition: width 0.9s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.focus-panel.is-visible .skill-line-fill {
-  width: var(--target-w);
-  animation: skillColorShift 2.6s ease-in-out infinite;
+.focus-panel.is-visible .skill-ribbon-bar {
+  width: var(--fill-w);
+  animation: ribbonThemeShift 3s ease-in-out infinite;
 }
 
-.skill-line-fill::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: 24px;
-  height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.85));
-  animation: skillSparkSweep 1.8s ease-in-out infinite;
+.skill-ribbon-inner-text {
+  color: #16051a;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  padding-inline: 8px;
+  animation: innerTextGlide 2.4s ease-in-out infinite;
 }
 
-@keyframes skillColorShift {
+@keyframes ribbonThemeShift {
   0%, 100% {
     background-position: 0% 50%;
     filter: brightness(1);
   }
   50% {
     background-position: 100% 50%;
-    filter: brightness(1.18);
+    filter: brightness(1.16);
   }
 }
 
-@keyframes skillSparkSweep {
-  0% {
-    opacity: 0.25;
-    transform: translateX(-18px);
+@keyframes innerTextGlide {
+  0%, 100% {
+    transform: translateX(-4px);
   }
   50% {
-    opacity: 1;
-    transform: translateX(0px);
-  }
-  100% {
-    opacity: 0.25;
-    transform: translateX(18px);
+    transform: translateX(4px);
   }
 }
 
-.skill-bar-pct {
+.skill-right-pct {
   text-align: right;
   color: #fbcfe8;
   font-size: 0.88rem;
