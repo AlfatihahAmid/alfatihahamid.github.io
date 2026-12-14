@@ -104,14 +104,13 @@
       </div>
     </section>
 
-    <!-- 2. PROFIL (BENTUK KEKAL + IKON RAMA-RAMA LEBIH LAWA + WARNA PINK SERAGAM) -->
+    <!-- 2. PROFIL -->
     <section class="profile-layout-sec" id="profile-layout-sec">
       <div class="container">
         <div class="glass-card ref-profile-card pop-motion-box">
           <div class="ref-profile-top">
-            <!-- KIRI: GAMBAR BERGERAK + KOTAK CONDONG + IKON RAMA-RAMA LEBIH CANTIK -->
+            <!-- KIRI: GAMBAR BERGERAK + KOTAK CONDONG + IKON RAMA-RAMA -->
             <div class="ref-photo-col">
-              <!-- Ikon rama-rama 1 (atas kanan) -->
               <svg class="ref-butterfly ref-bf-fly-1" viewBox="0 0 56 50" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                 <g class="bf-wing-left">
                   <path d="M28 26C21 12 7 7 5 15C3 22 14 26 25 26.5C15 28 7 35 12 41C17 46 25 37 28 28.5" fill="rgba(244, 114, 182, 0.28)" stroke="#f9a8d4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
@@ -141,7 +140,6 @@
                 </div>
               </div>
 
-              <!-- Ikon rama-rama 2 (bawah kiri) -->
               <svg class="ref-butterfly ref-bf-fly-2" viewBox="0 0 56 50" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                 <g class="bf-wing-left">
                   <path d="M28 26C21 12 7 7 5 15C3 22 14 26 25 26.5C15 28 7 35 12 41C17 46 25 37 28 28.5" fill="rgba(244, 114, 182, 0.28)" stroke="#f9a8d4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
@@ -158,7 +156,7 @@
               </svg>
             </div>
 
-            <!-- KANAN: TAJUK TEKS TANPA BOX & PERENGGAN SERAGAM + WARNA PINK -->
+            <!-- KANAN: TAJUK TEKS TANPA BOX & PERENGGAN WARNA PINK SERAGAM -->
             <div class="ref-bio-col">
               <h1 class="ref-title-plain">
                 Building <span class="ref-italic">secure systems</span><br />
@@ -194,7 +192,7 @@
       </div>
     </section>
 
-    <!-- 3. SECTION A : INTERESTS AND CAREER DIRECTION (GAYA HEADER ASAL + 3 TAB + 4 KAD) -->
+    <!-- 3. SECTION A : INTERESTS AND CAREER DIRECTION -->
     <main class="container main-content next-focus-sec" id="next-focus-sec">
       <section class="glass-card next-focus-card pop-motion-box" id="sec-a">
         <div class="section-head">
@@ -216,7 +214,7 @@
           </button>
         </div>
 
-        <!-- PANEL 1: COMPUTING AREAS OF INTEREST (4 KAD SEBARIS) -->
+        <!-- PANEL 1: COMPUTING AREAS OF INTEREST -->
         <div class="focus-panel is-visible" id="panel-computing">
           <h3 class="focus-main-heading">Computing Areas of Interest</h3>
 
@@ -251,38 +249,69 @@
           </div>
         </div>
 
-        <!-- PANEL 2: SKILLS -->
+        <!-- PANEL 2: SKILLS (TECHNICAL & PERSONAL — BUKAN TABLE, ADA GARISAN & BERGERAK) -->
         <div class="focus-panel" id="panel-skills">
           <h3 class="focus-main-heading">Skills</h3>
 
-          <div class="four-cards-grid">
-            <article class="sub-glass focus-item-card pop-motion-box">
-              <h4 class="focus-card-title">Web &amp; PHP</h4>
-              <p class="focus-card-desc">
-                Building structured web applications using PHP, CodeIgniter 4, HTML, CSS, JavaScript, and MySQL.
-              </p>
-            </article>
+          <div class="skills-split-wrap">
+            <!-- KIRI: TECHNICAL SKILLS -->
+            <div class="skills-column">
+              <h4 class="skills-col-title">Technical Skills</h4>
+              <div class="skills-motion-list">
+                <div class="sub-glass skill-motion-row skill-drift-a pop-motion-box">
+                  <span class="skill-name">HTML</span>
+                  <span class="skill-level-pill">70%</span>
+                </div>
+                <div class="sub-glass skill-motion-row skill-drift-b pop-motion-box">
+                  <span class="skill-name">CSS</span>
+                  <span class="skill-level-pill">70%</span>
+                </div>
+                <div class="sub-glass skill-motion-row skill-drift-a pop-motion-box">
+                  <span class="skill-name">PHP</span>
+                  <span class="skill-level-pill">65%</span>
+                </div>
+                <div class="sub-glass skill-motion-row skill-drift-b pop-motion-box">
+                  <span class="skill-name">MySQL</span>
+                  <span class="skill-level-pill">65%</span>
+                </div>
+                <div class="sub-glass skill-motion-row skill-drift-a pop-motion-box">
+                  <span class="skill-name">Java</span>
+                  <span class="skill-level-pill">50%</span>
+                </div>
+              </div>
+            </div>
 
-            <article class="sub-glass focus-item-card pop-motion-box">
-              <h4 class="focus-card-title">Mobile &amp; UI</h4>
-              <p class="focus-card-desc">
-                Developing responsive interfaces and mobile applications using Flutter, Dart, and Firebase.
-              </p>
-            </article>
+            <!-- GARISAN PEMISAH TENGAH BERSINAR & BERGERAK -->
+            <div class="skills-center-divider" aria-hidden="true">
+              <span class="divider-pulse-line"></span>
+            </div>
 
-            <article class="sub-glass focus-item-card pop-motion-box">
-              <h4 class="focus-card-title">Security &amp; Testing</h4>
-              <p class="focus-card-desc">
-                Applying authentication, access control, and structured testing to keep systems dependable.
-              </p>
-            </article>
-
-            <article class="sub-glass focus-item-card pop-motion-box">
-              <h4 class="focus-card-title">Version Control &amp; Team</h4>
-              <p class="focus-card-desc">
-                Collaborating smoothly with Git and GitHub while solving problems and communicating clearly.
-              </p>
-            </article>
+            <!-- KANAN: PERSONAL SKILLS -->
+            <div class="skills-column">
+              <h4 class="skills-col-title">Personal Skills</h4>
+              <div class="skills-motion-list">
+                <div class="sub-glass skill-motion-row skill-drift-b pop-motion-box">
+                  <span class="skill-name">Teamwork</span>
+                  <span class="skill-level-pill">90%</span>
+                </div>
+                <div class="sub-glass skill-motion-row skill-drift-a pop-motion-box">
+                  <span class="skill-name">Communication</span>
+                  <span class="skill-level-pill">90%</span>
+                </div>
+                <div class="sub-glass skill-motion-row skill-drift-b pop-motion-box">
+                  <span class="skill-name">Problem-solving</span>
+                  <span class="skill-level-pill">70%</span>
+                </div>
+                <div class="sub-glass skill-motion-row skill-drift-a pop-motion-box">
+                  <span class="skill-name">Time Management</span>
+                  <span class="skill-level-pill">85%</span>
+                </div>
+                <div class="sub-glass skill-motion-row skill-drift-b pop-motion-box">
+                  <span class="skill-name">Adaptability</span>
+                  <span class="skill-level-pill">75%</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
