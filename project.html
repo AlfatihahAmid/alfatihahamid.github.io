@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="home.css" />
   <link rel="stylesheet" href="career.css" />
-  <link rel="stylesheet" href="projects.css" />
+  <link rel="stylesheet" href="project.css" />
 </head>
 <body>
   <div class="app-layout" id="appLayout">
@@ -48,7 +48,7 @@
             <li><a class="nav-btn" href="index.html">Home</a></li>
             <li><a class="nav-btn" href="career.html">Career</a></li>
             <li><a class="nav-btn" href="growth.html">Growth</a></li>
-            <li><a class="nav-btn active" href="projects.html">Projects</a></li>
+            <li><a class="nav-btn active" href="project.html">Projects</a></li>
             <li><a class="nav-btn" href="highlights.html">Highlights</a></li>
             <li><a class="nav-btn" href="evidence.html">Evidence</a></li>
             <li><a class="nav-btn" href="contact.html">Contact</a></li>
@@ -86,15 +86,15 @@
       </div>
     </div>
 
-    <main class="container main-content projects-main">
-      <section class="glass-card projects-shell-card pop-motion-box" id="sec-projects">
+    <main class="container main-content project-main">
+      <section class="glass-card project-shell-card pop-motion-box" id="sec-project">
         <div class="section-head">
           <span class="sec-badge">PORTFOLIO WORKS</span>
           <h2>Projects &amp; Practical Builds</h2>
         </div>
 
         <!-- 3 KOTAK PILIHAN DI ATAS -->
-        <div class="focus-tabs-row projects-top-tabs" role="tablist" aria-label="Project categories">
+        <div class="focus-tabs-row project-top-tabs" role="tablist" aria-label="Project categories">
           <button type="button" class="focus-pill-btn is-active" data-target="panel-all-projects">
             All Projects
           </button>
@@ -108,8 +108,8 @@
 
         <!-- PANEL 1: ALL PROJECTS -->
         <div class="focus-panel is-visible" id="panel-all-projects">
-          <div class="projects-grid">
-            <article class="sub-glass project-card pop-motion-box">
+          <div class="project-cards-grid">
+            <article class="sub-glass project-item-card pop-motion-box">
               <div class="project-card-top">
                 <span class="step-num">01</span>
                 <span class="project-tag">WEB &amp; ML SYSTEM</span>
@@ -125,7 +125,7 @@
               </div>
             </article>
 
-            <article class="sub-glass project-card pop-motion-box">
+            <article class="sub-glass project-item-card pop-motion-box">
               <div class="project-card-top">
                 <span class="step-num">02</span>
                 <span class="project-tag">WEB PLATFORM</span>
@@ -141,7 +141,7 @@
               </div>
             </article>
 
-            <article class="sub-glass project-card pop-motion-box">
+            <article class="sub-glass project-item-card pop-motion-box">
               <div class="project-card-top">
                 <span class="step-num">03</span>
                 <span class="project-tag">MOBILE APP</span>
@@ -157,7 +157,7 @@
               </div>
             </article>
 
-            <article class="sub-glass project-card pop-motion-box">
+            <article class="sub-glass project-item-card pop-motion-box">
               <div class="project-card-top">
                 <span class="step-num">04</span>
                 <span class="project-tag">MOBILE APP</span>
@@ -173,7 +173,7 @@
               </div>
             </article>
 
-            <article class="sub-glass project-card pop-motion-box">
+            <article class="sub-glass project-item-card pop-motion-box">
               <div class="project-card-top">
                 <span class="step-num">05</span>
                 <span class="project-tag">ALGORITHMS &amp; ANALYSIS</span>
@@ -189,7 +189,7 @@
               </div>
             </article>
 
-            <article class="sub-glass project-card pop-motion-box">
+            <article class="sub-glass project-item-card pop-motion-box">
               <div class="project-card-top">
                 <span class="step-num">06</span>
                 <span class="project-tag">SECURITY &amp; TESTING</span>
@@ -306,11 +306,11 @@
       sunBtn.addEventListener("click", () => document.body.classList.add("sunlit-mode"));
     }
 
-    const projectBtns = document.querySelectorAll(".projects-top-tabs .focus-pill-btn");
-    const projectPanels = document.querySelectorAll("#sec-projects .focus-panel");
+    const projectBtns = document.querySelectorAll(".project-top-tabs .focus-pill-btn");
+    const projectPanels = document.querySelectorAll("#sec-project .focus-panel");
 
     function replayProjectPanelMotion(panel) {
-      const animatedBoxes = panel.querySelectorAll(".project-card, .career-role-card");
+      const animatedBoxes = panel.querySelectorAll(".project-item-card, .career-role-card");
       animatedBoxes.forEach((box) => {
         box.style.animation = "none";
       });
