@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Highlights — Milestones &amp; Activities | Alfatihah Amid</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="career.css" />
+  <link rel="stylesheet" href="highlights.css" />
+</head>
+<body>
+  <div class="app-layout" id="appLayout">
+    <!-- TOP NAVIGATION BAR (7 TABS, 2-TONE DARK & BRIGHT) -->
+    <header class="topbar no-print">
+      <div class="topbar-inner">
+        <a href="index.html" class="brand" id="brandHome">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M35 35C29 22 18 11 14 14C10 17 17 29 26 35C18 35 12 39 14 44C16 49 26 46 35 37" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M35 35C41 21 51 12 53 16C55 20 46 29 37 35C45 36 50 40 47 45C44 49 38 45 35 37" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M35 36C34 42 32 47 30 51" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" />
+              <path d="M35 35C38 30 42 27 45 28C47 29 46 32 43 32C41 32 41 30 42 29" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+              <path d="M28 45C20 45 11 49 12 55C13 60 24 60 31 56C37 52 37 46 33 45C29 44 27 48 30 51" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-dasharray="3.2 3.2" />
+              <path d="M12 24L13.3 27.2L16.5 28.5L13.3 29.8L12 33L10.7 29.8L7.5 28.5L10.7 27.2L12 24Z" fill="currentColor" />
+              <path d="M51 22L51.9 24.3L54.2 25.2L51.9 26.1L51 28.4L50.1 26.1L47.8 25.2L50.1 24.3L51 22Z" fill="currentColor" />
+              <path d="M46 49L46.8 51L48.8 51.8L46.8 52.6L46 54.6L45.2 52.6L43.2 51.8L45.2 51L46 49Z" fill="currentColor" />
+              <circle cx="56" cy="30" r="1.6" fill="currentColor" />
+              <circle cx="21" cy="54" r="1.4" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-title">ALFATIHAH AMID</span>
+          </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-wrap" id="navWrap">
+          <ul class="nav-list">
+            <li><a class="nav-btn" href="index.html">Home</a></li>
+            <li><a class="nav-btn" href="career.html">Career</a></li>
+            <li><a class="nav-btn" href="growth.html">Growth</a></li>
+            <li><a class="nav-btn" href="project.html">Projects</a></li>
+            <li><a class="nav-btn active" href="highlights.html">Highlights</a></li>
+            <li><a class="nav-btn" href="evidence.html">Evidence</a></li>
+            <li><a class="nav-btn" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <!-- JALUR BULAN & MATAHARI DI BAWAH NAV BAR -->
+    <div class="celestial-bar no-print" aria-label="Moon and sun day-night accent">
+      <div class="celestial-track">
+        <button type="button" class="celestial-btn moon-btn" id="moonTrigger" title="Dark / Night Mode" aria-label="Dark / Night Mode">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span>Moon</span>
+        </button>
+
+        <span class="celestial-divider"></span>
+
+        <button type="button" class="celestial-btn sun-btn" id="sunTrigger" title="Bright / Day Mode" aria-label="Bright / Day Mode">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <span>Sun</span>
+        </button>
+      </div>
+    </div>
+
+    <main class="container main-content highlights-main">
+      <section class="glass-card highlights-shell-card pop-motion-box" id="sec-highlights">
+        <div class="section-head">
+          <span class="sec-badge">KEY HIGHLIGHTS</span>
+          <h2>Milestones, Activities &amp; Impact</h2>
+        </div>
+
+        <!-- 3 KOTAK PILIHAN DI ATAS -->
+        <div class="focus-tabs-row highlights-top-tabs" role="tablist" aria-label="Highlights sections">
+          <button type="button" class="focus-pill-btn is-active" data-target="panel-all-highlights">
+            All Highlights
+          </button>
+          <button type="button" class="focus-pill-btn" data-target="panel-academic-highlights">
+            Academic &amp; Projects
+          </button>
+          <button type="button" class="focus-pill-btn" data-target="panel-community-highlights">
+            Community &amp; Branding
+          </button>
+        </div>
+
+        <!-- PANEL 1: ALL HIGHLIGHTS -->
+        <div class="focus-panel is-visible" id="panel-all-highlights">
+          <div class="highlights-grid">
+            <article class="sub-glass highlight-card pop-motion-box">
+              <div class="highlight-card-top">
+                <span class="step-num">01</span>
+                <span class="project-tag">ACADEMIC</span>
+              </div>
+              <h3 class="pink-cap-heading">SOFTWARE DEVELOPMENT DEGREE AT UNISZA</h3>
+              <p class="highlight-desc">
+                Pursuing a Bachelor of Computer Science (Software Development) with Honours at UniSZA with a 3.51 CGPA as a JPA scholar.
+              </p>
+            </article>
+
+            <article class="sub-glass highlight-card pop-motion-box">
+              <div class="highlight-card-top">
+                <span class="step-num">02</span>
+                <span class="project-tag">SYSTEM &amp; ML</span>
+              </div>
+              <h3 class="pink-cap-heading">FINAL YEAR HEALTH MONITORING SYSTEM</h3>
+              <p class="highlight-desc">
+                Developing a web-based pediatric brain tumor symptom monitoring and health record platform paired with a Random Forest grade prediction model.
+              </p>
+            </article>
+
+            <article class="sub-glass highlight-card pop-motion-box">
+              <div class="highlight-card-top">
+                <span class="step-num">03</span>
+                <span class="project-tag">STUDENT SECRETARIAT</span>
+              </div>
+              <h3 class="pink-cap-heading">SEKRETARIAT GERAKAN PENGGUNA SISWA (GPS)</h3>
+              <p class="highlight-desc">
+                Contributed to outreach proposals, paperwork, and consumer awareness initiatives within the university student secretariat.
+              </p>
+            </article>
+
+            <article class="sub-glass highlight-card pop-motion-box">
+              <div class="highlight-card-top">
+                <span class="step-num">04</span>
+                <span class="project-tag">DIGITAL BRANDING</span>
+              </div>
+              <h3 class="pink-cap-heading">ARYU ANGGUN ENTERPRISE BRANDING</h3>
+              <p class="highlight-desc">
+                Conducted field documentation and collaborative digital branding work producing logos, banners, posters, Linktree, and promotional content.
+              </p>
+            </article>
+
+            <article class="sub-glass highlight-card pop-motion-box">
+              <div class="highlight-card-top">
+                <span class="step-num">05</span>
+                <span class="project-tag">SECURITY &amp; QA</span>
+              </div>
+              <h3 class="pink-cap-heading">CYBERSECURITY &amp; TESTING DEFENSES</h3>
+              <p class="highlight-desc">
+                Analyzed real-world cyber incident root causes, network access restrictions, and manual software testing workflows in team presentations.
+              </p>
+            </article>
+
+            <article class="sub-glass highlight-card pop-motion-box">
+              <div class="highlight-card-top">
+                <span class="step-num">06</span>
+                <span class="project-tag">PORTFOLIO</span>
+              </div>
+              <h3 class="pink-cap-heading">MODULAR GITHUB PAGES E-PORTFOLIO</h3>
+              <p class="highlight-desc">
+                Built a multi-page interactive portfolio combining software engineering projects, security career exploration, and responsive design.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- PANEL 2: ACADEMIC & PROJECTS -->
+        <div class="focus-panel" id="panel-academic-highlights">
+          <div class="career-panel-stack">
+            <article class="sub-glass career-role-card pop-motion-box">
+              <div class="role-header">
+                <span class="role-num">01</span>
+                <div>
+                  <h3 class="pink-cap-heading">ACADEMIC &amp; TECHNICAL MILESTONES</h3>
+                  <p class="role-subtitle">Key coursework, system builds, and analytical exercises shaping my software security path.</p>
+                </div>
+              </div>
+
+              <div class="career-table-wrap">
+                <table class="career-spec-table">
+                  <thead>
+                    <tr>
+                      <th>Highlight</th>
+                      <th>Summary</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Degree &amp; Scholarship</strong></td>
+                      <td>B.Sc. Computer Science (Software Development) with Honours at UniSZA (3.51 CGPA, JPA Scholar).</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Full-Stack &amp; Mobile Builds</strong></td>
+                      <td>Built web platforms and Flutter mobile applications with role-based access, databases, and interactive interfaces.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Testing &amp; Security Analysis</strong></td>
+                      <td>Completed manual testing reports, algorithm benchmarks, and cybersecurity case analyses.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- PANEL 3: COMMUNITY & BRANDING -->
+        <div class="focus-panel" id="panel-community-highlights">
+          <div class="career-panel-stack">
+            <article class="sub-glass career-role-card pop-motion-box">
+              <div class="role-header">
+                <span class="role-num">02</span>
+                <div>
+                  <h3 class="pink-cap-heading">COMMUNITY OUTREACH &amp; DIGITAL BRANDING</h3>
+                  <p class="role-subtitle">Team collaboration beyond coding—supporting student initiatives and small business visibility.</p>
+                </div>
+              </div>
+
+              <div class="career-table-wrap">
+                <table class="career-spec-table">
+                  <thead>
+                    <tr>
+                      <th>Initiative</th>
+                      <th>Contribution</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>GPS UniSZA</strong></td>
+                      <td>Assisted with outreach paperwork, consumer awareness materials, and student engagement activities.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Aryu Anggun Enterprise</strong></td>
+                      <td>Supported field documentation and team branding assets including visual identity, posters, Linktree, and short videos.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Consumer Awareness</strong></td>
+                      <td>Designed visual infographics highlighting everyday digital and consumer fraud prevention.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer no-print">
+      <div class="container footer-inner">
+        <span>Alfatihah Amid • Security E-Portfolio</span>
+        <a href="evidence.html" style="color:inherit;text-decoration:none;">Next: Evidence →</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    const moonBtn = document.getElementById("moonTrigger");
+    const sunBtn = document.getElementById("sunTrigger");
+    if (moonBtn && sunBtn) {
+      moonBtn.addEventListener("click", () => document.body.classList.remove("sunlit-mode"));
+      sunBtn.addEventListener("click", () => document.body.classList.add("sunlit-mode"));
+    }
+
+    const highlightBtns = document.querySelectorAll(".highlights-top-tabs .focus-pill-btn");
+    const highlightPanels = document.querySelectorAll("#sec-highlights .focus-panel");
+
+    function replayHighlightPanelMotion(panel) {
+      const animatedBoxes = panel.querySelectorAll(".highlight-card, .career-role-card");
+      animatedBoxes.forEach((box) => {
+        box.style.animation = "none";
+      });
+
+      void panel.offsetWidth;
+
+      animatedBoxes.forEach((box) => {
+        box.style.animation = "";
+      });
+    }
+
+    highlightBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const targetId = btn.getAttribute("data-target");
+        highlightBtns.forEach((b) => b.classList.remove("is-active"));
+        btn.classList.add("is-active");
+        highlightPanels.forEach((panel) => {
+          const isMatch = panel.id === targetId;
+          panel.classList.toggle("is-visible", isMatch);
+          if (isMatch) {
+            replayHighlightPanelMotion(panel);
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
