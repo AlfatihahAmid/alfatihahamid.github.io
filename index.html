@@ -365,38 +365,50 @@
           </div>
         </div>
 
-        <!-- PANEL 3: WORK INTERESTS & CAREER GOALS -->
+        <!-- PANEL 3: WORK INTERESTS & CAREER GOALS (2 KOLUM + GARISAN TENGAH BERGERAK) -->
         <div class="focus-panel" id="panel-work">
           <h3 class="focus-main-heading">Work Interests &amp; Career Goals</h3>
 
-          <div class="four-cards-grid">
-            <article class="sub-glass focus-item-card pop-motion-box">
-              <h4 class="focus-card-title">Secure Software Role</h4>
-              <p class="focus-card-desc">
-                Developing practical software and web systems with strong security awareness from the start.
-              </p>
-            </article>
+          <div class="work-split-wrap">
+            <!-- KIRI: TYPE OF WORK THAT INTERESTS ME -->
+            <div class="work-col work-col-left">
+              <h4 class="work-col-heading">Type of Work That Interests Me</h4>
 
-            <article class="sub-glass focus-item-card pop-motion-box">
-              <h4 class="focus-card-title">Application Security</h4>
-              <p class="focus-card-desc">
-                Helping identify vulnerabilities and strengthen data and system protection across workflows.
-              </p>
-            </article>
+              <div class="sub-glass work-content-box pop-motion-box">
+                <p class="work-paragraph">
+                  I have been interested in developing systems and applications since my first semester at university. As I learn more about software development throughout my studies, my interest continues to grow. I enjoy creating systems, designing user interfaces and seeing how my ideas gradually turn into working applications. I also feel excited when solving technical problems and improving system functionality. The more I explore software development, the more I enjoy the process of creating useful and user-friendly systems.
+                </p>
+              </div>
+            </div>
 
-            <article class="sub-glass focus-item-card pop-motion-box">
-              <h4 class="focus-card-title">Continuous Growth</h4>
-              <p class="focus-card-desc">
-                Expanding technical depth across modern frameworks, cloud/system tools, and security practices.
-              </p>
-            </article>
+            <!-- GARISAN PEMISAH TENGAH BERSINAR & BERGERAK -->
+            <div class="skills-center-divider work-center-divider" aria-hidden="true">
+              <span class="divider-pulse-line"></span>
+            </div>
 
-            <article class="sub-glass focus-item-card pop-motion-box">
-              <h4 class="focus-card-title">Long-Term Path</h4>
-              <p class="focus-card-desc">
-                Growing from a software developer into a security-focused engineer building trustworthy systems.
-              </p>
-            </article>
+            <!-- KANAN: INITIAL CAREER ASPIRATION -->
+            <div class="work-col work-col-right">
+              <h4 class="work-col-heading">
+                Initial Career<br />
+                Aspiration
+              </h4>
+
+              <div class="sub-glass work-content-box pop-motion-box">
+                <h5 class="work-role-title">Software Developer</h5>
+
+                <p class="work-paragraph">
+                  My initial career aspiration is to become a Software Developer. My interest in this career began when I entered university and started studying Software Development. As I gained more knowledge and experience through lectures, assignments and practical projects, I began to understand how to develop systems and applications independently.
+                </p>
+
+                <p class="work-paragraph">
+                  I feel a great sense of satisfaction whenever I successfully complete a system that I have developed myself. Although I know that my work still has room for improvement, every project motivates me to learn more, improve my skills and create better systems.
+                </p>
+
+                <p class="work-paragraph">
+                  I hope that one day I will become a successful and professional software developer who works with integrity, responsibility and dedication. I will continue learning and improving myself to achieve this dream.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -428,10 +440,21 @@
         bar.style.transition = "none";
         bar.style.width = "0%";
       });
+
+      const workBoxes = panel.querySelectorAll(".work-content-box");
+      workBoxes.forEach((box) => {
+        box.style.animation = "none";
+      });
+
       void panel.offsetWidth;
+
       bars.forEach((bar) => {
         bar.style.transition = "";
         bar.style.width = "";
+      });
+
+      workBoxes.forEach((box) => {
+        box.style.animation = "";
       });
     }
 
