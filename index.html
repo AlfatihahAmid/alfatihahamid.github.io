@@ -6,7 +6,7 @@
   <title>Home — Alfatihah Amid | Security E-Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="home.css" />
 </head>
@@ -97,56 +97,82 @@
             <span class="opening-script-name">Alfatihah Amid</span>
           </div>
 
-          <a href="#profile-motion" class="scroll-mouse-btn no-print" aria-label="Scroll down to explore">
+          <a href="#profile-card-sec" class="scroll-mouse-btn no-print" aria-label="Scroll down to explore">
             <span class="mouse-wheel"></span>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- 2. GAMBAR PROFIL & KOTAK BERGERAK / TIMBUL -->
-    <section class="hero home-profile-sec" id="profile-motion">
-      <div class="hero-aurora"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy pop-motion-box">
-          <span class="eyebrow">| ACADEMIC BACKGROUND &amp; PROFILE |</span>
-          <h1 class="hero-title">
-            Building <span class="accent-italic">secure systems</span> for a connected future.
-          </h1>
-          <p class="hero-sub">
-            My name is <strong>Siti Noor Alfatihah binti Che Amid</strong>, a Bachelor of Computer Science (Software Development) with Honours student at <strong>Universiti Sultan Zainal Abidin (UniSZA), Kampus Besut</strong>. I am interested in programming, software development, and cybersecurity.
-          </p>
+    <!-- 2. PROFIL KAD PUTIH (IKUT RUJUKAN GAMBAR) -->
+    <section class="profile-showcase-sec" id="profile-card-sec">
+      <div class="container">
+        <div class="white-profile-card pop-motion-box">
+          <div class="white-profile-top">
+            <!-- KIRI: GAMBAR + KOTAK CONDONG + DUA RAMA-RAMA -->
+            <div class="white-photo-col">
+              <!-- Rama-rama atas kanan -->
+              <svg class="butterfly-deco butterfly-top-right" viewBox="0 0 80 70" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M40 36C28 16 10 10 8 22C6 33 22 39 36 38C22 41 12 52 20 60C28 67 37 52 40 40" fill="#fbcfe8" stroke="#f472b6" stroke-width="2" />
+                <path d="M40 36C52 16 70 10 72 22C74 33 58 39 44 38C58 41 68 52 60 60C52 67 43 52 40 40" fill="#fbcfe8" stroke="#f472b6" stroke-width="2" />
+                <line x1="40" y1="22" x2="40" y2="54" stroke="#db2777" stroke-width="2.4" stroke-linecap="round" />
+                <path d="M40 22C36 15 31 13 29 14M40 22C44 15 49 13 51 14" stroke="#db2777" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
 
-          <div class="hero-cta no-print">
-            <a class="btn btn-light-pill" href="career.html">Explore Career →</a>
-            <a class="btn btn-glass-pill" href="projects.html">View Projects</a>
-          </div>
-        </div>
+              <div class="tilted-pink-back"></div>
 
-        <div class="hero-visual">
-          <div class="photo-frame photo-float-anim">
-            <img
-              src="images/profile.jpg"
-              alt="Siti Noor Alfatihah Binti Che Amid"
-              class="hero-photo"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-            />
-            <div class="photo-fallback" style="display: none;">
-              <span>AA</span>
-              <small>images/profile.jpg</small>
+              <div class="white-photo-frame photo-float-anim">
+                <img
+                  src="images/profile.jpg"
+                  alt="Siti Noor Alfatihah binti Che Amid"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                />
+                <div class="photo-fallback" style="display: none;">
+                  <span>AA</span>
+                  <small>images/profile.jpg</small>
+                </div>
+              </div>
+
+              <!-- Rama-rama bawah kiri -->
+              <svg class="butterfly-deco butterfly-bottom-left" viewBox="0 0 80 70" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M40 36C28 16 10 10 8 22C6 33 22 39 36 38C22 41 12 52 20 60C28 67 37 52 40 40" fill="#fbcfe8" stroke="#f472b6" stroke-width="2" />
+                <path d="M40 36C52 16 70 10 72 22C74 33 58 39 44 38C58 41 68 52 60 60C52 67 43 52 40 40" fill="#fbcfe8" stroke="#f472b6" stroke-width="2" />
+                <line x1="40" y1="22" x2="40" y2="54" stroke="#db2777" stroke-width="2.4" stroke-linecap="round" />
+                <path d="M40 22C36 15 31 13 29 14M40 22C44 15 49 13 51 14" stroke="#db2777" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+
+            <!-- KANAN: TAJUK BADGE GELAP & PERENGGAN PENGENALAN -->
+            <div class="white-bio-col">
+              <h1 class="bio-badge-title">
+                Building <span class="bio-italic">secure systems</span><br />
+                for a connected future.
+              </h1>
+
+              <p class="white-bio-text">
+                My name is <strong>Siti Noor Alfatihah binti Che Amid</strong>. I am currently a <strong>Semester 5</strong> student at <strong>Universiti Sultan Zainal Abidin (UniSZA)</strong>, pursuing a <strong>Bachelor of Computer Science (Software Development) with Honours</strong>. I am interested in programming, software development, and cybersecurity. I am passionate about improving my technical knowledge and exploring new technologies.
+              </p>
             </div>
           </div>
 
-          <div class="float-card float-top-right pop-motion-box">
-            <span class="float-label">ACADEMIC</span>
-            <strong>BCS (Software Dev)</strong>
-            <p>UniSZA Kampus Besut</p>
-          </div>
+          <hr class="white-profile-divider" />
 
-          <div class="float-card float-bottom-left pop-motion-box">
-            <span class="float-label">TARGET ROLE</span>
-            <strong>Secure Software Dev</strong>
-            <p>Web • App • Security</p>
+          <!-- 3 KOTAK METRIK MERAH JAMBU DI BAWAH -->
+          <div class="profile-stats-row">
+            <div class="pink-stat-box pop-motion-box">
+              <strong class="stat-num">3.51</strong>
+              <span class="stat-cap">CGPA at UniSZA</span>
+            </div>
+
+            <div class="pink-stat-box pop-motion-box">
+              <strong class="stat-num">5</strong>
+              <span class="stat-cap">Semester</span>
+            </div>
+
+            <div class="pink-stat-box pop-motion-box">
+              <strong class="stat-num">JPA</strong>
+              <span class="stat-cap">Scholar</span>
+            </div>
           </div>
         </div>
       </div>
