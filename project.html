@@ -86,31 +86,16 @@
     </div>
 
     <main class="container main-content project-main">
-      <!-- BAHAGIAN ATAS: 3 KAD PROJEK UTAMA (1 GAMBAR SETIAP KAD, BOLEH DIBESARKAN) -->
       <section class="glass-card project-shell-card pop-motion-box" id="sec-project">
         <div class="section-head">
           <span class="sec-badge">PROJECTS</span>
-          <h2>Featured Projects</h2>
+          <h2>Projects &amp; Live Links</h2>
         </div>
 
+        <!-- 3 KAD PROJEK BERPAUTAN (TANPA GAMBAR) -->
         <div class="showcase-three-grid">
-          <!-- KAD 1: WEB-BASED SYSTEM -->
           <article class="pink-showcase-card pop-motion-box">
-            <button
-              type="button"
-              class="showcase-img-btn"
-              data-full-src="images/web.png"
-              data-caption="Web-Based System — DesignVisual Platform"
-              aria-label="Zoom Web-Based System image"
-            >
-              <img
-                src="images/web.png"
-                alt="DesignVisual Web-Based System preview"
-                class="showcase-thumb-img"
-              />
-              <span class="zoom-hint-badge">Click to enlarge</span>
-            </button>
-
+            <span class="project-tag">01 · WEB SYSTEM</span>
             <h3 class="pink-cap-heading showcase-card-title">WEB-BASED SYSTEM</h3>
             <p class="showcase-card-stack">HTML · CSS · PHP · MySQL</p>
             <p class="showcase-card-desc">
@@ -126,23 +111,8 @@
             </a>
           </article>
 
-          <!-- KAD 2: SMART STUDY TIMER -->
           <article class="pink-showcase-card pop-motion-box">
-            <button
-              type="button"
-              class="showcase-img-btn"
-              data-full-src="images/app.png"
-              data-caption="Smart Study Timer — Flutter Mobile Application"
-              aria-label="Zoom Smart Study Timer image"
-            >
-              <img
-                src="images/app.png"
-                alt="Smart Study Timer mobile app preview"
-                class="showcase-thumb-img"
-              />
-              <span class="zoom-hint-badge">Click to enlarge</span>
-            </button>
-
+            <span class="project-tag">02 · MOBILE APP</span>
             <h3 class="pink-cap-heading showcase-card-title">SMART STUDY TIMER</h3>
             <p class="showcase-card-stack">Flutter · Mobile Application</p>
             <p class="showcase-card-desc">
@@ -158,23 +128,8 @@
             </a>
           </article>
 
-          <!-- KAD 3: FIGMA PROTOTYPE -->
           <article class="pink-showcase-card pop-motion-box">
-            <button
-              type="button"
-              class="showcase-img-btn"
-              data-full-src="images/figma.png"
-              data-caption="Mobile App for Sustainable Water Management — Figma Prototype"
-              aria-label="Zoom Figma Prototype image"
-            >
-              <img
-                src="images/figma.png"
-                alt="Mobile App for Sustainable Water Management Figma prototype preview"
-                class="showcase-thumb-img"
-              />
-              <span class="zoom-hint-badge">Click to enlarge</span>
-            </button>
-
+            <span class="project-tag">03 · UI/UX PROTOTYPE</span>
             <h3 class="pink-cap-heading showcase-card-title">MOBILE APP FOR SUSTAINABLE WATER MANAGEMENT</h3>
             <p class="showcase-card-stack">Figma · UI/UX Design · Prototyping</p>
             <p class="showcase-card-desc">
@@ -191,7 +146,7 @@
           </article>
         </div>
 
-        <!-- BAHAGIAN BAWAH: KAD PROJEK SEDIA ADA -->
+        <!-- BAHAGIAN BAWAH: MAKLUMAT PROJEK & KERJA TEKNIKAL TAMBAHAN -->
         <div class="more-projects-wrap">
           <div class="section-head more-projects-head">
             <span class="sec-badge">ADDITIONAL BUILDS</span>
@@ -251,16 +206,6 @@
       </section>
     </main>
 
-    <!-- MODAL BESARKAN GAMBAR BILA DITEKAN -->
-    <div class="image-lightbox" id="imageLightbox" role="dialog" aria-modal="true" aria-label="Enlarged project image" aria-hidden="true">
-      <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
-      <div class="lightbox-dialog">
-        <button type="button" class="lightbox-close-btn" id="lightboxClose" aria-label="Close enlarged image">×</button>
-        <img src="" alt="" id="lightboxImg" class="lightbox-full-img" />
-        <p class="lightbox-caption" id="lightboxCaption"></p>
-      </div>
-    </div>
-
     <footer class="footer no-print">
       <div class="container footer-inner">
         <span>Alfatihah Amid • Security E-Portfolio</span>
@@ -277,57 +222,6 @@
       moonBtn.addEventListener("click", () => document.body.classList.remove("sunlit-mode"));
       sunBtn.addEventListener("click", () => document.body.classList.add("sunlit-mode"));
     }
-
-    const lightbox = document.getElementById("imageLightbox");
-    const lightboxImg = document.getElementById("lightboxImg");
-    const lightboxCaption = document.getElementById("lightboxCaption");
-    const lightboxClose = document.getElementById("lightboxClose");
-    const lightboxBackdrop = document.getElementById("lightboxBackdrop");
-    const zoomButtons = document.querySelectorAll(".showcase-img-btn");
-
-    function openLightbox(src, captionText, altText) {
-      if (!lightbox || !lightboxImg) return;
-      lightboxImg.src = src;
-      lightboxImg.alt = altText || captionText || "Enlarged preview";
-      if (lightboxCaption) {
-        lightboxCaption.textContent = captionText || "";
-      }
-      lightbox.classList.add("is-open");
-      lightbox.setAttribute("aria-hidden", "false");
-    }
-
-    function closeLightbox() {
-      if (!lightbox || !lightboxImg) return;
-      lightbox.classList.remove("is-open");
-      lightbox.setAttribute("aria-hidden", "true");
-      lightboxImg.src = "";
-    }
-
-    zoomButtons.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const thumb = btn.querySelector("img");
-        const fullSrc = btn.getAttribute("data-full-src") || (thumb ? thumb.src : "");
-        const caption = btn.getAttribute("data-caption") || (thumb ? thumb.alt : "");
-        const altText = thumb ? thumb.alt : caption;
-        if (fullSrc) {
-          openLightbox(fullSrc, caption, altText);
-        }
-      });
-    });
-
-    if (lightboxClose) {
-      lightboxClose.addEventListener("click", closeLightbox);
-    }
-
-    if (lightboxBackdrop) {
-      lightboxBackdrop.addEventListener("click", closeLightbox);
-    }
-
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape" && lightbox && lightbox.classList.contains("is-open")) {
-        closeLightbox();
-      }
-    });
   </script>
 </body>
 </html>

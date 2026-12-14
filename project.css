@@ -10,7 +10,7 @@
   padding: clamp(24px, 4vw, 40px);
 }
 
-/* 3 KAD PROJEK UTAMA BERGAYA PINK + TEKAN UNTUK BESARKAN GAMBAR */
+/* 3 KAD PROJEK BERPAUTAN (TANPA GAMBAR) */
 .showcase-three-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -19,10 +19,10 @@
 }
 
 .pink-showcase-card {
-  background: linear-gradient(165deg, rgba(249, 168, 212, 0.24), rgba(219, 39, 119, 0.16));
+  background: linear-gradient(165deg, rgba(249, 168, 212, 0.22), rgba(219, 39, 119, 0.14));
   border: 1px solid rgba(251, 207, 232, 0.45);
   border-radius: 22px;
-  padding: 20px;
+  padding: 24px 20px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -38,55 +38,10 @@
   box-shadow: 0 14px 30px rgba(244, 114, 182, 0.26);
 }
 
-.showcase-img-btn {
-  position: relative;
-  width: 100%;
-  height: 175px;
-  padding: 8px;
-  border-radius: 14px;
-  border: 1px solid rgba(251, 207, 232, 0.45);
-  background: rgba(20, 6, 25, 0.48);
-  cursor: pointer;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: transform 0.22s ease, border-color 0.22s ease;
-}
-
-.showcase-img-btn:hover {
-  transform: scale(1.02);
-  border-color: #fbcfe8;
-}
-
-.showcase-thumb-img {
-  max-width: 100%;
-  max-height: 100%;
-  width: auto;
-  height: auto;
-  border-radius: 10px;
-  object-fit: contain;
-}
-
-.zoom-hint-badge {
-  position: absolute;
-  right: 8px;
-  bottom: 8px;
-  padding: 3px 9px;
-  border-radius: 999px;
-  font-size: 0.7rem;
-  font-weight: 700;
-  color: #ffffff;
-  background: rgba(157, 23, 77, 0.85);
-  border: 1px solid rgba(251, 207, 232, 0.55);
-  pointer-events: none;
-}
-
 .showcase-card-title {
   font-size: 1rem;
   font-weight: 800;
   line-height: 1.35;
-  margin-top: 2px;
 }
 
 .showcase-card-stack {
@@ -107,7 +62,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 8px 16px;
+  padding: 9px 16px;
   border-radius: 999px;
   font-size: 0.84rem;
   font-weight: 700;
@@ -123,7 +78,7 @@
   box-shadow: 0 0 16px rgba(244, 114, 182, 0.45);
 }
 
-/* BAHAGIAN BAWAH: KAD PROJEK SEDIA ADA */
+/* BAHAGIAN BAWAH: MAKLUMAT PROJEK TAMBAHAN */
 .more-projects-wrap {
   margin-top: 34px;
   padding-top: 26px;
@@ -205,82 +160,6 @@
   color: #f9a8d4;
   background: rgba(20, 6, 25, 0.5);
   border: 1px solid rgba(249, 168, 212, 0.24);
-}
-
-/* MODAL BESARKAN GAMBAR (LIGHTBOX) */
-.image-lightbox {
-  position: fixed;
-  inset: 0;
-  z-index: 999;
-  display: none;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-}
-
-.image-lightbox.is-open {
-  display: flex;
-}
-
-.lightbox-backdrop {
-  position: fixed;
-  inset: 0;
-  background: rgba(12, 4, 18, 0.82);
-  backdrop-filter: blur(6px);
-}
-
-.lightbox-dialog {
-  position: relative;
-  z-index: 2;
-  max-width: min(920px, 95vw);
-  max-height: 90vh;
-  padding: 18px;
-  border-radius: 20px;
-  background: rgba(34, 10, 42, 0.96);
-  border: 1px solid rgba(251, 207, 232, 0.6);
-  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.55);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-}
-
-.lightbox-close-btn {
-  align-self: flex-end;
-  width: 36px;
-  height: 36px;
-  border-radius: 999px;
-  border: 1px solid rgba(251, 207, 232, 0.6);
-  background: rgba(219, 39, 119, 0.35);
-  color: #ffffff;
-  font-size: 1.3rem;
-  line-height: 1;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  transition: transform 0.2s ease, background 0.2s ease;
-}
-
-.lightbox-close-btn:hover {
-  transform: scale(1.08);
-  background: rgba(244, 114, 182, 0.55);
-}
-
-.lightbox-full-img {
-  max-width: 100%;
-  max-height: 70vh;
-  width: auto;
-  height: auto;
-  border-radius: 12px;
-  object-fit: contain;
-}
-
-.lightbox-caption {
-  color: #fbcfe8;
-  font-size: 0.92rem;
-  font-weight: 600;
-  text-align: center;
 }
 
 @media (max-width: 980px) {
