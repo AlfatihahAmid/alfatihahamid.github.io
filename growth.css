@@ -1,0 +1,107 @@
+/* ==========================================================================
+   GROWTH.CSS — GAYA HALAMAN GROWTH (GROWTH.HTML)
+   ========================================================================== */
+
+.growth-main {
+  padding-top: 24px;
+}
+
+.growth-shell-card {
+  padding: clamp(24px, 4vw, 40px);
+}
+
+.growth-table-card {
+  padding: clamp(20px, 3vw, 30px);
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.growth-matrix-table tbody td:first-child {
+  width: 240px;
+}
+
+/* BADGE TAHAP JURANG (MINOR / MODERATE / MAJOR) */
+.gap-pill,
+.time-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+  border: 1px solid rgba(249, 168, 212, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gap-pill:hover,
+.time-pill:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 12px rgba(244, 114, 182, 0.3);
+}
+
+.gap-minor {
+  background: rgba(251, 207, 232, 0.14);
+  color: #fbcfe8;
+  border-color: rgba(251, 207, 232, 0.35);
+}
+
+.gap-moderate {
+  background: rgba(244, 114, 182, 0.22);
+  color: #f9a8d4;
+  border-color: rgba(244, 114, 182, 0.5);
+}
+
+.gap-major {
+  background: rgba(219, 39, 119, 0.32);
+  color: #ffffff;
+  border-color: rgba(249, 168, 212, 0.7);
+  box-shadow: 0 0 12px rgba(219, 39, 119, 0.35);
+}
+
+/* BADGE JANGKA MASA (CAREER PLAN) */
+.time-pill {
+  background: rgba(244, 114, 182, 0.18);
+  color: #fbcfe8;
+}
+
+.time-long {
+  background: rgba(236, 72, 153, 0.24);
+  color: #ffffff;
+}
+
+.time-ongoing {
+  background: rgba(251, 207, 232, 0.22);
+  color: #ffffff;
+  border-color: rgba(251, 207, 232, 0.6);
+}
+
+@keyframes growthPanelReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.focus-panel.is-visible .growth-table-card,
+.focus-panel.is-visible .sec-c-card,
+.focus-panel.is-visible .sec-c-conclusion {
+  animation: growthPanelReveal 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (max-width: 720px) {
+  .growth-matrix-table tbody td:first-child {
+    width: 150px;
+  }
+
+  .gap-pill,
+  .time-pill {
+    white-space: normal;
+  }
+}
