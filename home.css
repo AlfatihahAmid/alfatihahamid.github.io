@@ -131,7 +131,7 @@ body.sunlit-mode {
   align-items: center;
 }
 
-/* KIRI: GAMBAR + KOTAK CONDONG BELAKANG + IKON RAMA-RAMA BERGERAK */
+/* KIRI: GAMBAR TETAP KEMAS + KOTAK CONDONG BELAKANG + IKON RAMA-RAMA TERBANG */
 .ref-photo-col {
   position: relative;
   display: flex;
@@ -337,19 +337,6 @@ body.sunlit-mode {
   display: flex;
   flex-direction: column;
   gap: 26px;
-}
-
-@keyframes softPopDrift {
-  0%, 100% {
-    transform: translateY(0px) scale(1);
-  }
-  50% {
-    transform: translateY(-7px) scale(1.012);
-  }
-}
-
-.photo-float-anim {
-  animation: softPopDrift 4.2s ease-in-out infinite;
 }
 
 .pop-motion-box {
