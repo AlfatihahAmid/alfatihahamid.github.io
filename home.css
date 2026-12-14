@@ -107,7 +107,7 @@ body.sunlit-mode {
 }
 
 /* ==========================================================================
-   KAD PROFIL PUTIH (IKUT RUJUKAN GAMBAR)
+   KAD PROFIL PUTIH (IKUT INTERFACE GAMBAR RUJUKAN)
    ========================================================================== */
 .profile-showcase-sec {
   padding-top: 24px;
@@ -170,53 +170,43 @@ body.sunlit-mode {
   display: block;
 }
 
-.butterfly-deco {
+.butterfly-img {
   position: absolute;
-  width: 28px;
-  height: 26px;
+  width: 68px;
+  height: auto;
   z-index: 3;
   pointer-events: none;
-  filter: drop-shadow(0 3px 6px rgba(236, 72, 153, 0.25));
 }
 
 .butterfly-top-right {
-  top: 2px;
-  right: 12px;
-  transform: rotate(16deg);
-  animation: butterflyHoverTop 4.2s ease-in-out infinite;
+  top: -8px;
+  right: 8px;
+  transform: rotate(14deg);
+  animation: butterflyFloatTop 4.2s ease-in-out infinite;
 }
 
 .butterfly-bottom-left {
-  bottom: 2px;
-  left: 6px;
+  bottom: -8px;
+  left: -4px;
   transform: rotate(-18deg);
-  animation: butterflyHoverBottom 4.6s ease-in-out infinite;
+  animation: butterflyFloatBottom 4.6s ease-in-out infinite;
 }
 
-@keyframes butterflyHoverTop {
+@keyframes butterflyFloatTop {
   0%, 100% {
-    transform: translateY(0px) rotate(16deg);
+    transform: translateY(0px) rotate(14deg);
   }
   50% {
-    transform: translateY(-4px) rotate(22deg);
+    transform: translateY(-5px) rotate(19deg);
   }
 }
 
-@keyframes butterflyHoverBottom {
+@keyframes butterflyFloatBottom {
   0%, 100% {
     transform: translateY(0px) rotate(-18deg);
   }
   50% {
-    transform: translateY(-4px) rotate(-12deg);
-  }
-}
-
-@keyframes butterflyHoverBottom {
-  0%, 100% {
-    transform: translateY(0px) rotate(-22deg);
-  }
-  50% {
-    transform: translateY(-6px) rotate(-16deg);
+    transform: translateY(-5px) rotate(-13deg);
   }
 }
 
@@ -224,7 +214,8 @@ body.sunlit-mode {
 .white-bio-col {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
+  text-align: center;
   gap: 18px;
 }
 
@@ -239,6 +230,7 @@ body.sunlit-mode {
   letter-spacing: -0.02em;
   padding: 12px 22px;
   border-radius: 6px;
+  text-align: left;
   box-shadow: 0 10px 24px rgba(43, 6, 35, 0.18);
 }
 
@@ -250,6 +242,7 @@ body.sunlit-mode {
 }
 
 .white-bio-text {
+  max-width: 560px;
   color: #271e2d;
   font-size: clamp(0.95rem, 1.35vw, 1.05rem);
   line-height: 1.72;
@@ -265,14 +258,15 @@ body.sunlit-mode {
 .white-profile-divider {
   border: 0;
   height: 1px;
-  background: #d8ced8;
+  background: #2b1d2e;
+  opacity: 0.75;
   margin: 28px 0 24px;
 }
 
 .profile-stats-row {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  gap: 24px;
 }
 
 .pink-stat-box {
@@ -417,8 +411,8 @@ body.sunlit-mode {
     text-align: center;
   }
 
-  .white-bio-col {
-    align-items: center;
+  .bio-badge-title {
+    text-align: center;
   }
 
   .profile-stats-row {
