@@ -6,7 +6,7 @@
   <title>Home — Alfatihah Amid | Security E-Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="home.css" />
 </head>
@@ -97,31 +97,31 @@
             <span class="opening-script-name">Alfatihah Amid</span>
           </div>
 
-          <a href="#profile-card-sec" class="scroll-mouse-btn no-print" aria-label="Scroll down to explore">
+          <a href="#profile-layout-sec" class="scroll-mouse-btn no-print" aria-label="Scroll down to explore">
             <span class="mouse-wheel"></span>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- 2. PROFIL KAD PUTIH (IKUT INTERFACE GAMBAR RUJUKAN) -->
-    <section class="profile-showcase-sec" id="profile-card-sec">
+    <!-- 2. PROFIL (GAYA SUSUNAN RUJUKAN + WARNA ASAL + TEKS SENDIRI) -->
+    <section class="profile-layout-sec" id="profile-layout-sec">
       <div class="container">
-        <div class="white-profile-card">
-          <div class="white-profile-top">
-            <!-- KIRI: GAMBAR + KOTAK CONDONG + DUA RAMA-RAMA -->
-            <div class="white-photo-col">
-              <img
-                src="images/butterfly-top.png"
-                alt=""
-                class="butterfly-img butterfly-top-right"
-                aria-hidden="true"
-                onerror="this.style.display='none'"
-              />
+        <div class="glass-card ref-profile-card pop-motion-box">
+          <div class="ref-profile-top">
+            <!-- KIRI: GAMBAR + KOTAK CONDONG BELAKANG + DUA RAMA-RAMA -->
+            <div class="ref-photo-col">
+              <!-- Rama-rama atas kanan -->
+              <svg class="ref-butterfly ref-bf-top" viewBox="0 0 48 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M24 22C17 10 6 7 5 14C4 20 14 23 22 22.5C13 24.5 8 31 13 35.5C18 39.5 22.5 31 24 24" fill="rgba(244, 114, 182, 0.35)" stroke="#f9a8d4" stroke-width="1.3" stroke-linejoin="round" />
+                <path d="M24 22C31 10 42 7 43 14C44 20 34 23 26 22.5C35 24.5 40 31 35 35.5C30 39.5 25.5 31 24 24" fill="rgba(244, 114, 182, 0.35)" stroke="#f9a8d4" stroke-width="1.3" stroke-linejoin="round" />
+                <path d="M24 14V31" stroke="#fbcfe8" stroke-width="1.4" stroke-linecap="round" />
+                <path d="M24 14C22 10 19.5 9 18.5 9.8M24 14C26 10 28.5 9 29.5 9.8" stroke="#fbcfe8" stroke-width="1.2" stroke-linecap="round" />
+              </svg>
 
-              <div class="tilted-pink-back"></div>
+              <div class="ref-tilted-back"></div>
 
-              <div class="white-photo-frame photo-float-anim">
+              <div class="ref-photo-frame photo-float-anim">
                 <img
                   src="images/profile.jpg"
                   alt="Siti Noor Alfatihah binti Che Amid"
@@ -133,45 +133,45 @@
                 </div>
               </div>
 
-              <img
-                src="images/butterfly-bottom.png"
-                alt=""
-                class="butterfly-img butterfly-bottom-left"
-                aria-hidden="true"
-                onerror="this.style.display='none'"
-              />
+              <!-- Rama-rama bawah kiri -->
+              <svg class="ref-butterfly ref-bf-bottom" viewBox="0 0 48 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M24 22C17 10 6 7 5 14C4 20 14 23 22 22.5C13 24.5 8 31 13 35.5C18 39.5 22.5 31 24 24" fill="rgba(244, 114, 182, 0.35)" stroke="#f9a8d4" stroke-width="1.3" stroke-linejoin="round" />
+                <path d="M24 22C31 10 42 7 43 14C44 20 34 23 26 22.5C35 24.5 40 31 35 35.5C30 39.5 25.5 31 24 24" fill="rgba(244, 114, 182, 0.35)" stroke="#f9a8d4" stroke-width="1.3" stroke-linejoin="round" />
+                <path d="M24 14V31" stroke="#fbcfe8" stroke-width="1.4" stroke-linecap="round" />
+                <path d="M24 14C22 10 19.5 9 18.5 9.8M24 14C26 10 28.5 9 29.5 9.8" stroke="#fbcfe8" stroke-width="1.2" stroke-linecap="round" />
+              </svg>
             </div>
 
-            <!-- KANAN: TAJUK BADGE GELAP & PERENGGAN PENGENALAN -->
-            <div class="white-bio-col">
-              <h1 class="bio-badge-title">
-                Building <span class="bio-italic">secure systems</span><br />
+            <!-- KANAN: TAJUK TEKS (BUKAN GAMBAR) & PERENGGAN ASAL -->
+            <div class="ref-bio-col">
+              <h1 class="ref-title-badge">
+                Building <span class="ref-italic">secure systems</span><br />
                 for a connected future.
               </h1>
 
-              <p class="white-bio-text">
+              <p class="ref-bio-text">
                 My name is <strong>Siti Noor Alfatihah binti Che Amid</strong>. I am currently a <strong>Semester 5</strong> student at <strong>Universiti Sultan Zainal Abidin (UniSZA)</strong>, pursuing a <strong>Bachelor of Computer Science (Software Development) with Honours</strong>. I am interested in programming, software development, and cybersecurity. I am passionate about improving my technical knowledge and exploring new technologies.
               </p>
             </div>
           </div>
 
-          <hr class="white-profile-divider" />
+          <hr class="ref-divider" />
 
-          <!-- 3 KOTAK METRIK MERAH JAMBU DI BAWAH -->
-          <div class="profile-stats-row">
-            <div class="pink-stat-box">
-              <strong class="stat-num">3.51</strong>
-              <span class="stat-cap">CGPA at UniSZA</span>
+          <!-- 3 KOTAK METRIK DI BAWAH -->
+          <div class="ref-stats-grid">
+            <div class="sub-glass ref-stat-card pop-motion-box">
+              <strong class="ref-stat-num">3.51</strong>
+              <span class="ref-stat-label">CGPA at UniSZA</span>
             </div>
 
-            <div class="pink-stat-box">
-              <strong class="stat-num">5</strong>
-              <span class="stat-cap">Semester</span>
+            <div class="sub-glass ref-stat-card pop-motion-box">
+              <strong class="ref-stat-num">5</strong>
+              <span class="ref-stat-label">Semester</span>
             </div>
 
-            <div class="pink-stat-box">
-              <strong class="stat-num">JPA</strong>
-              <span class="stat-cap">Scholar</span>
+            <div class="sub-glass ref-stat-card pop-motion-box">
+              <strong class="ref-stat-num">JPA</strong>
+              <span class="ref-stat-label">Scholar</span>
             </div>
           </div>
         </div>
