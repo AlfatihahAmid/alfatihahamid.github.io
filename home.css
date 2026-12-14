@@ -172,32 +172,42 @@ body.sunlit-mode {
 
 .butterfly-deco {
   position: absolute;
-  width: 58px;
-  height: 52px;
+  width: 28px;
+  height: 26px;
   z-index: 3;
   pointer-events: none;
+  filter: drop-shadow(0 3px 6px rgba(236, 72, 153, 0.25));
 }
 
 .butterfly-top-right {
-  top: -6px;
-  right: 6px;
-  transform: rotate(18deg);
-  animation: butterflyHoverTop 4s ease-in-out infinite;
+  top: 2px;
+  right: 12px;
+  transform: rotate(16deg);
+  animation: butterflyHoverTop 4.2s ease-in-out infinite;
 }
 
 .butterfly-bottom-left {
-  bottom: -6px;
-  left: -4px;
-  transform: rotate(-22deg);
-  animation: butterflyHoverBottom 4.4s ease-in-out infinite;
+  bottom: 2px;
+  left: 6px;
+  transform: rotate(-18deg);
+  animation: butterflyHoverBottom 4.6s ease-in-out infinite;
 }
 
 @keyframes butterflyHoverTop {
   0%, 100% {
-    transform: translateY(0px) rotate(18deg);
+    transform: translateY(0px) rotate(16deg);
   }
   50% {
-    transform: translateY(-6px) rotate(24deg);
+    transform: translateY(-4px) rotate(22deg);
+  }
+}
+
+@keyframes butterflyHoverBottom {
+  0%, 100% {
+    transform: translateY(0px) rotate(-18deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(-12deg);
   }
 }
 
