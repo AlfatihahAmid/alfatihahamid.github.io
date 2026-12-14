@@ -349,20 +349,6 @@ body.sunlit-mode {
   padding-top: 14px;
 }
 
-.section-a-header {
-  margin-bottom: 14px;
-  padding-inline: 4px;
-}
-
-.section-a-title {
-  color: #ffffff;
-  font-size: clamp(1.1rem, 2.2vw, 1.55rem);
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  text-shadow: 0 0 14px rgba(244, 114, 182, 0.35);
-}
-
 .next-focus-card {
   padding: clamp(24px, 4vw, 40px);
 }
@@ -372,7 +358,8 @@ body.sunlit-mode {
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 16px;
-  margin-bottom: 34px;
+  margin-top: 24px;
+  margin-bottom: 32px;
 }
 
 .focus-pill-btn {
