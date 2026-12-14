@@ -434,7 +434,7 @@ body.sunlit-mode {
 }
 
 /* ==========================================================================
-   PANEL SKILLS — GARISAN BERWARNA ADA TULISAN DI DALAM & BERGERAK
+   PANEL SKILLS — GARISAN KECIL BERWARNA TANPA TULISAN DI DALAM & BERGERAK
    ========================================================================== */
 .skills-split-wrap {
   display: grid;
@@ -469,15 +469,15 @@ body.sunlit-mode {
 .skill-ribbon-list {
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  padding-top: 6px;
+  gap: 16px;
+  padding-top: 8px;
 }
 
 .skill-ribbon-row {
   display: grid;
   grid-template-columns: 128px 1fr 48px;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
 }
 
 .skill-left-name {
@@ -488,20 +488,18 @@ body.sunlit-mode {
 
 .skill-ribbon-track {
   position: relative;
-  height: 22px;
-  border-radius: 6px;
-  background: rgba(255, 255, 255, 0.05);
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
   border: 1px solid rgba(249, 168, 212, 0.22);
   overflow: hidden;
 }
 
 .skill-ribbon-bar {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  position: relative;
   width: 0%;
   height: 100%;
-  border-radius: 6px;
+  border-radius: 999px;
   background: linear-gradient(
     90deg,
     #be185d 0%,
@@ -510,24 +508,25 @@ body.sunlit-mode {
     #fbcfe8 100%
   );
   background-size: 200% 100%;
-  box-shadow: 0 0 14px rgba(244, 114, 182, 0.55);
+  box-shadow: 0 0 12px rgba(244, 114, 182, 0.65);
   overflow: hidden;
-  white-space: nowrap;
   transition: width 0.9s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .focus-panel.is-visible .skill-ribbon-bar {
   width: var(--fill-w);
-  animation: ribbonThemeShift 3s ease-in-out infinite;
+  animation: ribbonThemeShift 2.8s ease-in-out infinite;
 }
 
-.skill-ribbon-inner-text {
-  color: #16051a;
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.03em;
-  padding-inline: 8px;
-  animation: innerTextGlide 2.4s ease-in-out infinite;
+.skill-ribbon-bar::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 24px;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.8));
+  animation: ribbonShineGlide 1.9s ease-in-out infinite;
 }
 
 @keyframes ribbonThemeShift {
@@ -537,16 +536,22 @@ body.sunlit-mode {
   }
   50% {
     background-position: 100% 50%;
-    filter: brightness(1.16);
+    filter: brightness(1.18);
   }
 }
 
-@keyframes innerTextGlide {
-  0%, 100% {
-    transform: translateX(-4px);
+@keyframes ribbonShineGlide {
+  0% {
+    opacity: 0.25;
+    transform: translateX(-16px);
   }
   50% {
-    transform: translateX(4px);
+    opacity: 1;
+    transform: translateX(0px);
+  }
+  100% {
+    opacity: 0.25;
+    transform: translateX(16px);
   }
 }
 
