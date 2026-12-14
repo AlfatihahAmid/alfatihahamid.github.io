@@ -403,34 +403,42 @@ body.sunlit-mode {
   margin-bottom: 28px;
 }
 
+/* 4 KAD COMPUTING INTERESTS DUDUK TEPI-TEPI SEBARIS */
 .four-cards-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 18px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
   align-items: stretch;
 }
 
 .focus-item-card {
   display: flex;
   flex-direction: column;
+  justify-content: flex-start;
   align-items: center;
   text-align: center;
-  padding: 24px 18px;
+  padding: 22px 16px;
   border-radius: 18px;
-  min-height: 250px;
+  min-height: 220px;
+  min-width: 0;
 }
 
 .focus-card-title {
   color: #fbcfe8;
-  font-size: 1.02rem;
+  font-size: 0.98rem;
   font-weight: 700;
-  margin-bottom: 16px;
+  line-height: 1.35;
+  margin-bottom: 12px;
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .focus-card-desc {
   color: var(--text);
-  font-size: 0.92rem;
-  line-height: 1.65;
+  font-size: 0.9rem;
+  line-height: 1.62;
 }
 
 /* ==========================================================================
@@ -683,7 +691,7 @@ body.sunlit-mode {
 /* RESPONSIVE */
 @media (max-width: 1024px) {
   .four-cards-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
