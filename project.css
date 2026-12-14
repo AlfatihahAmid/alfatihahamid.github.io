@@ -32,6 +32,11 @@
   box-shadow: 0 10px 24px rgba(219, 39, 119, 0.18);
 }
 
+.project-featured-card {
+  border-color: rgba(251, 207, 232, 0.5);
+  box-shadow: 0 0 22px rgba(244, 114, 182, 0.16);
+}
+
 .project-card-top {
   display: flex;
   align-items: center;
@@ -78,6 +83,44 @@
   color: #f9a8d4;
   background: rgba(20, 6, 25, 0.5);
   border: 1px solid rgba(249, 168, 212, 0.24);
+}
+
+.project-action-row {
+  padding-top: 6px;
+}
+
+.project-live-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  background: linear-gradient(135deg, rgba(219, 39, 119, 0.72), rgba(244, 114, 182, 0.56));
+  border: 1px solid rgba(251, 207, 232, 0.58);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-live-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 16px rgba(244, 114, 182, 0.42);
+}
+
+.table-inline-link {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #f9a8d4;
+  text-decoration: none;
+}
+
+.table-inline-link:hover {
+  color: #fbcfe8;
+  text-decoration: underline;
 }
 
 @keyframes projectItemReveal {
