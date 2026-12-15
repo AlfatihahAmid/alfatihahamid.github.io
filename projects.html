@@ -85,46 +85,31 @@
 
     <main class="container main-content project-main">
       <section class="glass-card project-shell-card pop-motion-box" id="sec-project">
-        <!-- BAHAGIAN ATAS: BANNER / INTRO PROJEK -->
-        <div class="project-hero-banner sub-glass">
+        <div class="section-head">
           <span class="sec-badge">PROJECTS</span>
-          <h1 class="pink-cap-heading project-hero-title">Selected Systems &amp; Prototypes</h1>
-          <p class="project-hero-desc">
-            Web systems, mobile applications, and UI/UX prototypes built during software development coursework and personal practice.
-          </p>
-          <div class="project-hero-actions">
-            <a
-              class="showcase-ext-link"
-              href="https://designbantu.unisza.work/designvisual/public/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Visit DesignVisual →
-            </a>
-          </div>
+          <h2>Projects</h2>
         </div>
 
-        <!-- 3 KAD PROJEK UTAMA -->
         <div class="showcase-three-grid">
           <!-- 1. WEB-BASED SYSTEM -->
-          <article class="sub-glass pink-showcase-card pop-motion-box">
+          <article class="sub-glass project-card-box pop-motion-box">
             <button
               type="button"
               class="showcase-img-btn"
               data-full-src="images/web.png"
-              data-caption="Web-Based System — DesignVisual"
+              data-caption="Web-Based System"
               aria-label="Enlarge Web-Based System image"
             >
               <img
                 src="images/web.png"
-                alt="Web-Based System thumbnail"
+                alt="Web-Based System preview"
                 class="showcase-thumb-img"
               />
             </button>
 
-            <h2 class="pink-cap-heading showcase-card-title">Web-Based System</h2>
-            <p class="showcase-card-stack">HTML · CSS · PHP · MySQL</p>
-            <p class="showcase-card-desc">
+            <h3 class="project-card-title">Web-Based System</h3>
+            <p class="project-card-stack">HTML · CSS · PHP · MySQL</p>
+            <p class="project-card-desc">
               Developed a web-based platform that allows users to connect with graphic designers and access various design services.
             </p>
             <a
@@ -138,24 +123,24 @@
           </article>
 
           <!-- 2. SMART STUDY TIMER -->
-          <article class="sub-glass pink-showcase-card pop-motion-box">
+          <article class="sub-glass project-card-box pop-motion-box">
             <button
               type="button"
               class="showcase-img-btn"
               data-full-src="images/app.png"
-              data-caption="Smart Study Timer — Flutter Mobile Application"
+              data-caption="Smart Study Timer"
               aria-label="Enlarge Smart Study Timer image"
             >
               <img
                 src="images/app.png"
-                alt="Smart Study Timer thumbnail"
+                alt="Smart Study Timer preview"
                 class="showcase-thumb-img"
               />
             </button>
 
-            <h2 class="pink-cap-heading showcase-card-title">Smart Study Timer</h2>
-            <p class="showcase-card-stack">Flutter · Mobile Application</p>
-            <p class="showcase-card-desc">
+            <h3 class="project-card-title">Smart Study Timer</h3>
+            <p class="project-card-stack">Flutter · Mobile Application</p>
+            <p class="project-card-desc">
               A study timer application designed to help students manage their study sessions.
             </p>
             <a
@@ -169,24 +154,24 @@
           </article>
 
           <!-- 3. FIGMA PROTOTYPE -->
-          <article class="sub-glass pink-showcase-card pop-motion-box">
+          <article class="sub-glass project-card-box pop-motion-box">
             <button
               type="button"
               class="showcase-img-btn"
               data-full-src="images/figma.png"
-              data-caption="Mobile App for Sustainable Water Management — Figma"
+              data-caption="Mobile App for Sustainable Water Management"
               aria-label="Enlarge Mobile App for Sustainable Water Management image"
             >
               <img
                 src="images/figma.png"
-                alt="Mobile App for Sustainable Water Management thumbnail"
+                alt="Mobile App for Sustainable Water Management preview"
                 class="showcase-thumb-img"
               />
             </button>
 
-            <h2 class="pink-cap-heading showcase-card-title">Mobile App for Sustainable Water Management</h2>
-            <p class="showcase-card-stack">Figma · UI/UX Design · Prototyping</p>
-            <p class="showcase-card-desc">
+            <h3 class="project-card-title">Mobile App for Sustainable Water Management</h3>
+            <p class="project-card-stack">Figma · UI/UX Design · Prototyping</p>
+            <p class="project-card-desc">
               Designed an interactive prototype using Figma, focusing on user-friendly interfaces and smooth navigation.
             </p>
             <a
@@ -202,13 +187,13 @@
       </section>
     </main>
 
-    <!-- MODAL GAMBAR BESAR -->
-    <div class="image-lightbox" id="imageLightbox" role="dialog" aria-modal="true" aria-label="Enlarged image" aria-hidden="true">
+    <!-- MODAL GAMBAR (SAIZ SEDERHANA & BUTANG TUTUP KEMAS) -->
+    <div class="image-lightbox" id="imageLightbox" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
       <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
       <div class="lightbox-dialog">
         <div class="lightbox-top-bar">
           <p class="lightbox-caption" id="lightboxCaption"></p>
-          <button type="button" class="lightbox-close-btn" id="lightboxClose" aria-label="Close enlarged image">×</button>
+          <button type="button" class="lightbox-close-btn" id="lightboxClose" aria-label="Close preview">× Close</button>
         </div>
         <div class="lightbox-img-wrap">
           <img src="" alt="" id="lightboxImg" class="lightbox-full-img" />
@@ -242,7 +227,7 @@
     function openLightbox(src, captionText, altText) {
       if (!lightbox || !lightboxImg || !src) return;
       lightboxImg.src = src;
-      lightboxImg.alt = altText || captionText || "Enlarged preview";
+      lightboxImg.alt = altText || captionText || "Preview";
       if (lightboxCaption) {
         lightboxCaption.textContent = captionText || "";
       }

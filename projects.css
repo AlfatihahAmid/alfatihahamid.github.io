@@ -6,48 +6,18 @@
   padding: clamp(24px, 4vw, 38px);
 }
 
-.project-hero-banner {
-  padding: 24px 22px;
-  border-radius: 20px;
-  border: 1px solid rgba(249, 168, 212, 0.34);
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 22px;
-}
-
-.project-hero-title {
-  font-size: clamp(1.25rem, 2.4vw, 1.7rem);
-  font-weight: 800;
-  color: #f9a8d4;
-  text-transform: none;
-  margin: 0;
-}
-
-.project-hero-desc {
-  max-width: 680px;
-  color: var(--text);
-  font-size: 0.94rem;
-  line-height: 1.65;
-  margin: 0;
-}
-
-.project-hero-actions {
-  margin-top: 6px;
-}
-
 .showcase-three-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 22px;
+  margin-top: 12px;
 }
 
-.pink-showcase-card {
+/* Box ikut gaya .sub-glass halaman lain + aksen pink */
+.project-card-box {
   padding: 22px 18px 24px;
   border-radius: 20px;
-  border: 1px solid rgba(249, 168, 212, 0.34);
+  border: 1px solid rgba(249, 168, 212, 0.32);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -56,15 +26,15 @@
   transition: transform 0.22s ease, border-color 0.22s ease;
 }
 
-.pink-showcase-card:hover {
+.project-card-box:hover {
   transform: translateY(-3px);
   border-color: rgba(251, 207, 232, 0.65);
 }
 
 .showcase-img-btn {
   width: 100%;
-  max-width: 240px;
-  height: 132px;
+  max-width: 230px;
+  height: 128px;
   padding: 6px;
   border: 1px solid rgba(249, 168, 212, 0.35);
   border-radius: 12px;
@@ -89,23 +59,22 @@
   border-radius: 8px;
 }
 
-.showcase-card-title {
+.project-card-title {
   font-size: 0.98rem;
   font-weight: 700;
   line-height: 1.35;
   color: #f9a8d4;
-  text-transform: none;
   margin: 0;
 }
 
-.showcase-card-stack {
+.project-card-stack {
   font-size: 0.85rem;
   font-weight: 600;
   color: #fbcfe8;
   margin: 0;
 }
 
-.showcase-card-desc {
+.project-card-desc {
   color: var(--text);
   font-size: 0.9rem;
   line-height: 1.55;
@@ -133,7 +102,7 @@
   transform: translateY(-1px);
 }
 
-/* Modal gambar besar */
+/* Modal gambar: saiz sederhana supaya butang tutup sentiasa kemas & jelas */
 .image-lightbox {
   position: fixed;
   inset: 0;
@@ -151,20 +120,20 @@
 .lightbox-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(10, 6, 16, 0.82);
-  backdrop-filter: blur(5px);
+  background: rgba(10, 6, 16, 0.8);
+  backdrop-filter: blur(4px);
 }
 
 .lightbox-dialog {
   position: relative;
   z-index: 2;
-  width: min(780px, 94vw);
-  max-height: 86vh;
-  padding: 14px 16px 18px;
+  width: min(460px, 92vw);
+  max-height: 76vh;
+  padding: 14px 16px 16px;
   border-radius: 18px;
   background: #1b1124;
-  border: 1px solid rgba(249, 168, 212, 0.48);
-  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.55);
+  border: 1px solid rgba(249, 168, 212, 0.45);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.5);
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -174,35 +143,32 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
   flex-shrink: 0;
 }
 
 .lightbox-caption {
   color: #fbcfe8;
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   font-weight: 600;
   margin: 0;
 }
 
 .lightbox-close-btn {
-  width: 34px;
-  height: 34px;
+  padding: 5px 12px;
   flex-shrink: 0;
   border-radius: 999px;
   border: 1px solid rgba(249, 168, 212, 0.55);
   background: rgba(244, 114, 182, 0.22);
   color: #fbcfe8;
-  font-size: 1.25rem;
-  line-height: 1;
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.2;
   cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
 }
 
 .lightbox-close-btn:hover {
-  background: rgba(244, 114, 182, 0.38);
+  background: rgba(244, 114, 182, 0.36);
 }
 
 .lightbox-img-wrap {
@@ -211,12 +177,12 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  overflow: auto;
+  overflow: hidden;
 }
 
 .lightbox-full-img {
   max-width: 100%;
-  max-height: 68vh;
+  max-height: 52vh;
   width: auto;
   height: auto;
   border-radius: 10px;
