@@ -1,5 +1,5 @@
 /* ==========================================================================
-   HIGHLIGHTS.CSS — DUDUK TENGAH, TEMA ASAL, 2 BAR ATAS & LIGHTBOX PREV/NEXT
+   HIGHLIGHTS.CSS — DUDUK TENGAH, WARNA TEKS JELAS IKUT TEMA & LIGHTBOX
    ========================================================================== */
 
 .hl-wrap {
@@ -25,9 +25,9 @@
   flex: 1 1 180px;
   padding: 11px 18px;
   border-radius: 14px;
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(249, 168, 212, 0.25);
   background: rgba(255, 255, 255, 0.03);
-  color: var(--text);
+  color: #e9d5ff;
   font-size: 0.94rem;
   font-weight: 700;
   text-align: center;
@@ -36,13 +36,13 @@
 }
 
 .hl-tab-btn:hover {
-  border-color: rgba(249, 168, 212, 0.45);
+  border-color: rgba(249, 168, 212, 0.5);
   color: #fbcfe8;
 }
 
 .hl-tab-btn.is-active {
-  background: rgba(244, 114, 182, 0.16);
-  border-color: rgba(249, 168, 212, 0.55);
+  background: rgba(244, 114, 182, 0.18);
+  border-color: rgba(249, 168, 212, 0.65);
   color: #fbcfe8;
 }
 
@@ -87,9 +87,9 @@
   height: 132px;
   margin-inline: auto;
   padding: 6px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(249, 168, 212, 0.22);
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.02);
+  background: rgba(255, 255, 255, 0.03);
   cursor: pointer;
   overflow: hidden;
   display: flex;
@@ -100,7 +100,7 @@
 
 .hl-img-btn:hover {
   transform: scale(1.02);
-  border-color: rgba(249, 168, 212, 0.45);
+  border-color: rgba(249, 168, 212, 0.55);
 }
 
 .hl-img-thumb {
@@ -113,31 +113,31 @@
   border-radius: 8px;
 }
 
-.hl-card-title {
+.hl-theme-box .hl-card-title {
   margin: 4px auto 0;
   max-width: 28ch;
-  font-size: 1rem;
+  font-size: 1.02rem;
   font-weight: 700;
   line-height: 1.35;
   text-align: center;
-  color: #fbcfe8;
+  color: #fbcfe8 !important;
 }
 
-.hl-card-stack {
+.hl-theme-box .hl-card-stack {
   margin: 0 auto;
   font-size: 0.84rem;
   font-weight: 600;
   text-align: center;
-  color: #f9a8d4;
+  color: #f472b6 !important;
 }
 
-.hl-card-desc {
+.hl-theme-box .hl-card-desc {
   margin: 0 auto;
   max-width: 34ch;
   font-size: 0.9rem;
   line-height: 1.58;
   text-align: center;
-  color: var(--text);
+  color: #f3e8ff !important;
   flex: 1;
 }
 
@@ -150,14 +150,16 @@
   border-radius: 999px;
   font-size: 0.82rem;
   font-weight: 700;
-  color: #fbcfe8;
+  color: #ffffff !important;
   text-decoration: none;
-  background: rgba(244, 114, 182, 0.14);
-  border: 1px solid rgba(249, 168, 212, 0.38);
+  background: #9d174d;
+  border: 1px solid rgba(249, 168, 212, 0.45);
+  transition: background 0.2s ease, transform 0.2s ease;
 }
 
 .hl-card-link:hover {
-  background: rgba(244, 114, 182, 0.25);
+  background: #be185d;
+  transform: translateY(-1px);
 }
 
 /* Modal gambar: duduk tengah, ikut device & butang Prev/Next + Close jelas */
