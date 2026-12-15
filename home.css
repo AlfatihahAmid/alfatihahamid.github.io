@@ -275,14 +275,58 @@ html {
 }
 
 /* ==========================================================================
-   BAHAGIAN BAWAH (SECTION A & CONTACT SCROLL)
+   BAHAGIAN BAWAH & ALIRAN SCROLL BERTERUSAN KE CONTACT
    ========================================================================== */
 .next-focus-sec {
   padding-top: 14px;
 }
 
-.next-focus-card {
-  padding: clamp(24px, 4vw, 40px);
+.scroll-flow-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.next-focus-card,
+.flow-section-card {
+  padding: clamp(24px, 4vw, 38px);
+  scroll-margin-top: 84px;
+}
+
+.flow-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.flow-page-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #fbcfe8;
+  text-decoration: none;
+  background: rgba(244, 114, 182, 0.16);
+  border: 1px solid rgba(249, 168, 212, 0.42);
+  transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.flow-page-link:hover {
+  transform: translateY(-2px);
+  background: rgba(244, 114, 182, 0.28);
+  color: #ffffff;
+}
+
+.flow-lead {
+  margin: 14px 0 0;
+  max-width: 68ch;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--text);
 }
 
 .pink-cap-heading {
@@ -310,10 +354,6 @@ html {
   font-size: 0.95rem;
   font-weight: 600;
   cursor: pointer;
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
   transition: transform 0.22s ease, background 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
 }
 
@@ -372,30 +412,6 @@ html {
   font-size: 0.9rem;
   line-height: 1.6;
   color: var(--text);
-}
-
-.home-contact-sec {
-  margin-top: 24px;
-  padding: clamp(24px, 4vw, 36px);
-  text-align: center;
-  scroll-margin-top: 84px;
-}
-
-.home-contact-desc {
-  max-width: 540px;
-  margin: 14px auto 20px;
-  font-size: 0.96rem;
-  line-height: 1.65;
-  color: var(--text);
-}
-
-.home-contact-actions {
-  display: flex;
-  justify-content: center;
-}
-
-.home-contact-link {
-  flex: 0 1 auto;
 }
 
 @media (max-width: 960px) {
