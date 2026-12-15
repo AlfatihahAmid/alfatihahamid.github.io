@@ -13,24 +13,9 @@
 </head>
 <body>
   <div class="app-layout" id="appLayout">
-    <!-- TOP NAVIGATION BAR -->
     <header class="topbar no-print">
       <div class="topbar-inner">
         <a href="index.html" class="brand" id="brandHome">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M35 35C29 22 18 11 14 14C10 17 17 29 26 35C18 35 12 39 14 44C16 49 26 46 35 37" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M35 35C41 21 51 12 53 16C55 20 46 29 37 35C45 36 50 40 47 45C44 49 38 45 35 37" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M35 36C34 42 32 47 30 51" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" />
-              <path d="M35 35C38 30 42 27 45 28C47 29 46 32 43 32C41 32 41 30 42 29" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
-              <path d="M28 45C20 45 11 49 12 55C13 60 24 60 31 56C37 52 37 46 33 45C29 44 27 48 30 51" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-dasharray="3.2 3.2" />
-              <path d="M12 24L13.3 27.2L16.5 28.5L13.3 29.8L12 33L10.7 29.8L7.5 28.5L10.7 27.2L12 24Z" fill="currentColor" />
-              <path d="M51 22L51.9 24.3L54.2 25.2L51.9 26.1L51 28.4L50.1 26.1L47.8 25.2L50.1 24.3L51 22Z" fill="currentColor" />
-              <path d="M46 49L46.8 51L48.8 51.8L46.8 52.6L46 54.6L45.2 52.6L43.2 51.8L45.2 51L46 49Z" fill="currentColor" />
-              <circle cx="56" cy="30" r="1.6" fill="currentColor" />
-              <circle cx="21" cy="54" r="1.4" fill="currentColor" />
-            </svg>
-          </span>
           <span class="brand-text">
             <span class="brand-title">ALFATIHAH AMID</span>
           </span>
@@ -56,94 +41,49 @@
       </div>
     </header>
 
-    <!-- JALUR BULAN & MATAHARI -->
     <div class="celestial-bar no-print" aria-label="Moon and sun day-night accent">
       <div class="celestial-track">
         <button type="button" class="celestial-btn moon-btn" id="moonTrigger" title="Dark / Night Mode" aria-label="Dark / Night Mode">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
           <span>Moon</span>
         </button>
-
         <span class="celestial-divider"></span>
-
         <button type="button" class="celestial-btn sun-btn" id="sunTrigger" title="Bright / Day Mode" aria-label="Bright / Day Mode">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="5"></circle>
-            <line x1="12" y1="1" x2="12" y2="3"></line>
-            <line x1="12" y1="21" x2="12" y2="23"></line>
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-            <line x1="1" y1="12" x2="3" y2="12"></line>
-            <line x1="21" y1="12" x2="23" y2="12"></line>
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-          </svg>
           <span>Sun</span>
         </button>
       </div>
     </div>
 
     <main class="container main-content project-main">
-      <section class="glass-card project-shell-card pop-motion-box" id="sec-project">
+      <section class="glass-card project-shell-card" id="sec-project">
         <div class="section-head">
           <span class="sec-badge">PROJECTS</span>
-          <h2>Projects &amp; Live Links</h2>
+          <h2>Projects</h2>
         </div>
 
-        <div class="showcase-three-grid">
-          <!-- 1. WEB-BASED SYSTEM -->
-          <article class="pink-showcase-card pop-motion-box">
-            <span class="project-tag">01 · WEB SYSTEM</span>
-            <h3 class="pink-cap-heading showcase-card-title">WEB-BASED SYSTEM</h3>
-            <p class="showcase-card-stack">HTML · CSS · PHP · MySQL</p>
-            <p class="showcase-card-desc">
-              Developed a web-based platform that allows users to connect with graphic designers and access various design services.
-            </p>
+        <div class="simple-project-grid">
+          <article class="simple-project-card">
+            <h3 class="pink-cap-heading">DesignVisual</h3>
+            <p>Web-based freelance platform built with HTML, CSS, PHP, and MySQL.</p>
             <a
-              class="showcase-ext-link"
+              class="simple-link-btn"
               href="https://designbantu.unisza.work/designvisual/public/"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Open Live System →
+              Open Link →
             </a>
           </article>
 
-          <!-- 2. SMART STUDY TIMER -->
-          <article class="pink-showcase-card pop-motion-box">
-            <span class="project-tag">02 · MOBILE APP</span>
-            <h3 class="pink-cap-heading showcase-card-title">SMART STUDY TIMER</h3>
-            <p class="showcase-card-stack">Flutter · Mobile Application</p>
-            <p class="showcase-card-desc">
-              A study timer application designed to help students manage their study sessions.
-            </p>
+          <article class="simple-project-card">
+            <h3 class="pink-cap-heading">Figma Prototype</h3>
+            <p>Interactive UI/UX prototype designed in Figma.</p>
             <a
-              class="showcase-ext-link"
-              href="https://alfatihahamid.github.io/smartstudytimer/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Open Study App →
-            </a>
-          </article>
-
-          <!-- 3. FIGMA PROTOTYPE -->
-          <article class="pink-showcase-card pop-motion-box">
-            <span class="project-tag">03 · UI/UX PROTOTYPE</span>
-            <h3 class="pink-cap-heading showcase-card-title">MOBILE APP FOR SUSTAINABLE WATER MANAGEMENT</h3>
-            <p class="showcase-card-stack">Figma · UI/UX Design · Prototyping</p>
-            <p class="showcase-card-desc">
-              Designed an interactive prototype using Figma, focusing on user-friendly interfaces and smooth navigation.
-            </p>
-            <a
-              class="showcase-ext-link"
+              class="simple-link-btn"
               href="https://www.figma.com/proto/M51UuWHVAhsutnUpNdnAdU/Figma-basics?node-id=667-91&starting-point-node-id=667%3A91&scaling=scale-down&content-scaling=fixed&t=sSGk1Y0VkweIGbT2-1"
               target="_blank"
               rel="noopener noreferrer"
             >
-              View Figma Prototype →
+              Open Prototype →
             </a>
           </article>
         </div>
@@ -152,7 +92,7 @@
 
     <footer class="footer no-print">
       <div class="container footer-inner">
-        <span>Alfatihah Amid • Security E-Portfolio</span>
+        <span>Alfatihah Amid</span>
         <a href="highlights.html" style="color:inherit;text-decoration:none;">Next: Journey →</a>
       </div>
     </footer>
