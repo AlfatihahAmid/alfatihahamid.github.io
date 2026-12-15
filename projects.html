@@ -9,11 +9,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="home.css" />
-  <link rel="stylesheet" href="project.css" />
+  <link rel="stylesheet" href="projects.css" />
 </head>
 <body>
   <div class="app-layout" id="appLayout">
-    <!-- TOP NAVIGATION BAR -->
     <header class="topbar no-print">
       <div class="topbar-inner">
         <a href="index.html" class="brand" id="brandHome">
@@ -47,7 +46,7 @@
             <li><a class="nav-btn" href="index.html">Home</a></li>
             <li><a class="nav-btn" href="career.html">Career</a></li>
             <li><a class="nav-btn" href="growth.html">Growth</a></li>
-            <li><a class="nav-btn active" href="project.html">Projects</a></li>
+            <li><a class="nav-btn active" href="projects.html">Projects</a></li>
             <li><a class="nav-btn" href="highlights.html">Journey</a></li>
             <li><a class="nav-btn" href="evidence.html">Evidence</a></li>
             <li><a class="nav-btn" href="contact.html">Contact</a></li>
@@ -56,7 +55,6 @@
       </div>
     </header>
 
-    <!-- JALUR BULAN & MATAHARI -->
     <div class="celestial-bar no-print" aria-label="Moon and sun day-night accent">
       <div class="celestial-track">
         <button type="button" class="celestial-btn moon-btn" id="moonTrigger" title="Dark / Night Mode" aria-label="Dark / Night Mode">
@@ -86,32 +84,30 @@
     </div>
 
     <main class="container main-content project-main">
-      <!-- BAHAGIAN ATAS: 3 KAD PROJEK UTAMA (1 GAMBAR SETIAP KAD, BOLEH DIBESARKAN) -->
       <section class="glass-card project-shell-card pop-motion-box" id="sec-project">
         <div class="section-head">
           <span class="sec-badge">PROJECTS</span>
-          <h2>Featured Projects</h2>
+          <h2>Projects</h2>
         </div>
 
         <div class="showcase-three-grid">
-          <!-- KAD 1: WEB-BASED SYSTEM -->
+          <!-- 1. WEB-BASED SYSTEM -->
           <article class="pink-showcase-card pop-motion-box">
             <button
               type="button"
               class="showcase-img-btn"
               data-full-src="images/web.png"
-              data-caption="Web-Based System — DesignVisual Platform"
-              aria-label="Zoom Web-Based System preview"
+              data-caption="Web-Based System — DesignVisual"
+              aria-label="Enlarge Web-Based System image"
             >
               <img
                 src="images/web.png"
-                alt="DesignVisual Web-Based System preview"
+                alt="Web-Based System thumbnail"
                 class="showcase-thumb-img"
               />
-              <span class="zoom-hint-badge">Click to enlarge</span>
             </button>
 
-            <h3 class="pink-cap-heading showcase-card-title">WEB-BASED SYSTEM</h3>
+            <h3 class="pink-cap-heading showcase-card-title">Web-Based System</h3>
             <p class="showcase-card-stack">HTML · CSS · PHP · MySQL</p>
             <p class="showcase-card-desc">
               Developed a web-based platform that allows users to connect with graphic designers and access various design services.
@@ -122,28 +118,27 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              Open Live System →
+              Open System →
             </a>
           </article>
 
-          <!-- KAD 2: SMART STUDY TIMER -->
+          <!-- 2. SMART STUDY TIMER -->
           <article class="pink-showcase-card pop-motion-box">
             <button
               type="button"
               class="showcase-img-btn"
               data-full-src="images/app.png"
               data-caption="Smart Study Timer — Flutter Mobile Application"
-              aria-label="Zoom Smart Study Timer preview"
+              aria-label="Enlarge Smart Study Timer image"
             >
               <img
                 src="images/app.png"
-                alt="Smart Study Timer mobile app preview"
+                alt="Smart Study Timer thumbnail"
                 class="showcase-thumb-img"
               />
-              <span class="zoom-hint-badge">Click to enlarge</span>
             </button>
 
-            <h3 class="pink-cap-heading showcase-card-title">SMART STUDY TIMER</h3>
+            <h3 class="pink-cap-heading showcase-card-title">Smart Study Timer</h3>
             <p class="showcase-card-stack">Flutter · Mobile Application</p>
             <p class="showcase-card-desc">
               A study timer application designed to help students manage their study sessions.
@@ -154,28 +149,27 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              Open Study App →
+              Open App →
             </a>
           </article>
 
-          <!-- KAD 3: FIGMA PROTOTYPE -->
+          <!-- 3. FIGMA PROTOTYPE -->
           <article class="pink-showcase-card pop-motion-box">
             <button
               type="button"
               class="showcase-img-btn"
               data-full-src="images/figma.png"
-              data-caption="Mobile App for Sustainable Water Management — Figma Prototype"
-              aria-label="Zoom Mobile App for Sustainable Water Management preview"
+              data-caption="Mobile App for Sustainable Water Management — Figma"
+              aria-label="Enlarge Mobile App for Sustainable Water Management image"
             >
               <img
                 src="images/figma.png"
-                alt="Mobile App for Sustainable Water Management Figma prototype preview"
+                alt="Mobile App for Sustainable Water Management thumbnail"
                 class="showcase-thumb-img"
               />
-              <span class="zoom-hint-badge">Click to enlarge</span>
             </button>
 
-            <h3 class="pink-cap-heading showcase-card-title">MOBILE APP FOR SUSTAINABLE WATER MANAGEMENT</h3>
+            <h3 class="pink-cap-heading showcase-card-title">Mobile App for Sustainable Water Management</h3>
             <p class="showcase-card-stack">Figma · UI/UX Design · Prototyping</p>
             <p class="showcase-card-desc">
               Designed an interactive prototype using Figma, focusing on user-friendly interfaces and smooth navigation.
@@ -186,73 +180,15 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              View Figma Prototype →
+              Open Prototype →
             </a>
           </article>
-        </div>
-
-        <!-- BAHAGIAN BAWAH: KAD PROJEK TAMBAHAN -->
-        <div class="more-projects-wrap">
-          <div class="section-head more-projects-head">
-            <span class="sec-badge">ADDITIONAL BUILDS</span>
-            <h3 class="pink-cap-heading more-projects-title">MORE SYSTEMS &amp; TECHNICAL WORK</h3>
-          </div>
-
-          <div class="more-projects-grid">
-            <article class="sub-glass more-project-card pop-motion-box">
-              <div class="more-card-top">
-                <span class="step-num">01</span>
-                <span class="project-tag">WEB &amp; ML</span>
-              </div>
-              <h4 class="pink-cap-heading">PEDIATRIC BRAIN TUMOR MONITORING &amp; PREDICTION</h4>
-              <p class="more-card-desc">
-                Web-based symptom monitoring and health record system supporting Admin, Caregiver, and Medical Expert roles alongside a Random Forest model for tumor grade prediction.
-              </p>
-              <div class="project-stack-list">
-                <span class="stack-chip">Web System</span>
-                <span class="stack-chip">Role-Based Access</span>
-                <span class="stack-chip">Random Forest</span>
-              </div>
-            </article>
-
-            <article class="sub-glass more-project-card pop-motion-box">
-              <div class="more-card-top">
-                <span class="step-num">02</span>
-                <span class="project-tag">MOBILE APP</span>
-              </div>
-              <h4 class="pink-cap-heading">MELATI TRAVEL AGENCY APP</h4>
-              <p class="more-card-desc">
-                Mobile travel agency application built in Flutter with drawer navigation, package listings, destination views, and structured presentation flows.
-              </p>
-              <div class="project-stack-list">
-                <span class="stack-chip">Flutter</span>
-                <span class="stack-chip">Drawer Nav</span>
-                <span class="stack-chip">Mobile UI</span>
-              </div>
-            </article>
-
-            <article class="sub-glass more-project-card pop-motion-box">
-              <div class="more-card-top">
-                <span class="step-num">03</span>
-                <span class="project-tag">ALGORITHMS &amp; SECURITY</span>
-              </div>
-              <h4 class="pink-cap-heading">ALGORITHM BENCHMARK &amp; SECURITY WORK</h4>
-              <p class="more-card-desc">
-                Sorting/search numerical performance benchmarks, manual software testing workflows, and cybersecurity incident &amp; network access analyses.
-              </p>
-              <div class="project-stack-list">
-                <span class="stack-chip">Algorithms</span>
-                <span class="stack-chip">QA &amp; Testing</span>
-                <span class="stack-chip">Security</span>
-              </div>
-            </article>
-          </div>
         </div>
       </section>
     </main>
 
-    <!-- MODAL BESARKAN GAMBAR BILA DITEKAN -->
-    <div class="image-lightbox" id="imageLightbox" role="dialog" aria-modal="true" aria-label="Enlarged project image" aria-hidden="true">
+    <!-- KELUAR GAMBAR BESAR HANYA BILA GAMBAR DITEKAN -->
+    <div class="image-lightbox" id="imageLightbox" role="dialog" aria-modal="true" aria-label="Enlarged image" aria-hidden="true">
       <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
       <div class="lightbox-dialog">
         <button type="button" class="lightbox-close-btn" id="lightboxClose" aria-label="Close enlarged image">×</button>
@@ -283,10 +219,9 @@
     const lightboxCaption = document.getElementById("lightboxCaption");
     const lightboxClose = document.getElementById("lightboxClose");
     const lightboxBackdrop = document.getElementById("lightboxBackdrop");
-    const zoomButtons = document.querySelectorAll(".showcase-img-btn");
 
     function openLightbox(src, captionText, altText) {
-      if (!lightbox || !lightboxImg) return;
+      if (!lightbox || !lightboxImg || !src) return;
       lightboxImg.src = src;
       lightboxImg.alt = altText || captionText || "Enlarged preview";
       if (lightboxCaption) {
@@ -303,26 +238,18 @@
       lightboxImg.src = "";
     }
 
-    zoomButtons.forEach((btn) => {
+    document.querySelectorAll(".showcase-img-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         const thumb = btn.querySelector("img");
         const fullSrc = btn.getAttribute("data-full-src") || (thumb ? thumb.src : "");
         const caption = btn.getAttribute("data-caption") || (thumb ? thumb.alt : "");
         const altText = thumb ? thumb.alt : caption;
-        if (fullSrc) {
-          openLightbox(fullSrc, caption, altText);
-        }
+        openLightbox(fullSrc, caption, altText);
       });
     });
 
-    if (lightboxClose) {
-      lightboxClose.addEventListener("click", closeLightbox);
-    }
-
-    if (lightboxBackdrop) {
-      lightboxBackdrop.addEventListener("click", closeLightbox);
-    }
-
+    if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
+    if (lightboxBackdrop) lightboxBackdrop.addEventListener("click", closeLightbox);
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape" && lightbox && lightbox.classList.contains("is-open")) {
         closeLightbox();

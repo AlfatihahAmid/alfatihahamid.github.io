@@ -1,105 +1,78 @@
-/* ==========================================================================
-   PROJECT.CSS — GAYA HALAMAN PROJECTS (PROJECT.HTML)
-   ========================================================================== */
-
 .project-main {
   padding-top: 24px;
 }
 
 .project-shell-card {
-  padding: clamp(24px, 4vw, 40px);
+  padding: clamp(24px, 4vw, 38px);
 }
 
-/* 3 KAD PROJEK UTAMA BERGAYA PINK + TEKAN UNTUK BESARKAN GAMBAR */
 .showcase-three-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 22px;
-  margin-top: 10px;
+  margin-top: 12px;
 }
 
 .pink-showcase-card {
-  background: linear-gradient(165deg, rgba(249, 168, 212, 0.24), rgba(219, 39, 119, 0.16));
-  border: 1px solid rgba(251, 207, 232, 0.45);
+  background: #f6b6d2;
+  color: #261422;
   border-radius: 22px;
-  padding: 20px;
+  padding: 22px 18px 24px;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
   gap: 12px;
-  box-shadow: 0 10px 26px rgba(219, 39, 119, 0.16);
-  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
 }
 
-.pink-showcase-card:hover {
-  transform: translateY(-4px);
-  border-color: rgba(251, 207, 232, 0.75);
-  box-shadow: 0 14px 30px rgba(244, 114, 182, 0.26);
-}
-
+/* Gambar kekal kecil/kemas di dalam kad; tekan baru jadi besar */
 .showcase-img-btn {
-  position: relative;
   width: 100%;
-  height: 175px;
-  padding: 8px;
-  border-radius: 14px;
-  border: 1px solid rgba(251, 207, 232, 0.45);
-  background: rgba(20, 6, 25, 0.48);
+  max-width: 240px;
+  height: 132px;
+  padding: 0;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
   cursor: pointer;
   overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: transform 0.22s ease, border-color 0.22s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .showcase-img-btn:hover {
-  transform: scale(1.02);
-  border-color: #fbcfe8;
+  transform: scale(1.03);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.22);
 }
 
 .showcase-thumb-img {
-  max-width: 100%;
-  max-height: 100%;
-  width: auto;
-  height: auto;
-  border-radius: 10px;
+  width: 100%;
+  height: 100%;
   object-fit: contain;
-}
-
-.zoom-hint-badge {
-  position: absolute;
-  right: 8px;
-  bottom: 8px;
-  padding: 3px 9px;
-  border-radius: 999px;
-  font-size: 0.7rem;
-  font-weight: 700;
-  color: #ffffff;
-  background: rgba(157, 23, 77, 0.85);
-  border: 1px solid rgba(251, 207, 232, 0.55);
-  pointer-events: none;
+  border-radius: 10px;
 }
 
 .showcase-card-title {
-  font-size: 1rem;
-  font-weight: 800;
+  font-size: 0.98rem;
+  font-weight: 700;
   line-height: 1.35;
-  margin-top: 2px;
+  color: #261422;
+  text-transform: none;
 }
 
 .showcase-card-stack {
   font-size: 0.86rem;
-  font-weight: 700;
-  color: #fbcfe8;
-  letter-spacing: 0.02em;
+  font-weight: 600;
+  color: #3a2034;
 }
 
 .showcase-card-desc {
-  color: var(--text);
+  color: #261422;
   font-size: 0.9rem;
-  line-height: 1.65;
+  line-height: 1.55;
   flex: 1;
 }
 
@@ -107,107 +80,16 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 8px 16px;
+  padding: 7px 14px;
   border-radius: 999px;
-  font-size: 0.84rem;
+  font-size: 0.82rem;
   font-weight: 700;
   color: #ffffff;
   text-decoration: none;
-  background: linear-gradient(135deg, rgba(219, 39, 119, 0.78), rgba(244, 114, 182, 0.62));
-  border: 1px solid rgba(251, 207, 232, 0.65);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background: rgba(157, 23, 77, 0.85);
 }
 
-.showcase-ext-link:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 0 16px rgba(244, 114, 182, 0.45);
-}
-
-/* BAHAGIAN BAWAH: KAD PROJEK SEDIA ADA */
-.more-projects-wrap {
-  margin-top: 34px;
-  padding-top: 26px;
-  border-top: 1px solid rgba(249, 168, 212, 0.25);
-}
-
-.more-projects-head {
-  margin-bottom: 16px;
-}
-
-.more-projects-title {
-  font-size: 1.05rem;
-  font-weight: 800;
-}
-
-.more-projects-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-}
-
-.more-project-card {
-  padding: 20px;
-  border-radius: 18px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
-}
-
-.more-project-card:hover {
-  transform: translateY(-3px);
-  border-color: rgba(251, 207, 232, 0.52);
-  box-shadow: 0 10px 24px rgba(219, 39, 119, 0.18);
-}
-
-.more-card-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-}
-
-.project-tag {
-  padding: 4px 10px;
-  border-radius: 999px;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  color: #fbcfe8;
-  background: rgba(244, 114, 182, 0.16);
-  border: 1px solid rgba(249, 168, 212, 0.34);
-}
-
-.more-project-card h4 {
-  font-size: 0.94rem;
-  font-weight: 700;
-  line-height: 1.35;
-}
-
-.more-card-desc {
-  color: var(--text);
-  font-size: 0.88rem;
-  line-height: 1.65;
-  flex: 1;
-}
-
-.project-stack-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-
-.stack-chip {
-  padding: 4px 10px;
-  border-radius: 8px;
-  font-size: 0.78rem;
-  font-weight: 600;
-  color: #f9a8d4;
-  background: rgba(20, 6, 25, 0.5);
-  border: 1px solid rgba(249, 168, 212, 0.24);
-}
-
-/* MODAL BESARKAN GAMBAR (LIGHTBOX) */
+/* Modal gambar besar bila ditekan */
 .image-lightbox {
   position: fixed;
   inset: 0;
@@ -225,7 +107,7 @@
 .lightbox-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(12, 4, 18, 0.82);
+  background: rgba(12, 4, 18, 0.84);
   backdrop-filter: blur(6px);
 }
 
@@ -237,8 +119,7 @@
   padding: 18px;
   border-radius: 20px;
   background: rgba(34, 10, 42, 0.96);
-  border: 1px solid rgba(251, 207, 232, 0.6);
-  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.55);
+  border: 1px solid rgba(251, 207, 232, 0.65);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -251,25 +132,16 @@
   height: 36px;
   border-radius: 999px;
   border: 1px solid rgba(251, 207, 232, 0.6);
-  background: rgba(219, 39, 119, 0.35);
+  background: rgba(219, 39, 119, 0.38);
   color: #ffffff;
   font-size: 1.3rem;
   line-height: 1;
   cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  transition: transform 0.2s ease, background 0.2s ease;
-}
-
-.lightbox-close-btn:hover {
-  transform: scale(1.08);
-  background: rgba(244, 114, 182, 0.55);
 }
 
 .lightbox-full-img {
   max-width: 100%;
-  max-height: 70vh;
+  max-height: 72vh;
   width: auto;
   height: auto;
   border-radius: 12px;
@@ -283,16 +155,14 @@
   text-align: center;
 }
 
-@media (max-width: 980px) {
-  .showcase-three-grid,
-  .more-projects-grid {
+@media (max-width: 960px) {
+  .showcase-three-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 640px) {
-  .showcase-three-grid,
-  .more-projects-grid {
+  .showcase-three-grid {
     grid-template-columns: 1fr;
   }
 }
