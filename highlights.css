@@ -1,12 +1,16 @@
 /* ==========================================================================
-   HIGHLIGHTS.CSS — DUDUK TENGAH, WARNA TEKS JELAS, GPS 25/26 & LIGHTBOX
+   HIGHLIGHTS.CSS — DUDUK TENGAH, SCROLL KE CONTACT & BOTTOM BAR BERSIH
    ========================================================================== */
+
+html {
+  scroll-behavior: smooth;
+}
 
 .hl-wrap {
   max-width: 1120px;
   margin-inline: auto;
   padding-top: 22px;
-  padding-bottom: 38px;
+  padding-bottom: 42px;
   text-align: center;
 }
 
@@ -158,7 +162,7 @@
   transform: translateY(-1px);
 }
 
-/* Bahagian Community: Nama penuh GPS + sesi 25/26 + 4 gambar di bawah */
+/* Bahagian Community: GPS 25/26 + 4 gambar di bawah */
 .hl-gps-section {
   max-width: 980px;
   margin-inline: auto;
@@ -229,6 +233,64 @@
   height: 100%;
   object-fit: cover;
   border-radius: 10px;
+}
+
+/* Seksyen Contact di bahagian bawah supaya boleh scroll sampai ke Contact */
+.hl-contact-scroll {
+  max-width: 980px;
+  margin: 28px auto 0;
+  scroll-margin-top: 84px;
+}
+
+.hl-contact-box {
+  padding: 24px 22px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.hl-contact-box .hl-card-title {
+  margin: 0 auto;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #fbcfe8 !important;
+}
+
+.hl-contact-box .hl-card-desc {
+  margin: 0 auto;
+  max-width: 46ch;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: #f3e8ff !important;
+}
+
+.hl-contact-actions {
+  margin-top: 4px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Bottom bar gaya garis nipis + kiri/kanan */
+.hl-bottom-bar {
+  width: 100%;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 18px 24px;
+  margin-top: auto;
+}
+
+.hl-bottom-inner {
+  max-width: 1120px;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.84rem;
+  color: #c4b5fd;
 }
 
 /* Modal gambar: duduk tengah, ikut device & butang Prev/Next + Close jelas */
@@ -386,6 +448,11 @@
   .hl-three-grid,
   .hl-gps-grid {
     grid-template-columns: 1fr;
+  }
+
+  .hl-bottom-inner {
+    justify-content: center;
+    text-align: center;
   }
 
   .lightbox-dialog {
