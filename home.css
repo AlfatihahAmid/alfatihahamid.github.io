@@ -2,27 +2,41 @@
    HOME.CSS — GAYA KHAS HALAMAN HOME (INDEX.HTML)
    ========================================================================== */
 
-/* 2-TONE NAV BAR (WARNA TEMA GELAP + AKSEN PINK LEMBUT) */
-.topbar {
-  background: linear-gradient(
-    180deg,
-    rgba(12, 3, 15, 0.96) 0%,
-    rgba(68, 19, 76, 0.9) 100%
-  ) !important;
-  border-bottom: 1px solid rgba(251, 207, 232, 0.35) !important;
+html {
+  scroll-behavior: smooth;
 }
 
-/* NAV BUTTON: WARNA TEMA PINK & NAIK KE ATAS SEDIKIT BILA DITEKAN / HOVER */
-.topbar .nav-btn {
+/* OVERRIDE WARNA PURPLE PADA TOPBAR & NAV (TEMA PINK / ROSE LEMBUT) */
+.topbar,
+.topbar .topbar-inner,
+.topbar .nav-wrap {
+  background: linear-gradient(
+    180deg,
+    rgba(24, 7, 26, 0.96) 0%,
+    rgba(68, 19, 64, 0.92) 100%
+  ) !important;
+  border-color: rgba(249, 168, 212, 0.35) !important;
+  box-shadow: none !important;
+}
+
+.topbar .brand,
+.topbar .brand-title {
   color: #fbcfe8 !important;
-  border: 1px solid transparent;
-  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.topbar .nav-btn,
+.topbar .nav-btn:visited {
+  color: #fbcfe8 !important;
+  background: transparent !important;
+  border: 1px solid transparent !important;
+  box-shadow: none !important;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease !important;
 }
 
 .topbar .nav-btn:hover {
   transform: translateY(-4px) !important;
   background: rgba(244, 114, 182, 0.16) !important;
-  border-color: rgba(249, 168, 212, 0.45) !important;
+  border-color: rgba(249, 168, 212, 0.5) !important;
   color: #ffffff !important;
 }
 
@@ -31,18 +45,17 @@
   background: rgba(244, 114, 182, 0.28) !important;
   border-color: #fbcfe8 !important;
   color: #ffffff !important;
-  box-shadow: 0 6px 14px rgba(244, 114, 182, 0.28);
 }
 
 .topbar .nav-btn.active {
-  transform: translateY(-2px);
+  transform: translateY(-2px) !important;
   background: rgba(244, 114, 182, 0.22) !important;
   border-color: rgba(249, 168, 212, 0.65) !important;
   color: #fbcfe8 !important;
 }
 
 /* ==========================================================================
-   SUSUNAN PROFIL IKUT RUJUKAN (WARNA TEMA ASAL)
+   SUSUNAN PROFIL IKUT RUJUKAN
    ========================================================================== */
 .profile-layout-sec {
   padding-top: 24px;
@@ -87,7 +100,7 @@
   aspect-ratio: 3 / 4;
   border-radius: 20px;
   overflow: hidden;
-  border: 1px solid var(--border-strong);
+  border: 1px solid rgba(249, 168, 212, 0.45);
   box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
   background: rgba(36, 12, 42, 0.85);
 }
@@ -100,89 +113,92 @@
   display: block;
 }
 
-/* RAMA-RAMA SAHAJA BERGERAK (CAHAYA LATAR TETAP / TIDAK BERDENYUT) */
+/* RAMA-RAMA TERBANG & SAYAP BERGERAK (CAHAYA LATAR TETAP) */
 .ref-butterfly {
   position: absolute;
-  width: 34px;
-  height: 30px;
-  z-index: 3;
+  width: 38px;
+  height: 34px;
+  z-index: 4;
   pointer-events: none;
-  filter: none;
+  filter: none !important;
+  will-change: transform;
 }
 
 .bf-wing-left {
-  transform-origin: 28px 26px;
-  animation: wingFlapLeft 0.95s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: right center;
+  animation: bfFlapLeft 0.75s ease-in-out infinite;
 }
 
 .bf-wing-right {
-  transform-origin: 28px 26px;
-  animation: wingFlapRight 0.95s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: bfFlapRight 0.75s ease-in-out infinite;
 }
 
-@keyframes wingFlapLeft {
+@keyframes bfFlapLeft {
   0%, 100% {
-    transform: rotateY(0deg) rotate(0deg);
+    transform: scaleX(1) rotate(0deg);
   }
   50% {
-    transform: rotateY(42deg) rotate(-4deg);
+    transform: scaleX(0.42) rotate(-8deg);
   }
 }
 
-@keyframes wingFlapRight {
+@keyframes bfFlapRight {
   0%, 100% {
-    transform: rotateY(0deg) rotate(0deg);
+    transform: scaleX(1) rotate(0deg);
   }
   50% {
-    transform: rotateY(-42deg) rotate(4deg);
+    transform: scaleX(0.42) rotate(8deg);
   }
 }
 
 .ref-bf-fly-1 {
-  top: 2px;
-  right: 8px;
-  animation: flyAroundTop 7.5s ease-in-out infinite;
+  top: 4px;
+  right: 6px;
+  animation: bfFlightTop 6.5s ease-in-out infinite;
 }
 
 .ref-bf-fly-2 {
-  bottom: 2px;
-  left: 2px;
-  animation: flyAroundBottom 8.5s ease-in-out infinite;
+  bottom: 4px;
+  left: 4px;
+  animation: bfFlightBottom 7.5s ease-in-out infinite;
 }
 
-@keyframes flyAroundTop {
+@keyframes bfFlightTop {
   0% {
-    transform: translate(0px, 0px) rotate(14deg);
+    transform: translate3d(0px, 0px, 0) rotate(12deg);
   }
   25% {
-    transform: translate(12px, -10px) rotate(22deg);
+    transform: translate3d(14px, -12px, 0) rotate(22deg);
   }
   50% {
-    transform: translate(4px, -18px) rotate(8deg);
+    transform: translate3d(4px, -22px, 0) rotate(6deg);
   }
   75% {
-    transform: translate(-10px, -8px) rotate(-6deg);
+    transform: translate3d(-12px, -10px, 0) rotate(-10deg);
   }
   100% {
-    transform: translate(0px, 0px) rotate(14deg);
+    transform: translate3d(0px, 0px, 0) rotate(12deg);
   }
 }
 
-@keyframes flyAroundBottom {
+@keyframes bfFlightBottom {
   0% {
-    transform: translate(0px, 0px) rotate(-16deg);
+    transform: translate3d(0px, 0px, 0) rotate(-14deg);
   }
   25% {
-    transform: translate(-12px, 8px) rotate(-24deg);
+    transform: translate3d(-14px, 10px, 0) rotate(-24deg);
   }
   50% {
-    transform: translate(-4px, 16px) rotate(-10deg);
+    transform: translate3d(-4px, 20px, 0) rotate(-8deg);
   }
   75% {
-    transform: translate(10px, 6px) rotate(4deg);
+    transform: translate3d(12px, 8px, 0) rotate(8deg);
   }
   100% {
-    transform: translate(0px, 0px) rotate(-16deg);
+    transform: translate3d(0px, 0px, 0) rotate(-14deg);
   }
 }
 
@@ -259,7 +275,7 @@
 }
 
 /* ==========================================================================
-   BAHAGIAN BAWAH (SECTION A : INTERESTS AND CAREER DIRECTION)
+   BAHAGIAN BAWAH (SECTION A & CONTACT SCROLL)
    ========================================================================== */
 .next-focus-sec {
   padding-top: 14px;
@@ -294,6 +310,10 @@
   font-size: 0.95rem;
   font-weight: 600;
   cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   transition: transform 0.22s ease, background 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
 }
 
@@ -352,6 +372,30 @@
   font-size: 0.9rem;
   line-height: 1.6;
   color: var(--text);
+}
+
+.home-contact-sec {
+  margin-top: 24px;
+  padding: clamp(24px, 4vw, 36px);
+  text-align: center;
+  scroll-margin-top: 84px;
+}
+
+.home-contact-desc {
+  max-width: 540px;
+  margin: 14px auto 20px;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--text);
+}
+
+.home-contact-actions {
+  display: flex;
+  justify-content: center;
+}
+
+.home-contact-link {
+  flex: 0 1 auto;
 }
 
 @media (max-width: 960px) {
