@@ -1,5 +1,5 @@
 /* ==========================================================================
-   HIGHLIGHTS.CSS — DUDUK TENGAH, WARNA TEKS JELAS IKUT TEMA & LIGHTBOX
+   HIGHLIGHTS.CSS — DUDUK TENGAH, WARNA TEKS JELAS, GPS + 4 FOTO & LIGHTBOX
    ========================================================================== */
 
 .hl-wrap {
@@ -55,17 +55,13 @@
   display: block;
 }
 
-/* Grid kad duduk di tengah */
+/* Grid kad projek duduk di tengah */
 .hl-three-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   justify-content: center;
   gap: 22px;
   margin: 0 auto;
-}
-
-.hl-single-center {
-  grid-template-columns: minmax(280px, 440px);
 }
 
 .hl-theme-box {
@@ -160,6 +156,62 @@
 .hl-card-link:hover {
   background: #be185d;
   transform: translateY(-1px);
+}
+
+/* Bahagian Community: GPS di atas + 4 gambar di bawah */
+.hl-gps-section {
+  max-width: 980px;
+  margin-inline: auto;
+  padding: 26px 22px 28px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.hl-gps-heading {
+  margin: 0 auto;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-align: center;
+  color: #fbcfe8 !important;
+}
+
+.hl-gps-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  justify-items: center;
+}
+
+.hl-gps-photo-btn {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  padding: 6px;
+  border: 1px solid rgba(249, 168, 212, 0.24);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  cursor: pointer;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.hl-gps-photo-btn:hover {
+  transform: scale(1.02);
+  border-color: rgba(249, 168, 212, 0.6);
+}
+
+.hl-gps-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
 }
 
 /* Modal gambar: duduk tengah, ikut device & butang Prev/Next + Close jelas */
@@ -308,14 +360,14 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .hl-single-center {
-    grid-template-columns: minmax(280px, 440px);
+  .hl-gps-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 640px) {
   .hl-three-grid,
-  .hl-single-center {
+  .hl-gps-grid {
     grid-template-columns: 1fr;
   }
 

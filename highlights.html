@@ -102,6 +102,7 @@
               type="button"
               class="hl-img-btn"
               data-gallery="images/web1.png,images/web2.png,images/web3.png,images/web4.png"
+              data-start="0"
               data-caption="Web-Based System"
               aria-label="Enlarge Web-Based System gallery"
             >
@@ -129,6 +130,7 @@
               type="button"
               class="hl-img-btn"
               data-gallery="images/app1.png,images/app2.png,images/app3.png,images/app4.png"
+              data-start="0"
               data-caption="Smart Study Timer"
               aria-label="Enlarge Smart Study Timer gallery"
             >
@@ -156,6 +158,7 @@
               type="button"
               class="hl-img-btn"
               data-gallery="images/figma1.png,images/figma2.png,images/figma3.png,images/figma4.png"
+              data-start="0"
               data-caption="Mobile App for Sustainable Water Management"
               aria-label="Enlarge Mobile App for Sustainable Water Management gallery"
             >
@@ -183,26 +186,56 @@
         </div>
       </section>
 
-<!-- TAB 2: COMMUNITY (GPS UNISZA BESUT) -->
+      <!-- TAB 2: COMMUNITY (GPS DI ATAS, 4 GAMBAR DI BAWAH) -->
       <section class="hl-panel" id="hlPanelCommunity" role="tabpanel" aria-labelledby="hlTabCommunity">
-        <div class="hl-three-grid hl-single-center">
-          <article class="sub-glass hl-theme-box">
+        <div class="sub-glass hl-gps-section">
+          <h2 class="hl-gps-heading">GPS</h2>
+
+          <div class="hl-gps-grid">
             <button
               type="button"
-              class="hl-img-btn"
+              class="hl-gps-photo-btn"
               data-gallery="images/gps1.jpg,images/gps2.jpg,images/gps3.jpg,images/gps4.jpg"
-              data-caption="Sekretariat Gerakan Pengguna Siswa (GPS) UniSZA"
-              aria-label="Enlarge GPS community gallery"
+              data-start="0"
+              data-caption="GPS"
+              aria-label="Open GPS photo 1"
             >
-              <img src="images/gps1.jpg" alt="GPS UniSZA community activity preview" class="hl-img-thumb" />
+              <img src="images/gps1.jpg" alt="GPS photo 1" class="hl-gps-photo" />
             </button>
 
-            <h2 class="hl-card-title">Sekretariat Gerakan Pengguna Siswa (GPS)</h2>
-            <p class="hl-card-stack">UniSZA Kampus Besut · Consumer Awareness</p>
-            <p class="hl-card-desc">
-              Active member involved in student consumer movement initiatives, paperwork planning, and outreach programs such as Program Hari Pengguna Bijak Cilik.
-            </p>
-          </article>
+            <button
+              type="button"
+              class="hl-gps-photo-btn"
+              data-gallery="images/gps1.jpg,images/gps2.jpg,images/gps3.jpg,images/gps4.jpg"
+              data-start="1"
+              data-caption="GPS"
+              aria-label="Open GPS photo 2"
+            >
+              <img src="images/gps2.jpg" alt="GPS photo 2" class="hl-gps-photo" />
+            </button>
+
+            <button
+              type="button"
+              class="hl-gps-photo-btn"
+              data-gallery="images/gps1.jpg,images/gps2.jpg,images/gps3.jpg,images/gps4.jpg"
+              data-start="2"
+              data-caption="GPS"
+              aria-label="Open GPS photo 3"
+            >
+              <img src="images/gps3.jpg" alt="GPS photo 3" class="hl-gps-photo" />
+            </button>
+
+            <button
+              type="button"
+              class="hl-gps-photo-btn"
+              data-gallery="images/gps1.jpg,images/gps2.jpg,images/gps3.jpg,images/gps4.jpg"
+              data-start="3"
+              data-caption="GPS"
+              aria-label="Open GPS photo 4"
+            >
+              <img src="images/gps4.jpg" alt="GPS photo 4" class="hl-gps-photo" />
+            </button>
+          </div>
         </div>
       </section>
     </main>
@@ -300,7 +333,7 @@
     function openLightbox(imagesList, captionText, startIndex = 0) {
       if (!lightbox || !imagesList || imagesList.length === 0) return;
       currentGallery = imagesList;
-      currentIndex = startIndex;
+      currentIndex = Math.max(0, Math.min(startIndex, imagesList.length - 1));
       currentCaption = captionText || "Preview";
       renderGallerySlide();
       lightbox.classList.add("is-open");
@@ -324,15 +357,16 @@
       renderGallerySlide();
     }
 
-    document.querySelectorAll(".hl-img-btn").forEach((btn) => {
+    document.querySelectorAll(".hl-img-btn, .hl-gps-photo-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         const galleryAttr = btn.getAttribute("data-gallery");
+        const startAttr = parseInt(btn.getAttribute("data-start") || "0", 10);
         const thumb = btn.querySelector("img");
         const list = galleryAttr
           ? galleryAttr.split(",").map((s) => s.trim()).filter(Boolean)
           : (btn.getAttribute("data-full-src") || (thumb ? thumb.src : "") ? [btn.getAttribute("data-full-src") || thumb.src] : []);
         const caption = btn.getAttribute("data-caption") || (thumb ? thumb.alt : "");
-        openLightbox(list, caption, 0);
+        openLightbox(list, caption, Number.isNaN(startAttr) ? 0 : startAttr);
       });
     });
 
