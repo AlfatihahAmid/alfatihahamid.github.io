@@ -1,129 +1,108 @@
-/* ==========================================================================
-   PROJECTS.CSS — GAMBAR PENUH TANPA TERPOTONG & AKSEN PINK
-   ========================================================================== */
-
-.proj-page-wrap {
-  padding-top: 12px;
-  padding-bottom: 28px;
+.project-main {
+  padding-top: 24px;
 }
 
-.proj-list {
-  display: flex;
-  flex-direction: column;
+.project-shell-card {
+  padding: clamp(24px, 4vw, 38px);
 }
 
-.proj-item {
+.showcase-three-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
-  align-items: center;
-  gap: 28px;
-  padding: 32px 0;
-  border-bottom: 1px solid rgba(249, 168, 212, 0.14);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 12px;
 }
 
-.proj-item:last-child {
-  border-bottom: none;
-}
-
-.proj-info {
+/* Box ikut gaya .sub-glass halaman lain + aksen pink */
+.project-card-box {
+  padding: 22px 18px 24px;
+  border-radius: 20px;
+  border: 1px solid rgba(249, 168, 212, 0.32);
   display: flex;
   flex-direction: column;
-  gap: 8px;
-}
-
-.proj-meta {
-  font-size: 0.82rem;
-  font-weight: 600;
-  color: #f9a8d4;
-}
-
-.proj-title {
-  margin: 0;
-  font-size: 1.45rem;
-  font-weight: 700;
-  line-height: 1.25;
-  color: #ffffff;
-}
-
-.proj-title span {
-  color: #f9a8d4;
-}
-
-.proj-desc {
-  margin: 2px 0 0;
-  max-width: 500px;
-  font-size: 0.92rem;
-  line-height: 1.65;
-  color: var(--text);
-}
-
-.proj-actions {
-  margin-top: 8px;
-  display: flex;
-  flex-wrap: wrap;
   align-items: center;
+  text-align: center;
   gap: 12px;
+  transition: transform 0.22s ease, border-color 0.22s ease;
 }
 
-.proj-btn {
+.project-card-box:hover {
+  transform: translateY(-3px);
+  border-color: rgba(251, 207, 232, 0.65);
+}
+
+.showcase-img-btn {
+  width: 100%;
+  max-width: 230px;
+  height: 128px;
+  padding: 6px;
+  border: 1px solid rgba(249, 168, 212, 0.35);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  cursor: pointer;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.showcase-img-btn:hover {
+  transform: scale(1.03);
+  border-color: #fbcfe8;
+}
+
+.showcase-thumb-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.project-card-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #f9a8d4;
+  margin: 0;
+}
+
+.project-card-stack {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #fbcfe8;
+  margin: 0;
+}
+
+.project-card-desc {
+  color: var(--text);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  flex: 1;
+  margin: 0;
+}
+
+.showcase-ext-link {
   display: inline-flex;
   align-items: center;
-  padding: 7px 14px;
+  justify-content: center;
+  padding: 7px 15px;
   border-radius: 999px;
   font-size: 0.82rem;
   font-weight: 700;
   color: #fbcfe8;
   text-decoration: none;
-  background: rgba(244, 114, 182, 0.14);
-  border: 1px solid rgba(249, 168, 212, 0.42);
+  background: rgba(244, 114, 182, 0.16);
+  border: 1px solid rgba(249, 168, 212, 0.45);
+  transition: background 0.2s ease, transform 0.2s ease;
 }
 
-.proj-btn:hover {
-  background: rgba(244, 114, 182, 0.24);
+.showcase-ext-link:hover {
+  background: rgba(244, 114, 182, 0.28);
+  transform: translateY(-1px);
 }
 
-.proj-next {
-  font-size: 0.84rem;
-  font-weight: 700;
-  color: #f9a8d4;
-  text-decoration: none;
-}
-
-.proj-next:hover {
-  text-decoration: underline;
-}
-
-.proj-thumb-box {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.proj-img-trigger {
-  width: 260px;
-  max-width: 100%;
-  height: 148px;
-  padding: 6px;
-  border: 1px solid rgba(249, 168, 212, 0.28);
-  border-radius: 14px;
-  background: rgba(255, 255, 255, 0.03);
-  overflow: hidden;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.proj-thumb-img {
-  max-width: 100%;
-  max-height: 100%;
-  width: auto;
-  height: auto;
-  object-fit: contain;
-  border-radius: 8px;
-}
-
-/* Modal gambar */
+/* Modal gambar: saiz sederhana supaya butang tutup sentiasa kemas & jelas */
 .image-lightbox {
   position: fixed;
   inset: 0;
@@ -141,23 +120,23 @@
 .lightbox-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(10, 6, 16, 0.82);
+  background: rgba(10, 6, 16, 0.8);
   backdrop-filter: blur(4px);
 }
 
 .lightbox-dialog {
   position: relative;
   z-index: 2;
-  width: min(440px, 92vw);
-  max-height: 74vh;
+  width: min(460px, 92vw);
+  max-height: 76vh;
   padding: 14px 16px 16px;
-  border-radius: 16px;
+  border-radius: 18px;
   background: #1b1124;
   border: 1px solid rgba(249, 168, 212, 0.45);
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.5);
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 12px;
 }
 
 .lightbox-top-bar {
@@ -170,7 +149,7 @@
 
 .lightbox-caption {
   color: #fbcfe8;
-  font-size: 0.86rem;
+  font-size: 0.88rem;
   font-weight: 600;
   margin: 0;
 }
@@ -182,7 +161,7 @@
   border: 1px solid rgba(249, 168, 212, 0.55);
   background: rgba(244, 114, 182, 0.22);
   color: #fbcfe8;
-  font-size: 0.8rem;
+  font-size: 0.82rem;
   font-weight: 700;
   line-height: 1.2;
   cursor: pointer;
@@ -203,21 +182,21 @@
 
 .lightbox-full-img {
   max-width: 100%;
-  max-height: 50vh;
+  max-height: 52vh;
   width: auto;
   height: auto;
   border-radius: 10px;
   object-fit: contain;
 }
 
-@media (max-width: 780px) {
-  .proj-item {
-    grid-template-columns: 1fr;
-    gap: 16px;
-    padding: 24px 0;
+@media (max-width: 960px) {
+  .showcase-three-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+}
 
-  .proj-item.is-flip .proj-thumb-box {
-    order: -1;
+@media (max-width: 640px) {
+  .showcase-three-grid {
+    grid-template-columns: 1fr;
   }
 }
