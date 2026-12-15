@@ -1,27 +1,36 @@
 /* ==========================================================================
-   HIGHLIGHTS.CSS — TEMA ASAL, 2 BAR ATAS & LIGHTBOX PREV/NEXT
+   HIGHLIGHTS.CSS — DUDUK TENGAH, TEMA ASAL, 2 BAR ATAS & LIGHTBOX PREV/NEXT
    ========================================================================== */
 
 .hl-wrap {
-  padding-top: 20px;
-  padding-bottom: 36px;
+  max-width: 1120px;
+  margin-inline: auto;
+  padding-top: 22px;
+  padding-bottom: 38px;
+  text-align: center;
 }
 
+/* 2 bar atas duduk di tengah */
 .hl-tabs-bar {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
   gap: 14px;
-  margin-bottom: 24px;
+  max-width: 520px;
+  margin: 0 auto 26px;
 }
 
 .hl-tab-btn {
-  padding: 12px 18px;
+  flex: 1 1 180px;
+  padding: 11px 18px;
   border-radius: 14px;
   border: 1px solid rgba(255, 255, 255, 0.14);
   background: rgba(255, 255, 255, 0.03);
   color: var(--text);
   font-size: 0.94rem;
   font-weight: 700;
+  text-align: center;
   cursor: pointer;
   transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
@@ -39,24 +48,35 @@
 
 .hl-panel {
   display: none;
+  width: 100%;
 }
 
 .hl-panel.is-active {
   display: block;
 }
 
+/* Grid kad duduk di tengah */
 .hl-three-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  justify-content: center;
   gap: 22px;
+  margin: 0 auto;
+}
+
+.hl-single-center {
+  grid-template-columns: minmax(280px, 440px);
 }
 
 .hl-theme-box {
+  width: 100%;
+  margin-inline: auto;
   padding: 24px 20px 26px;
   border-radius: 20px;
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   text-align: center;
   gap: 12px;
 }
@@ -65,6 +85,7 @@
   width: 100%;
   max-width: 245px;
   height: 132px;
+  margin-inline: auto;
   padding: 6px;
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 12px;
@@ -87,29 +108,35 @@
   max-height: 100%;
   width: auto;
   height: auto;
+  margin-inline: auto;
   object-fit: contain;
   border-radius: 8px;
 }
 
 .hl-card-title {
-  margin: 4px 0 0;
+  margin: 4px auto 0;
+  max-width: 28ch;
   font-size: 1rem;
   font-weight: 700;
   line-height: 1.35;
+  text-align: center;
   color: #fbcfe8;
 }
 
 .hl-card-stack {
-  margin: 0;
+  margin: 0 auto;
   font-size: 0.84rem;
   font-weight: 600;
+  text-align: center;
   color: #f9a8d4;
 }
 
 .hl-card-desc {
-  margin: 0;
+  margin: 0 auto;
+  max-width: 34ch;
   font-size: 0.9rem;
   line-height: 1.58;
+  text-align: center;
   color: var(--text);
   flex: 1;
 }
@@ -118,6 +145,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  margin-inline: auto;
   padding: 7px 14px;
   border-radius: 999px;
   font-size: 0.82rem;
@@ -132,7 +160,7 @@
   background: rgba(244, 114, 182, 0.25);
 }
 
-/* Modal gambar: ikut device & butang Prev/Next + Close jelas */
+/* Modal gambar: duduk tengah, ikut device & butang Prev/Next + Close jelas */
 .image-lightbox {
   position: fixed;
   inset: 0;
@@ -157,6 +185,7 @@
 .lightbox-dialog {
   position: relative;
   z-index: 2;
+  margin-inline: auto;
   width: min(860px, 92vw);
   max-height: 86vh;
   padding: 16px 18px 20px;
@@ -267,6 +296,7 @@
   max-height: 66vh;
   width: auto;
   height: auto;
+  margin-inline: auto;
   border-radius: 12px;
   object-fit: contain;
 }
@@ -275,10 +305,15 @@
   .hl-three-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .hl-single-center {
+    grid-template-columns: minmax(280px, 440px);
+  }
 }
 
 @media (max-width: 640px) {
-  .hl-three-grid {
+  .hl-three-grid,
+  .hl-single-center {
     grid-template-columns: 1fr;
   }
 
