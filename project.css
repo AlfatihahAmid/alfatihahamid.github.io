@@ -6,38 +6,21 @@
   padding: clamp(24px, 4vw, 36px);
 }
 
-.simple-project-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+.project-connect-note {
   margin-top: 12px;
-}
-
-.simple-project-card {
-  padding: 22px;
-  border-radius: 18px;
-  background: linear-gradient(165deg, rgba(249, 168, 212, 0.2), rgba(219, 39, 119, 0.12));
-  border: 1px solid rgba(251, 207, 232, 0.45);
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.simple-project-card h3 {
-  font-size: 1.05rem;
-  font-weight: 800;
-}
-
-.simple-project-card p {
   color: var(--text);
-  font-size: 0.92rem;
-  line-height: 1.6;
-  flex: 1;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.project-connect-actions {
+  margin-top: 18px;
 }
 
 .simple-link-btn {
-  align-self: flex-start;
-  padding: 8px 15px;
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
   border-radius: 999px;
   font-size: 0.85rem;
   font-weight: 700;
@@ -45,10 +28,4 @@
   text-decoration: none;
   background: linear-gradient(135deg, rgba(219, 39, 119, 0.78), rgba(244, 114, 182, 0.62));
   border: 1px solid rgba(251, 207, 232, 0.65);
-}
-
-@media (max-width: 700px) {
-  .simple-project-grid {
-    grid-template-columns: 1fr;
-  }
 }
