@@ -94,19 +94,19 @@
         </button>
       </div>
 
-      <!-- TAB 1: PROJECT (3 KAD MERAH JAMBU SEPERTI GAMBAR) -->
+      <!-- TAB 1: PROJECT -->
       <section class="hl-panel is-active" id="hlPanelProject" role="tabpanel" aria-labelledby="hlTabProject">
         <div class="hl-three-grid">
-          <!-- 1. WEB-BASED SYSTEM -->
+          <!-- 1. WEB-BASED SYSTEM (GALERI web1.png - web4.png) -->
           <article class="hl-pink-box">
             <button
               type="button"
               class="hl-img-btn"
-              data-full-src="images/web.png"
+              data-gallery="images/web1.png,images/web2.png,images/web3.png,images/web4.png"
               data-caption="Web-Based System"
-              aria-label="Enlarge Web-Based System image"
+              aria-label="Enlarge Web-Based System gallery"
             >
-              <img src="images/web.png" alt="Web-Based System preview" class="hl-img-thumb" />
+              <img src="images/web1.png" alt="Web-Based System preview" class="hl-img-thumb" />
             </button>
 
             <h2 class="hl-card-title">Web-Based System</h2>
@@ -198,16 +198,22 @@
       </section>
     </main>
 
-    <!-- MODAL GAMBAR BESAR BILA GAMBAR DITEKAN -->
+    <!-- MODAL GAMBAR BESAR DENGAN BUTANG PREV & NEXT DI TEPI -->
     <div class="image-lightbox" id="imageLightbox" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
       <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
       <div class="lightbox-dialog">
         <div class="lightbox-top-bar">
-          <p class="lightbox-caption" id="lightboxCaption"></p>
+          <div class="lightbox-title-group">
+            <p class="lightbox-caption" id="lightboxCaption"></p>
+            <span class="lightbox-counter" id="lightboxCounter"></span>
+          </div>
           <button type="button" class="lightbox-close-btn" id="lightboxClose" aria-label="Close preview">× Close</button>
         </div>
+
         <div class="lightbox-img-wrap">
+          <button type="button" class="lightbox-nav-btn lightbox-prev-btn" id="lightboxPrev" aria-label="Previous image">‹</button>
           <img src="" alt="" id="lightboxImg" class="lightbox-full-img" />
+          <button type="button" class="lightbox-nav-btn lightbox-next-btn" id="lightboxNext" aria-label="Next image">›</button>
         </div>
       </div>
     </div>
@@ -251,16 +257,43 @@
     const lightbox = document.getElementById("imageLightbox");
     const lightboxImg = document.getElementById("lightboxImg");
     const lightboxCaption = document.getElementById("lightboxCaption");
+    const lightboxCounter = document.getElementById("lightboxCounter");
     const lightboxClose = document.getElementById("lightboxClose");
     const lightboxBackdrop = document.getElementById("lightboxBackdrop");
+    const lightboxPrev = document.getElementById("lightboxPrev");
+    const lightboxNext = document.getElementById("lightboxNext");
 
-    function openLightbox(src, captionText, altText) {
-      if (!lightbox || !lightboxImg || !src) return;
+    let currentGallery = [];
+    let currentIndex = 0;
+    let currentCaption = "";
+
+    function renderGallerySlide() {
+      if (!lightboxImg || currentGallery.length === 0) return;
+      const src = currentGallery[currentIndex];
       lightboxImg.src = src;
-      lightboxImg.alt = altText || captionText || "Preview";
+      lightboxImg.alt = `${currentCaption} (${currentIndex + 1} of ${currentGallery.length})`;
+
       if (lightboxCaption) {
-        lightboxCaption.textContent = captionText || "";
+        lightboxCaption.textContent = currentCaption;
       }
+
+      if (lightboxCounter) {
+        lightboxCounter.textContent = currentGallery.length > 1
+          ? `${currentIndex + 1} / ${currentGallery.length}`
+          : "";
+      }
+
+      const showNav = currentGallery.length > 1;
+      if (lightboxPrev) lightboxPrev.style.display = showNav ? "inline-flex" : "none";
+      if (lightboxNext) lightboxNext.style.display = showNav ? "inline-flex" : "none";
+    }
+
+    function openLightbox(imagesList, captionText, startIndex = 0) {
+      if (!lightbox || !imagesList || imagesList.length === 0) return;
+      currentGallery = imagesList;
+      currentIndex = startIndex;
+      currentCaption = captionText || "Preview";
+      renderGallerySlide();
       lightbox.classList.add("is-open");
       lightbox.setAttribute("aria-hidden", "false");
       document.body.style.overflow = "hidden";
@@ -271,25 +304,39 @@
       lightbox.classList.remove("is-open");
       lightbox.setAttribute("aria-hidden", "true");
       lightboxImg.src = "";
+      currentGallery = [];
+      currentIndex = 0;
       document.body.style.overflow = "";
+    }
+
+    function stepSlide(delta) {
+      if (currentGallery.length <= 1) return;
+      currentIndex = (currentIndex + delta + currentGallery.length) % currentGallery.length;
+      renderGallerySlide();
     }
 
     document.querySelectorAll(".hl-img-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
+        const galleryAttr = btn.getAttribute("data-gallery");
         const thumb = btn.querySelector("img");
-        const fullSrc = btn.getAttribute("data-full-src") || (thumb ? thumb.src : "");
+        const list = galleryAttr
+          ? galleryAttr.split(",").map((s) => s.trim()).filter(Boolean)
+          : (btn.getAttribute("data-full-src") || (thumb ? thumb.src : "") ? [btn.getAttribute("data-full-src") || thumb.src] : []);
         const caption = btn.getAttribute("data-caption") || (thumb ? thumb.alt : "");
-        const altText = thumb ? thumb.alt : caption;
-        openLightbox(fullSrc, caption, altText);
+        openLightbox(list, caption, 0);
       });
     });
 
+    if (lightboxPrev) lightboxPrev.addEventListener("click", () => stepSlide(-1));
+    if (lightboxNext) lightboxNext.addEventListener("click", () => stepSlide(1));
     if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
     if (lightboxBackdrop) lightboxBackdrop.addEventListener("click", closeLightbox);
+
     document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape" && lightbox && lightbox.classList.contains("is-open")) {
-        closeLightbox();
-      }
+      if (!lightbox || !lightbox.classList.contains("is-open")) return;
+      if (event.key === "Escape") closeLightbox();
+      if (event.key === "ArrowLeft") stepSlide(-1);
+      if (event.key === "ArrowRight") stepSlide(1);
     });
   </script>
 </body>
