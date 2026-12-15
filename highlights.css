@@ -1,5 +1,5 @@
 /* ==========================================================================
-   HIGHLIGHTS.CSS — 2 BAR ATAS, 3 KAD MERAH JAMBU & LIGHTBOX PREV/NEXT
+   HIGHLIGHTS.CSS — 2 BAR ATAS, 3 KAD MERAH JAMBU & LIGHTBOX RESPONSIVE
    ========================================================================== */
 
 .hl-wrap {
@@ -134,7 +134,7 @@
   background: rgba(131, 24, 67, 0.95) !important;
 }
 
-/* Modal gambar + butang Prev & Next di tepi */
+/* Modal gambar: ikut device & butang Prev/Next + Close jelas */
 .image-lightbox {
   position: fixed;
   inset: 0;
@@ -152,30 +152,30 @@
 .lightbox-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(10, 6, 16, 0.82);
+  background: rgba(10, 6, 16, 0.84);
   backdrop-filter: blur(4px);
 }
 
 .lightbox-dialog {
   position: relative;
   z-index: 2;
-  width: min(560px, 94vw);
-  max-height: 78vh;
-  padding: 14px 16px 18px;
-  border-radius: 16px;
+  width: min(860px, 92vw);
+  max-height: 86vh;
+  padding: 16px 18px 20px;
+  border-radius: 18px;
   background: #1b1124;
   border: 1px solid rgba(249, 168, 212, 0.45);
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.55);
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 14px;
 }
 
 .lightbox-top-bar {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 12px;
   flex-shrink: 0;
 }
 
@@ -188,36 +188,36 @@
 
 .lightbox-caption {
   color: #fbcfe8;
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   font-weight: 700;
   margin: 0;
 }
 
 .lightbox-counter {
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-weight: 700;
   color: #f9a8d4;
-  padding: 2px 8px;
+  padding: 2px 9px;
   border-radius: 999px;
-  background: rgba(244, 114, 182, 0.14);
-  border: 1px solid rgba(249, 168, 212, 0.3);
+  background: rgba(244, 114, 182, 0.16);
+  border: 1px solid rgba(249, 168, 212, 0.35);
 }
 
 .lightbox-close-btn {
-  padding: 5px 12px;
+  padding: 6px 14px;
   flex-shrink: 0;
   border-radius: 999px;
   border: 1px solid rgba(249, 168, 212, 0.55);
-  background: rgba(244, 114, 182, 0.22);
+  background: rgba(244, 114, 182, 0.24);
   color: #fbcfe8;
-  font-size: 0.8rem;
+  font-size: 0.84rem;
   font-weight: 700;
   line-height: 1.2;
   cursor: pointer;
 }
 
 .lightbox-close-btn:hover {
-  background: rgba(244, 114, 182, 0.36);
+  background: rgba(244, 114, 182, 0.4);
 }
 
 .lightbox-img-wrap {
@@ -227,21 +227,21 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  overflow: hidden;
-  padding: 0 42px;
+  padding: 0 54px;
 }
 
 .lightbox-nav-btn {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  width: 34px;
-  height: 34px;
+  z-index: 5;
+  width: 38px;
+  height: 38px;
   border-radius: 999px;
-  border: 1px solid rgba(249, 168, 212, 0.55);
-  background: rgba(27, 17, 36, 0.88);
+  border: 1px solid rgba(249, 168, 212, 0.65);
+  background: rgba(34, 16, 48, 0.95);
   color: #fbcfe8;
-  font-size: 1.25rem;
+  font-size: 1.4rem;
   font-weight: 700;
   line-height: 1;
   cursor: pointer;
@@ -252,24 +252,24 @@
 }
 
 .lightbox-nav-btn:hover {
-  background: rgba(244, 114, 182, 0.35);
+  background: rgba(244, 114, 182, 0.42);
   transform: translateY(-50%) scale(1.06);
 }
 
 .lightbox-prev-btn {
-  left: 4px;
+  left: 6px;
 }
 
 .lightbox-next-btn {
-  right: 4px;
+  right: 6px;
 }
 
 .lightbox-full-img {
   max-width: 100%;
-  max-height: 52vh;
+  max-height: 66vh;
   width: auto;
   height: auto;
-  border-radius: 10px;
+  border-radius: 12px;
   object-fit: contain;
 }
 
@@ -282,5 +282,25 @@
 @media (max-width: 640px) {
   .hl-three-grid {
     grid-template-columns: 1fr !important;
+  }
+
+  .lightbox-dialog {
+    width: 94vw;
+    max-height: 82vh;
+    padding: 12px 12px 16px;
+  }
+
+  .lightbox-img-wrap {
+    padding: 0 42px;
+  }
+
+  .lightbox-nav-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 1.2rem;
+  }
+
+  .lightbox-full-img {
+    max-height: 54vh;
   }
 }
