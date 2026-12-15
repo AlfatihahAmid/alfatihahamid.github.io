@@ -1,5 +1,5 @@
 /* ==========================================================================
-   HIGHLIGHTS.CSS — 2 BAR ATAS, 3 KAD MERAH JAMBU & LIGHTBOX RESPONSIVE
+   HIGHLIGHTS.CSS — TEMA ASAL, 2 BAR ATAS & LIGHTBOX PREV/NEXT
    ========================================================================== */
 
 .hl-wrap {
@@ -17,8 +17,8 @@
 .hl-tab-btn {
   padding: 12px 18px;
   border-radius: 14px;
-  border: 1px solid rgba(249, 168, 212, 0.35);
-  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.03);
   color: var(--text);
   font-size: 0.94rem;
   font-weight: 700;
@@ -27,14 +27,14 @@
 }
 
 .hl-tab-btn:hover {
-  border-color: rgba(249, 168, 212, 0.65);
+  border-color: rgba(249, 168, 212, 0.45);
   color: #fbcfe8;
 }
 
 .hl-tab-btn.is-active {
-  background: #f5b5d1 !important;
-  border-color: #f5b5d1 !important;
-  color: #261422 !important;
+  background: rgba(244, 114, 182, 0.16);
+  border-color: rgba(249, 168, 212, 0.55);
+  color: #fbcfe8;
 }
 
 .hl-panel {
@@ -46,43 +46,40 @@
 }
 
 .hl-three-grid {
-  display: grid !important;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-  gap: 24px !important;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
 }
 
-.hl-pink-box {
-  background: #f5b5d1 !important;
-  color: #261422 !important;
-  border: none !important;
-  border-radius: 26px !important;
-  padding: 28px 22px 30px !important;
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: center !important;
-  text-align: center !important;
-  gap: 14px !important;
-  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.14) !important;
+.hl-theme-box {
+  padding: 24px 20px 26px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
 }
 
 .hl-img-btn {
   width: 100%;
-  max-width: 250px;
-  height: 136px;
-  padding: 0;
-  border: none;
-  border-radius: 10px;
-  background: transparent;
+  max-width: 245px;
+  height: 132px;
+  padding: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.02);
   cursor: pointer;
   overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: transform 0.2s ease;
+  transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
 .hl-img-btn:hover {
-  transform: scale(1.03);
+  transform: scale(1.02);
+  border-color: rgba(249, 168, 212, 0.45);
 }
 
 .hl-img-thumb {
@@ -95,25 +92,25 @@
 }
 
 .hl-card-title {
-  margin: 4px 0 0 !important;
-  font-size: 1.02rem !important;
-  font-weight: 700 !important;
-  line-height: 1.35 !important;
-  color: #261422 !important;
+  margin: 4px 0 0;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #fbcfe8;
 }
 
 .hl-card-stack {
-  margin: 0 !important;
-  font-size: 0.88rem !important;
-  font-weight: 600 !important;
-  color: #3a2034 !important;
+  margin: 0;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #f9a8d4;
 }
 
 .hl-card-desc {
-  margin: 0 !important;
-  font-size: 0.9rem !important;
-  line-height: 1.58 !important;
-  color: #261422 !important;
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.58;
+  color: var(--text);
   flex: 1;
 }
 
@@ -125,13 +122,14 @@
   border-radius: 999px;
   font-size: 0.82rem;
   font-weight: 700;
-  color: #ffffff !important;
+  color: #fbcfe8;
   text-decoration: none;
-  background: rgba(157, 23, 77, 0.86) !important;
+  background: rgba(244, 114, 182, 0.14);
+  border: 1px solid rgba(249, 168, 212, 0.38);
 }
 
 .hl-card-link:hover {
-  background: rgba(131, 24, 67, 0.95) !important;
+  background: rgba(244, 114, 182, 0.25);
 }
 
 /* Modal gambar: ikut device & butang Prev/Next + Close jelas */
@@ -275,13 +273,13 @@
 
 @media (max-width: 920px) {
   .hl-three-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 640px) {
   .hl-three-grid {
-    grid-template-columns: 1fr !important;
+    grid-template-columns: 1fr;
   }
 
   .lightbox-dialog {
