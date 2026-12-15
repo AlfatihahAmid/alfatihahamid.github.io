@@ -6,14 +6,44 @@
   padding: clamp(24px, 4vw, 38px);
 }
 
+.project-hero-banner {
+  padding: 24px 22px;
+  border-radius: 20px;
+  border: 1px solid rgba(249, 168, 212, 0.34);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.project-hero-title {
+  font-size: clamp(1.25rem, 2.4vw, 1.7rem);
+  font-weight: 800;
+  color: #f9a8d4;
+  text-transform: none;
+  margin: 0;
+}
+
+.project-hero-desc {
+  max-width: 680px;
+  color: var(--text);
+  font-size: 0.94rem;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.project-hero-actions {
+  margin-top: 6px;
+}
+
 .showcase-three-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 22px;
-  margin-top: 12px;
 }
 
-/* Box ikut gaya tema asal + aksen pink */
 .pink-showcase-card {
   padding: 22px 18px 24px;
   border-radius: 20px;
@@ -65,12 +95,14 @@
   line-height: 1.35;
   color: #f9a8d4;
   text-transform: none;
+  margin: 0;
 }
 
 .showcase-card-stack {
   font-size: 0.85rem;
   font-weight: 600;
   color: #fbcfe8;
+  margin: 0;
 }
 
 .showcase-card-desc {
@@ -78,6 +110,7 @@
   font-size: 0.9rem;
   line-height: 1.55;
   flex: 1;
+  margin: 0;
 }
 
 .showcase-ext-link {
@@ -100,7 +133,7 @@
   transform: translateY(-1px);
 }
 
-/* Modal gambar besar: butang tutup sentiasa nampak */
+/* Modal gambar besar */
 .image-lightbox {
   position: fixed;
   inset: 0;
