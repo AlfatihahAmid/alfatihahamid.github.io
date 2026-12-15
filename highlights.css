@@ -1,159 +1,90 @@
 /* ==========================================================================
-   HIGHLIGHTS.CSS — 2 BAR ATAS (PROJECT & COMMUNITY) + PROJEK
+   HIGHLIGHTS.CSS — 2 BAR ATAS (PROJECT & COMMUNITY) + 3 KAD MERAH JAMBU
    ========================================================================== */
 
-.proj-page-wrap {
-  padding-top: 16px;
-  padding-bottom: 28px;
+.highlights-main {
+  padding-top: 18px;
+  padding-bottom: 34px;
 }
 
-/* 2 bar atas: Project & Community */
-.journey-top-tabs {
+.highlights-top-tabs {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-  margin-bottom: 12px;
+  gap: 14px;
+  margin-bottom: 22px;
 }
 
-.journey-tab-btn {
-  padding: 11px 16px;
-  border-radius: 12px;
-  border: 1px solid rgba(249, 168, 212, 0.28);
-  background: rgba(255, 255, 255, 0.03);
+.highlights-tab-btn {
+  padding: 11px 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(249, 168, 212, 0.35);
+  background: rgba(255, 255, 255, 0.04);
   color: var(--text);
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   font-weight: 700;
   cursor: pointer;
   transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
-.journey-tab-btn:hover {
-  border-color: rgba(249, 168, 212, 0.55);
-  color: #fbcfe8;
-}
-
-.journey-tab-btn.is-active {
-  background: rgba(244, 114, 182, 0.18);
+.highlights-tab-btn:hover {
   border-color: rgba(249, 168, 212, 0.65);
   color: #fbcfe8;
 }
 
-.journey-panel {
+.highlights-tab-btn.is-active {
+  background: #f5b5d1;
+  border-color: #f5b5d1;
+  color: #261422;
+}
+
+.highlights-panel {
   display: none;
 }
 
-.journey-panel.is-active {
+.highlights-panel.is-active {
   display: block;
 }
 
-.proj-list {
-  display: flex;
-  flex-direction: column;
-}
-
-.proj-item {
+.pink-cards-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
-  align-items: center;
-  gap: 28px;
-  padding: 32px 0;
-  border-bottom: 1px solid rgba(249, 168, 212, 0.14);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
 }
 
-.proj-item:last-child {
-  border-bottom: none;
-}
-
-.proj-info {
+.pink-card-item {
+  background: #f5b5d1;
+  color: #261422;
+  border-radius: 24px;
+  padding: 26px 22px 28px;
   display: flex;
   flex-direction: column;
-  gap: 8px;
-}
-
-.proj-meta {
-  font-size: 0.82rem;
-  font-weight: 600;
-  color: #f9a8d4;
-}
-
-.proj-title {
-  margin: 0;
-  font-size: 1.45rem;
-  font-weight: 700;
-  line-height: 1.25;
-  color: #ffffff;
-}
-
-.proj-title span {
-  color: #f9a8d4;
-}
-
-.proj-desc {
-  margin: 2px 0 0;
-  max-width: 500px;
-  font-size: 0.92rem;
-  line-height: 1.65;
-  color: var(--text);
-}
-
-.proj-actions {
-  margin-top: 8px;
-  display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 12px;
+  text-align: center;
+  gap: 14px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.16);
 }
 
-.proj-btn {
-  display: inline-flex;
-  align-items: center;
-  padding: 7px 14px;
-  border-radius: 999px;
-  font-size: 0.82rem;
-  font-weight: 700;
-  color: #fbcfe8;
-  text-decoration: none;
-  background: rgba(244, 114, 182, 0.14);
-  border: 1px solid rgba(249, 168, 212, 0.42);
-}
-
-.proj-btn:hover {
-  background: rgba(244, 114, 182, 0.24);
-}
-
-.proj-next {
-  font-size: 0.84rem;
-  font-weight: 700;
-  color: #f9a8d4;
-  text-decoration: none;
-}
-
-.proj-next:hover {
-  text-decoration: underline;
-}
-
-.proj-thumb-box {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.proj-img-trigger {
-  width: 260px;
-  max-width: 100%;
-  height: 148px;
-  padding: 6px;
-  border: 1px solid rgba(249, 168, 212, 0.28);
-  border-radius: 14px;
-  background: rgba(255, 255, 255, 0.03);
-  overflow: hidden;
+.pink-card-img-btn {
+  width: 100%;
+  max-width: 250px;
+  height: 136px;
+  padding: 0;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
   cursor: pointer;
+  overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
+  transition: transform 0.2s ease;
 }
 
-.proj-thumb-img {
+.pink-card-img-btn:hover {
+  transform: scale(1.03);
+}
+
+.pink-card-img {
   max-width: 100%;
   max-height: 100%;
   width: auto;
@@ -162,7 +93,47 @@
   border-radius: 8px;
 }
 
-/* Modal gambar */
+.pink-card-title {
+  margin: 4px 0 0;
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #261422;
+}
+
+.pink-card-stack {
+  margin: 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #3a2034;
+}
+
+.pink-card-desc {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.58;
+  color: #261422;
+  flex: 1;
+}
+
+.pink-card-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  background: rgba(157, 23, 77, 0.86);
+}
+
+.pink-card-link:hover {
+  background: rgba(131, 24, 67, 0.95);
+}
+
+/* Modal gambar bila ditekan */
 .image-lightbox {
   position: fixed;
   inset: 0;
@@ -249,14 +220,14 @@
   object-fit: contain;
 }
 
-@media (max-width: 780px) {
-  .proj-item {
-    grid-template-columns: 1fr;
-    gap: 16px;
-    padding: 24px 0;
+@media (max-width: 920px) {
+  .pink-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+}
 
-  .proj-item.is-flip .proj-thumb-box {
-    order: -1;
+@media (max-width: 640px) {
+  .pink-cards-grid {
+    grid-template-columns: 1fr;
   }
 }
