@@ -92,7 +92,7 @@
 
         <div class="showcase-three-grid">
           <!-- 1. WEB-BASED SYSTEM -->
-          <article class="pink-showcase-card pop-motion-box">
+          <article class="sub-glass pink-showcase-card pop-motion-box">
             <button
               type="button"
               class="showcase-img-btn"
@@ -123,7 +123,7 @@
           </article>
 
           <!-- 2. SMART STUDY TIMER -->
-          <article class="pink-showcase-card pop-motion-box">
+          <article class="sub-glass pink-showcase-card pop-motion-box">
             <button
               type="button"
               class="showcase-img-btn"
@@ -154,7 +154,7 @@
           </article>
 
           <!-- 3. FIGMA PROTOTYPE -->
-          <article class="pink-showcase-card pop-motion-box">
+          <article class="sub-glass pink-showcase-card pop-motion-box">
             <button
               type="button"
               class="showcase-img-btn"
@@ -187,13 +187,17 @@
       </section>
     </main>
 
-    <!-- KELUAR GAMBAR BESAR HANYA BILA GAMBAR DITEKAN -->
+    <!-- MODAL GAMBAR BESAR DENGAN BUTANG TUTUP YANG SENTIASA NAMPAK -->
     <div class="image-lightbox" id="imageLightbox" role="dialog" aria-modal="true" aria-label="Enlarged image" aria-hidden="true">
       <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
       <div class="lightbox-dialog">
-        <button type="button" class="lightbox-close-btn" id="lightboxClose" aria-label="Close enlarged image">×</button>
-        <img src="" alt="" id="lightboxImg" class="lightbox-full-img" />
-        <p class="lightbox-caption" id="lightboxCaption"></p>
+        <div class="lightbox-top-bar">
+          <p class="lightbox-caption" id="lightboxCaption"></p>
+          <button type="button" class="lightbox-close-btn" id="lightboxClose" aria-label="Close enlarged image">×</button>
+        </div>
+        <div class="lightbox-img-wrap">
+          <img src="" alt="" id="lightboxImg" class="lightbox-full-img" />
+        </div>
       </div>
     </div>
 
@@ -229,6 +233,7 @@
       }
       lightbox.classList.add("is-open");
       lightbox.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
     }
 
     function closeLightbox() {
@@ -236,6 +241,7 @@
       lightbox.classList.remove("is-open");
       lightbox.setAttribute("aria-hidden", "true");
       lightboxImg.src = "";
+      document.body.style.overflow = "";
     }
 
     document.querySelectorAll(".showcase-img-btn").forEach((btn) => {
