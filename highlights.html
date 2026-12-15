@@ -83,39 +83,39 @@
       </div>
     </div>
 
-    <main class="container main-content highlights-main" id="sec-highlights">
+    <main class="container main-content hl-wrap" id="sec-highlights">
       <!-- 2 BAR ATAS: PROJECT & COMMUNITY -->
-      <div class="highlights-top-tabs" role="tablist" aria-label="Highlights sections">
-        <button type="button" class="highlights-tab-btn is-active" id="tabBtnProject" data-tab="panelProject" role="tab" aria-selected="true">
+      <div class="hl-tabs-bar" role="tablist" aria-label="Highlights tabs">
+        <button type="button" class="hl-tab-btn is-active" id="hlTabProject" data-target="hlPanelProject" role="tab" aria-selected="true">
           Project
         </button>
-        <button type="button" class="highlights-tab-btn" id="tabBtnCommunity" data-tab="panelCommunity" role="tab" aria-selected="false">
+        <button type="button" class="hl-tab-btn" id="hlTabCommunity" data-target="hlPanelCommunity" role="tab" aria-selected="false">
           Community
         </button>
       </div>
 
-      <!-- PANEL 1: PROJECT (3 KAD MERAH JAMBU SEBARIS) -->
-      <div class="highlights-panel is-active" id="panelProject" role="tabpanel" aria-labelledby="tabBtnProject">
-        <div class="pink-cards-grid">
+      <!-- TAB 1: PROJECT (3 KAD MERAH JAMBU SEPERTI GAMBAR) -->
+      <section class="hl-panel is-active" id="hlPanelProject" role="tabpanel" aria-labelledby="hlTabProject">
+        <div class="hl-three-grid">
           <!-- 1. WEB-BASED SYSTEM -->
-          <article class="pink-card-item">
+          <article class="hl-pink-box">
             <button
               type="button"
-              class="pink-card-img-btn"
+              class="hl-img-btn"
               data-full-src="images/web.png"
               data-caption="Web-Based System"
               aria-label="Enlarge Web-Based System image"
             >
-              <img src="images/web.png" alt="Web-Based System preview" class="pink-card-img" />
+              <img src="images/web.png" alt="Web-Based System preview" class="hl-img-thumb" />
             </button>
 
-            <h2 class="pink-card-title">Web-Based System</h2>
-            <p class="pink-card-stack">HTML · CSS · PHP · MySQL</p>
-            <p class="pink-card-desc">
+            <h2 class="hl-card-title">Web-Based System</h2>
+            <p class="hl-card-stack">HTML · CSS · PHP · MySQL</p>
+            <p class="hl-card-desc">
               Developed a web-based platform that allows users to connect with graphic designers and access various design services.
             </p>
             <a
-              class="pink-card-link"
+              class="hl-card-link"
               href="https://designbantu.unisza.work/designvisual/public/"
               target="_blank"
               rel="noopener noreferrer"
@@ -125,24 +125,24 @@
           </article>
 
           <!-- 2. SMART STUDY TIMER -->
-          <article class="pink-card-item">
+          <article class="hl-pink-box">
             <button
               type="button"
-              class="pink-card-img-btn"
+              class="hl-img-btn"
               data-full-src="images/app.png"
               data-caption="Smart Study Timer"
               aria-label="Enlarge Smart Study Timer image"
             >
-              <img src="images/app.png" alt="Smart Study Timer preview" class="pink-card-img" />
+              <img src="images/app.png" alt="Smart Study Timer preview" class="hl-img-thumb" />
             </button>
 
-            <h2 class="pink-card-title">Smart Study Timer</h2>
-            <p class="pink-card-stack">Flutter · Mobile Application</p>
-            <p class="pink-card-desc">
+            <h2 class="hl-card-title">Smart Study Timer</h2>
+            <p class="hl-card-stack">Flutter · Mobile Application</p>
+            <p class="hl-card-desc">
               A study timer application designed to help students manage their study sessions.
             </p>
             <a
-              class="pink-card-link"
+              class="hl-card-link"
               href="https://alfatihahamid.github.io/smartstudytimer/"
               target="_blank"
               rel="noopener noreferrer"
@@ -151,11 +151,11 @@
             </a>
           </article>
 
-          <!-- 3. FIGMA PROTOTYPE -->
-          <article class="pink-card-item">
+          <!-- 3. MOBILE APP FOR SUSTAINABLE WATER MANAGEMENT -->
+          <article class="hl-pink-box">
             <button
               type="button"
-              class="pink-card-img-btn"
+              class="hl-img-btn"
               data-full-src="images/figma.png"
               data-caption="Mobile App for Sustainable Water Management"
               aria-label="Enlarge Mobile App for Sustainable Water Management image"
@@ -163,17 +163,17 @@
               <img
                 src="images/figma.png"
                 alt="Mobile App for Sustainable Water Management preview"
-                class="pink-card-img"
+                class="hl-img-thumb"
               />
             </button>
 
-            <h2 class="pink-card-title">Mobile App for Sustainable Water Management</h2>
-            <p class="pink-card-stack">Figma · UI/UX Design · Prototyping</p>
-            <p class="pink-card-desc">
+            <h2 class="hl-card-title">Mobile App for Sustainable Water Management</h2>
+            <p class="hl-card-stack">Figma · UI/UX Design · Prototyping</p>
+            <p class="hl-card-desc">
               Designed an interactive prototype using Figma, focusing on user-friendly interfaces and smooth navigation.
             </p>
             <a
-              class="pink-card-link"
+              class="hl-card-link"
               href="https://www.figma.com/proto/M51UuWHVAhsutnUpNdnAdU/Figma-basics?node-id=667-91&starting-point-node-id=667%3A91&scaling=scale-down&content-scaling=fixed&t=sSGk1Y0VkweIGbT2-1"
               target="_blank"
               rel="noopener noreferrer"
@@ -182,20 +182,20 @@
             </a>
           </article>
         </div>
-      </div>
+      </section>
 
-      <!-- PANEL 2: COMMUNITY -->
-      <div class="highlights-panel" id="panelCommunity" role="tabpanel" aria-labelledby="tabBtnCommunity">
-        <div class="pink-cards-grid">
-          <article class="pink-card-item">
-            <h2 class="pink-card-title">Community &amp; Outreach</h2>
-            <p class="pink-card-stack">Student &amp; Community Activities</p>
-            <p class="pink-card-desc">
-              Community engagement, awareness programs, and collaborative initiatives.
+      <!-- TAB 2: COMMUNITY -->
+      <section class="hl-panel" id="hlPanelCommunity" role="tabpanel" aria-labelledby="hlTabCommunity">
+        <div class="hl-three-grid">
+          <article class="hl-pink-box">
+            <h2 class="hl-card-title">Community &amp; Outreach</h2>
+            <p class="hl-card-stack">Student &amp; Community Activities</p>
+            <p class="hl-card-desc">
+              Community engagement programs, awareness activities, and collaborative group work.
             </p>
           </article>
         </div>
-      </div>
+      </section>
     </main>
 
     <!-- MODAL GAMBAR BESAR BILA GAMBAR DITEKAN -->
@@ -229,23 +229,22 @@
       sunBtn.addEventListener("click", () => document.body.classList.add("sunlit-mode"));
     }
 
-    const tabButtons = document.querySelectorAll(".highlights-tab-btn");
-    const tabPanels = document.querySelectorAll(".highlights-panel");
+    const hlTabBtns = document.querySelectorAll(".hl-tab-btn");
+    const hlPanels = document.querySelectorAll(".hl-panel");
 
-    tabButtons.forEach((btn) => {
+    hlTabBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
-        const targetId = btn.getAttribute("data-tab");
-
-        tabButtons.forEach((b) => {
+        const targetId = btn.getAttribute("data-target");
+        hlTabBtns.forEach((b) => {
           b.classList.remove("is-active");
           b.setAttribute("aria-selected", "false");
         });
-        tabPanels.forEach((p) => p.classList.remove("is-active"));
+        hlPanels.forEach((p) => p.classList.remove("is-active"));
 
         btn.classList.add("is-active");
         btn.setAttribute("aria-selected", "true");
-        const activePanel = document.getElementById(targetId);
-        if (activePanel) activePanel.classList.add("is-active");
+        const panel = document.getElementById(targetId);
+        if (panel) panel.classList.add("is-active");
       });
     });
 
@@ -275,7 +274,7 @@
       document.body.style.overflow = "";
     }
 
-    document.querySelectorAll(".pink-card-img-btn").forEach((btn) => {
+    document.querySelectorAll(".hl-img-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         const thumb = btn.querySelector("img");
         const fullSrc = btn.getAttribute("data-full-src") || (thumb ? thumb.src : "");

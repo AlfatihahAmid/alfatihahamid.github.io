@@ -2,69 +2,72 @@
    HIGHLIGHTS.CSS — 2 BAR ATAS (PROJECT & COMMUNITY) + 3 KAD MERAH JAMBU
    ========================================================================== */
 
-.highlights-main {
-  padding-top: 18px;
-  padding-bottom: 34px;
+.hl-wrap {
+  padding-top: 20px;
+  padding-bottom: 36px;
 }
 
-.highlights-top-tabs {
+/* 2 bar atas: Project & Community */
+.hl-tabs-bar {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
-  margin-bottom: 22px;
+  margin-bottom: 24px;
 }
 
-.highlights-tab-btn {
-  padding: 11px 18px;
+.hl-tab-btn {
+  padding: 12px 18px;
   border-radius: 14px;
   border: 1px solid rgba(249, 168, 212, 0.35);
   background: rgba(255, 255, 255, 0.04);
   color: var(--text);
-  font-size: 0.92rem;
+  font-size: 0.94rem;
   font-weight: 700;
   cursor: pointer;
   transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
-.highlights-tab-btn:hover {
+.hl-tab-btn:hover {
   border-color: rgba(249, 168, 212, 0.65);
   color: #fbcfe8;
 }
 
-.highlights-tab-btn.is-active {
-  background: #f5b5d1;
-  border-color: #f5b5d1;
-  color: #261422;
+.hl-tab-btn.is-active {
+  background: #f5b5d1 !important;
+  border-color: #f5b5d1 !important;
+  color: #261422 !important;
 }
 
-.highlights-panel {
+.hl-panel {
   display: none;
 }
 
-.highlights-panel.is-active {
+.hl-panel.is-active {
   display: block;
 }
 
-.pink-cards-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+/* 3 kad merah jambu sebaris seperti gambar */
+.hl-three-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 24px !important;
 }
 
-.pink-card-item {
-  background: #f5b5d1;
-  color: #261422;
-  border-radius: 24px;
-  padding: 26px 22px 28px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: 14px;
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.16);
+.hl-pink-box {
+  background: #f5b5d1 !important;
+  color: #261422 !important;
+  border: none !important;
+  border-radius: 26px !important;
+  padding: 28px 22px 30px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  text-align: center !important;
+  gap: 14px !important;
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.14) !important;
 }
 
-.pink-card-img-btn {
+.hl-img-btn {
   width: 100%;
   max-width: 250px;
   height: 136px;
@@ -80,11 +83,11 @@
   transition: transform 0.2s ease;
 }
 
-.pink-card-img-btn:hover {
+.hl-img-btn:hover {
   transform: scale(1.03);
 }
 
-.pink-card-img {
+.hl-img-thumb {
   max-width: 100%;
   max-height: 100%;
   width: auto;
@@ -93,30 +96,30 @@
   border-radius: 8px;
 }
 
-.pink-card-title {
-  margin: 4px 0 0;
-  font-size: 1.02rem;
-  font-weight: 700;
-  line-height: 1.35;
-  color: #261422;
+.hl-card-title {
+  margin: 4px 0 0 !important;
+  font-size: 1.02rem !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+  color: #261422 !important;
 }
 
-.pink-card-stack {
-  margin: 0;
-  font-size: 0.88rem;
-  font-weight: 600;
-  color: #3a2034;
+.hl-card-stack {
+  margin: 0 !important;
+  font-size: 0.88rem !important;
+  font-weight: 600 !important;
+  color: #3a2034 !important;
 }
 
-.pink-card-desc {
-  margin: 0;
-  font-size: 0.9rem;
-  line-height: 1.58;
-  color: #261422;
+.hl-card-desc {
+  margin: 0 !important;
+  font-size: 0.9rem !important;
+  line-height: 1.58 !important;
+  color: #261422 !important;
   flex: 1;
 }
 
-.pink-card-link {
+.hl-card-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -124,13 +127,13 @@
   border-radius: 999px;
   font-size: 0.82rem;
   font-weight: 700;
-  color: #ffffff;
+  color: #ffffff !important;
   text-decoration: none;
-  background: rgba(157, 23, 77, 0.86);
+  background: rgba(157, 23, 77, 0.86) !important;
 }
 
-.pink-card-link:hover {
-  background: rgba(131, 24, 67, 0.95);
+.hl-card-link:hover {
+  background: rgba(131, 24, 67, 0.95) !important;
 }
 
 /* Modal gambar bila ditekan */
@@ -221,13 +224,13 @@
 }
 
 @media (max-width: 920px) {
-  .pink-cards-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .hl-three-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   }
 }
 
 @media (max-width: 640px) {
-  .pink-cards-grid {
-    grid-template-columns: 1fr;
+  .hl-three-grid {
+    grid-template-columns: 1fr !important;
   }
 }
