@@ -644,6 +644,78 @@
       }
     }
   </style>
+  <style id="resume-fullscreen-lightbox-fix">
+    #imageLightbox.is-single-fullscreen {
+      z-index: 99999 !important;
+      padding: 0 !important;
+    }
+
+    #imageLightbox.is-single-fullscreen .lightbox-backdrop {
+      background: rgba(12, 4, 14, 0.96) !important;
+      backdrop-filter: blur(10px) !important;
+    }
+
+    #imageLightbox.is-single-fullscreen .lightbox-dialog {
+      width: 100vw !important;
+      height: 100vh !important;
+      max-width: 100vw !important;
+      max-height: 100vh !important;
+      border-radius: 0 !important;
+      border: none !important;
+      background: transparent !important;
+      box-shadow: none !important;
+      padding: 1rem 1.5rem 1.5rem !important;
+      display: flex !important;
+      flex-direction: column !important;
+    }
+
+    #imageLightbox.is-single-fullscreen .lightbox-top-bar {
+      display: flex !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      width: 100% !important;
+      max-width: 1100px !important;
+      margin: 0 auto 0.75rem !important;
+      padding: 0 !important;
+    }
+
+    #imageLightbox.is-single-fullscreen .lightbox-close-btn {
+      background: rgba(244, 114, 182, 0.22) !important;
+      border: 1px solid rgba(244, 114, 182, 0.65) !important;
+      color: #fff !important;
+      font-weight: 600 !important;
+      font-size: 0.98rem !important;
+      padding: 0.5rem 1.15rem !important;
+      border-radius: 999px !important;
+      cursor: pointer !important;
+      transition: transform 0.18s ease, background 0.18s ease !important;
+    }
+
+    #imageLightbox.is-single-fullscreen .lightbox-close-btn:hover {
+      background: rgba(244, 114, 182, 0.42) !important;
+      transform: translateX(-2px) !important;
+    }
+
+    #imageLightbox.is-single-fullscreen .lightbox-img-wrap {
+      flex: 1 1 auto !important;
+      width: 100% !important;
+      max-height: calc(100vh - 84px) !important;
+      overflow-y: auto !important;
+      display: flex !important;
+      align-items: flex-start !important;
+      justify-content: center !important;
+      padding: 0.25rem 0 1.5rem !important;
+    }
+
+    #imageLightbox.is-single-fullscreen .lightbox-full-img {
+      width: auto !important;
+      max-width: min(94vw, 920px) !important;
+      height: auto !important;
+      max-height: none !important;
+      border-radius: 12px !important;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.65) !important;
+    }
+  </style>
   <style id="career-theme-arrow-fix">
     #panel-exploration .progression-track {
       display: flex;
@@ -1885,25 +1957,22 @@
           <!-- 01. CV / RESUME -->
           <div class="ev-panel is-active" id="ev-panel-cv">
             <div class="ev-card-header">
-              <span class="ev-pill-tag">01 · CV / RESUME</span>
-              <h3>Latest Resume — Siti Noor Alfatihah binti Che Amid</h3>
+              <span class="ev-pill-tag">CV / RESUME</span>
             </div>
-            <p class="ev-card-desc">
-              Klik pada gambar resume di bawah untuk melihat paparan penuh yang lebih besar.
-            </p>
-            <div class="ev-cert-grid" style="grid-template-columns: minmax(260px, 520px);">
+            <div class="ev-cert-grid" style="grid-template-columns: minmax(280px, 680px); justify-content: center;">
               <article class="ev-cert-card">
                 <button
                   type="button"
                   class="ev-cert-img-btn"
                   data-gallery="images/Resume.png"
                   data-start="0"
-                  data-caption="Resume — Siti Noor Alfatihah binti Che Amid"
+                  data-caption="CV / Resume"
+                  data-single-fullscreen="true"
                   aria-label="Open Resume in large view"
                 >
                   <img
                     src="images/Resume.png"
-                    alt="Latest CV / Resume Preview"
+                    alt="CV / Resume"
                     class="ev-cert-img"
                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                   />
@@ -1912,10 +1981,6 @@
                     <span>Letakkan gambar resume di <code>images/Resume.png</code>.</span>
                   </div>
                 </button>
-                <div class="ev-cert-meta">
-                  <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Resume — Siti Noor Alfatihah binti Che Amid</h4>
-                  <p class="ev-cert-sub">Klik gambar untuk paparan besar (View Only)</p>
-                </div>
               </article>
             </div>
           </div>
@@ -3378,12 +3443,9 @@
           <!-- 03. JOB ADVERTISEMENT -->
           <div class="ev-panel" id="ev-panel-job-ad">
             <div class="ev-card-header">
-              <span class="ev-pill-tag">03 · JOB ADVERTISEMENT</span>
+              <span class="ev-pill-tag">JOB ADVERTISEMENT</span>
               <h3>Actual Job Advertisements</h3>
             </div>
-            <p class="ev-card-desc">
-              Klik mana-mana gambar iklan kerja di bawah untuk melihat paparan penuh yang lebih besar (gunakan butang <code>‹</code> / <code>›</code> untuk lihat tangkapan layar seterusnya).
-            </p>
 
             <div class="ev-cert-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); align-items: start;">
               <!-- JOB 1 -->
@@ -3392,7 +3454,6 @@
                   <span class="role-num">01</span>
                   <div>
                     <h4 class="pink-cap-heading">JUNIOR PROGRAMMER – RYZEN ESOLUTIONS</h4>
-                    <p class="role-subtitle">Company: Ryzen eSolutions (M) Sdn. Bhd.</p>
                   </div>
                 </div>
 
@@ -3417,14 +3478,10 @@
                         <span><code>images/Job1.png</code></span>
                       </div>
                     </button>
-                    <div class="ev-cert-meta">
-                      <h5 class="ev-cert-title" style="font-size: 1rem; font-weight: 700;">Ryzen eSolutions Job Ad (2 Screens)</h5>
-                      <p class="ev-cert-sub">Klik gambar untuk paparan besar (tekan &rsaquo; untuk gambar ke-2)</p>
-                    </div>
                   </article>
                 </div>
 
-                <div class="sub-glass work-content-box" style="margin-top: 1rem;">
+                <div class="sub-glass work-content-box" style="margin-top: 1rem; gap: 1.05rem;">
                   <p class="work-paragraph">
                     <strong>Description:</strong> This job advertisement offers a Junior Programmer position at Ryzen eSolutions. The role involves developing web applications using PHP, Laravel, MySQL, HTML, CSS and JavaScript. It is suitable for fresh graduates with a Computer Science background. This opportunity matches my interest in Software Development and allows me to apply my programming skills.
                   </p>
@@ -3439,7 +3496,7 @@
                       rel="noopener noreferrer"
                       class="hl-card-link"
                     >
-                      https://www.ryzen.my/careers/junior-programmer →
+                      link →
                     </a>
                   </p>
                 </div>
@@ -3451,7 +3508,6 @@
                   <span class="role-num">02</span>
                   <div>
                     <h4 class="pink-cap-heading">JUNIOR SOFTWARE DEVELOPER – AEON CO. (M) BHD.</h4>
-                    <p class="role-subtitle">Company: AEON Co. (M) Bhd.</p>
                   </div>
                 </div>
 
@@ -3476,14 +3532,10 @@
                         <span><code>images/Job3.png</code></span>
                       </div>
                     </button>
-                    <div class="ev-cert-meta">
-                      <h5 class="ev-cert-title" style="font-size: 1rem; font-weight: 700;">AEON Co. Job Ad (2 Screens)</h5>
-                      <p class="ev-cert-sub">Klik gambar untuk paparan besar (tekan &rsaquo; untuk gambar ke-2)</p>
-                    </div>
                   </article>
                 </div>
 
-                <div class="sub-glass work-content-box" style="margin-top: 1rem;">
+                <div class="sub-glass work-content-box" style="margin-top: 1rem; gap: 1.05rem;">
                   <p class="work-paragraph">
                     <strong>Description:</strong> This job involves developing, testing and improving software systems. It requires programming, database and problem-solving skills. This position matches my interest and academic background in Software Development.
                   </p>
@@ -3491,7 +3543,15 @@
                     <strong>Company:</strong> AEON Co. (M) Bhd.
                   </p>
                   <p class="work-paragraph" style="margin-bottom: 0;">
-                    <strong>Job Advertisement Link:</strong> AEON Co. (M) Bhd. – Junior Software Developer
+                    <strong>Job Advertisement Link:</strong>
+                    <a
+                      href="https://my.jobstreet.com/AEON-jobs/in-Kuala-Lumpur"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="hl-card-link"
+                    >
+                      link →
+                    </a>
                   </p>
                 </div>
               </article>
@@ -3501,12 +3561,23 @@
           <!-- 04. TRAINING OPPORTUNITIES -->
           <div class="ev-panel" id="ev-panel-training">
             <div class="ev-card-header">
-              <span class="ev-pill-tag">04 · TRAINING OPPORTUNITIES</span>
+              <span class="ev-pill-tag">TRAINING OPPORTUNITIES</span>
               <h3>Training &amp; Skill Development Opportunities</h3>
             </div>
-            <p class="ev-card-desc">
-              Klik mana-mana kad peluang latihan / webinar di bawah untuk melihat paparan penuh yang lebih besar.
-            </p>
+            <div class="sub-glass work-content-box" style="margin-bottom: 1.35rem;">
+              <h4 class="pink-cap-heading" style="margin: 0 0 0.35rem; font-size: 1.05rem;">AI Security Webinar – How Hackers Break Into AI</h4>
+              <p class="work-paragraph" style="margin: 0 0 0.65rem;">
+                An online webinar opportunity to explore AI security, understand how hackers exploit AI applications, learn about AI testing methods and gain awareness of emerging cybersecurity threats.
+              </p>
+              <p class="work-paragraph" style="margin: 0 0 0.35rem;">
+                <strong>Training Details:</strong>
+              </p>
+              <ul class="clean-list" style="margin: 0; padding-left: 1.2rem;">
+                <li><strong>Date:</strong> 27 November 2026</li>
+                <li><strong>Time:</strong> 8.00 PM – 9.00 PM</li>
+                <li><strong>Platform:</strong> Zoom</li>
+              </ul>
+            </div>
 
             <div class="ev-cert-grid">
               <article class="ev-cert-card">
@@ -3515,12 +3586,12 @@
                   class="ev-cert-img-btn"
                   data-gallery="images/Webinar1.jpg,images/Webinar2.jpg,images/Webinar3.jpg,images/Webinar4.jpg,images/Webinar5.jpg"
                   data-start="0"
-                  data-caption="Training &amp; Webinar Opportunity 01"
-                  aria-label="Open Training &amp; Webinar Opportunity 01 in large view"
+                  data-caption="AI Security Webinar – How Hackers Break Into AI"
+                  aria-label="Open Webinar Image 01 in large view"
                 >
                   <img
                     src="images/Webinar1.jpg"
-                    alt="Training &amp; Webinar Opportunity 01"
+                    alt="AI Security Webinar 01"
                     class="ev-cert-img"
                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                   />
@@ -3529,10 +3600,6 @@
                     <span><code>images/Webinar1.jpg</code></span>
                   </div>
                 </button>
-                <div class="ev-cert-meta">
-                  <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Training Opportunity 01</h4>
-                  <p class="ev-cert-sub">Klik untuk lihat paparan penuh</p>
-                </div>
               </article>
 
               <article class="ev-cert-card">
@@ -3541,12 +3608,12 @@
                   class="ev-cert-img-btn"
                   data-gallery="images/Webinar1.jpg,images/Webinar2.jpg,images/Webinar3.jpg,images/Webinar4.jpg,images/Webinar5.jpg"
                   data-start="1"
-                  data-caption="Training &amp; Webinar Opportunity 02"
-                  aria-label="Open Training &amp; Webinar Opportunity 02 in large view"
+                  data-caption="AI Security Webinar – How Hackers Break Into AI"
+                  aria-label="Open Webinar Image 02 in large view"
                 >
                   <img
                     src="images/Webinar2.jpg"
-                    alt="Training &amp; Webinar Opportunity 02"
+                    alt="AI Security Webinar 02"
                     class="ev-cert-img"
                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                   />
@@ -3555,10 +3622,6 @@
                     <span><code>images/Webinar2.jpg</code></span>
                   </div>
                 </button>
-                <div class="ev-cert-meta">
-                  <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Training Opportunity 02</h4>
-                  <p class="ev-cert-sub">Klik untuk lihat paparan penuh</p>
-                </div>
               </article>
 
               <article class="ev-cert-card">
@@ -3567,12 +3630,12 @@
                   class="ev-cert-img-btn"
                   data-gallery="images/Webinar1.jpg,images/Webinar2.jpg,images/Webinar3.jpg,images/Webinar4.jpg,images/Webinar5.jpg"
                   data-start="2"
-                  data-caption="Training &amp; Webinar Opportunity 03"
-                  aria-label="Open Training &amp; Webinar Opportunity 03 in large view"
+                  data-caption="AI Security Webinar – How Hackers Break Into AI"
+                  aria-label="Open Webinar Image 03 in large view"
                 >
                   <img
                     src="images/Webinar3.jpg"
-                    alt="Training &amp; Webinar Opportunity 03"
+                    alt="AI Security Webinar 03"
                     class="ev-cert-img"
                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                   />
@@ -3581,10 +3644,6 @@
                     <span><code>images/Webinar3.jpg</code></span>
                   </div>
                 </button>
-                <div class="ev-cert-meta">
-                  <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Training Opportunity 03</h4>
-                  <p class="ev-cert-sub">Klik untuk lihat paparan penuh</p>
-                </div>
               </article>
 
               <article class="ev-cert-card">
@@ -3593,12 +3652,12 @@
                   class="ev-cert-img-btn"
                   data-gallery="images/Webinar1.jpg,images/Webinar2.jpg,images/Webinar3.jpg,images/Webinar4.jpg,images/Webinar5.jpg"
                   data-start="3"
-                  data-caption="Training &amp; Webinar Opportunity 04"
-                  aria-label="Open Training &amp; Webinar Opportunity 04 in large view"
+                  data-caption="AI Security Webinar – How Hackers Break Into AI"
+                  aria-label="Open Webinar Image 04 in large view"
                 >
                   <img
                     src="images/Webinar4.jpg"
-                    alt="Training &amp; Webinar Opportunity 04"
+                    alt="AI Security Webinar 04"
                     class="ev-cert-img"
                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                   />
@@ -3607,10 +3666,6 @@
                     <span><code>images/Webinar4.jpg</code></span>
                   </div>
                 </button>
-                <div class="ev-cert-meta">
-                  <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Training Opportunity 04</h4>
-                  <p class="ev-cert-sub">Klik untuk lihat paparan penuh</p>
-                </div>
               </article>
 
               <article class="ev-cert-card">
@@ -3619,12 +3674,12 @@
                   class="ev-cert-img-btn"
                   data-gallery="images/Webinar1.jpg,images/Webinar2.jpg,images/Webinar3.jpg,images/Webinar4.jpg,images/Webinar5.jpg"
                   data-start="4"
-                  data-caption="Training &amp; Webinar Opportunity 05"
-                  aria-label="Open Training &amp; Webinar Opportunity 05 in large view"
+                  data-caption="AI Security Webinar – How Hackers Break Into AI"
+                  aria-label="Open Webinar Image 05 in large view"
                 >
                   <img
                     src="images/Webinar5.jpg"
-                    alt="Training &amp; Webinar Opportunity 05"
+                    alt="AI Security Webinar 05"
                     class="ev-cert-img"
                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                   />
@@ -3633,10 +3688,6 @@
                     <span><code>images/Webinar5.jpg</code></span>
                   </div>
                 </button>
-                <div class="ev-cert-meta">
-                  <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Training Opportunity 05</h4>
-                  <p class="ev-cert-sub">Klik untuk lihat paparan penuh</p>
-                </div>
               </article>
             </div>
           </div>
@@ -3873,21 +3924,28 @@
       if (lightboxNext) lightboxNext.style.display = showNav ? "inline-flex" : "none";
     }
 
-    function openLightbox(imagesList, captionText, startIndex = 0) {
+    function openLightbox(imagesList, captionText, startIndex = 0, isSingleFullscreen = false) {
       if (!lightbox || !imagesList || imagesList.length === 0) return;
       currentGallery = imagesList;
       currentIndex = Math.max(0, Math.min(startIndex, imagesList.length - 1));
       currentCaption = captionText || "Preview";
+      lightbox.classList.toggle("is-single-fullscreen", Boolean(isSingleFullscreen));
+      if (lightboxClose) {
+        lightboxClose.textContent = isSingleFullscreen ? "← Back" : "× Close";
+      }
       renderGallerySlide();
       lightbox.classList.add("is-open");
       lightbox.setAttribute("aria-hidden", "false");
       document.body.style.overflow = "hidden";
+      const imgWrap = lightbox.querySelector(".lightbox-img-wrap");
+      if (imgWrap) imgWrap.scrollTop = 0;
     }
 
     function closeLightbox() {
       if (!lightbox || !lightboxImg) return;
-      lightbox.classList.remove("is-open");
+      lightbox.classList.remove("is-open", "is-single-fullscreen");
       lightbox.setAttribute("aria-hidden", "true");
+      if (lightboxClose) lightboxClose.textContent = "× Close";
       lightboxImg.src = "";
       currentGallery = [];
       currentIndex = 0;
@@ -3906,7 +3964,8 @@
         const startAttr = parseInt(btn.getAttribute("data-start") || "0", 10);
         const list = galleryAttr ? galleryAttr.split(",").map((s) => s.trim()).filter(Boolean) : [];
         const caption = btn.getAttribute("data-caption") || "";
-        openLightbox(list, caption, Number.isNaN(startAttr) ? 0 : startAttr);
+        const isSingleFullscreen = btn.getAttribute("data-single-fullscreen") === "true";
+        openLightbox(list, caption, Number.isNaN(startAttr) ? 0 : startAttr, isSingleFullscreen);
       });
     });
 
