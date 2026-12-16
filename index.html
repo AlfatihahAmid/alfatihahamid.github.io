@@ -794,6 +794,23 @@
       color: #f472b6;
     }
   </style>
+  <style id="project-community-divider-fix">
+    #sec-highlights .project-community-header-divider {
+      width: 100%;
+      height: 2px;
+      margin: 0.35rem 0 1.25rem;
+      border-radius: 999px;
+      background: linear-gradient(
+        90deg,
+        rgba(244, 114, 182, 0.15),
+        rgba(244, 114, 182, 0.85),
+        rgba(249, 168, 212, 0.95),
+        rgba(244, 114, 182, 0.85),
+        rgba(244, 114, 182, 0.15)
+      );
+      box-shadow: 0 0 10px rgba(244, 114, 182, 0.45);
+    }
+  </style>
 </head>
 <body>
   <div class="app-layout" id="appLayout">
@@ -920,10 +937,6 @@
           <span>SECTION</span>
           <span class="psh-dot" aria-hidden="true"></span>
           <span class="psh-title">INTERESTS AND CAREER DIRECTION</span>
-        </div>
-        <div class="section-head">
-          <span class="sec-badge">SECTION A</span>
-          <h2>Interests and Career Direction</h2>
         </div>
         <div class="focus-tabs-row" role="tablist" aria-label="Section A focus tabs">
           <button type="button" class="focus-pill-btn is-active" data-target="panel-computing">
@@ -1082,10 +1095,6 @@
           <span>SECTION</span>
           <span class="psh-dot" aria-hidden="true"></span>
           <span class="psh-title">CAREER DIRECTION , SELECTED CAREER AND FUTURE PROSPECTS</span>
-        </div>
-        <div class="section-head">
-          <span class="sec-badge">CAREER PATHWAY</span>
-          <h2>Career Direction &amp; Pathways</h2>
         </div>
         <div class="focus-tabs-row career-top-tabs" role="tablist" aria-label="Career sections">
           <button type="button" class="focus-pill-btn is-active" data-target="panel-exploration">
@@ -1574,10 +1583,6 @@
           <span class="psh-dot" aria-hidden="true"></span>
           <span class="psh-title">SKILLS, CAREER PLAN AND REFLECTION</span>
         </div>
-        <div class="section-head">
-          <span class="sec-badge">GROWTH ROADMAP</span>
-          <h2>Skills, Career Plan &amp; Reflection</h2>
-        </div>
         <div class="focus-tabs-row growth-top-tabs" role="tablist" aria-label="Growth sections">
           <button type="button" class="focus-pill-btn is-active" data-target="panel-skills-gaps">
             Skills &amp; Gaps
@@ -1773,6 +1778,7 @@
           <span class="psh-dot" aria-hidden="true"></span>
           <span class="psh-title">PROJECT AND COMMUNITY</span>
         </div>
+        <div class="project-community-header-divider" aria-hidden="true"></div>
         <div class="hl-tabs-bar" role="tablist" aria-label="Highlights tabs">
           <button type="button" class="hl-tab-btn is-active" id="hlTabProjectIndex" data-target="hlPanelProjectIndex" role="tab" aria-selected="true">
             Project
@@ -1893,10 +1899,6 @@
           <span>SECTION</span>
           <span class="psh-dot" aria-hidden="true"></span>
           <span class="psh-title">SUPPORTING PROOF AND EVIDENCE</span>
-        </div>
-        <div class="section-head">
-          <span class="sec-badge">SUPPORTING PROOF &amp; SOURCES</span>
-          <h2>Evidence</h2>
         </div>
         <div class="ev-main-tabs" role="tablist" aria-label="Evidence categories">
           <button type="button" class="ev-main-tab is-active" data-ev-tab="cv" role="tab" aria-selected="true">
@@ -3356,10 +3358,6 @@
       <section class="glass-card references-box-card" id="sec-references">
         <div class="page-section-header page-section-header--solo">
           <span class="psh-title">REFERENCES</span>
-        </div>
-        <div class="section-head">
-          <span class="sec-badge">REFERENCES</span>
-          <h2>References</h2>
         </div>
         <ul class="references-list">
           <li class="reference-item-box">
