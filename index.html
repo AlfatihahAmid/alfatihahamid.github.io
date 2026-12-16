@@ -795,20 +795,82 @@
     }
   </style>
   <style id="project-community-divider-fix">
-    #sec-highlights .project-community-header-divider {
+    .section-header-divider {
+      position: relative;
       width: 100%;
-      height: 2px;
-      margin: 0.35rem 0 1.25rem;
+      height: 2.5px;
+      margin: -0.55rem 0 1.25rem;
+      border-radius: 999px;
+      overflow: hidden;
+      background: linear-gradient(
+        90deg,
+        rgba(244, 114, 182, 0.14),
+        rgba(244, 114, 182, 0.85),
+        rgba(249, 168, 212, 0.96),
+        rgba(232, 121, 249, 0.88),
+        rgba(244, 114, 182, 0.85),
+        rgba(244, 114, 182, 0.14)
+      );
+      background-size: 240% 100%;
+      box-shadow: 0 0 10px rgba(244, 114, 182, 0.45);
+      animation: sectionLineFlowX 3.4s linear infinite, sectionLinePulseX 2.2s ease-in-out infinite alternate;
+    }
+    .section-header-divider::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: -26%;
+      transform: translateY(-50%);
+      width: 24%;
+      height: 100%;
       border-radius: 999px;
       background: linear-gradient(
         90deg,
-        rgba(244, 114, 182, 0.15),
-        rgba(244, 114, 182, 0.85),
-        rgba(249, 168, 212, 0.95),
-        rgba(244, 114, 182, 0.85),
-        rgba(244, 114, 182, 0.15)
+        rgba(255, 255, 255, 0),
+        rgba(255, 255, 255, 0.95),
+        rgba(249, 168, 212, 0)
       );
-      box-shadow: 0 0 10px rgba(244, 114, 182, 0.45);
+      animation: sectionLineShimmerX 2.5s ease-in-out infinite;
+    }
+    @keyframes sectionLineFlowX {
+      0% {
+        background-position: 0% 50%;
+      }
+      100% {
+        background-position: 240% 50%;
+      }
+    }
+    @keyframes sectionLinePulseX {
+      0% {
+        filter: brightness(0.95);
+        box-shadow: 0 0 8px rgba(244, 114, 182, 0.35);
+      }
+      100% {
+        filter: brightness(1.18);
+        box-shadow: 0 0 14px rgba(249, 168, 212, 0.65);
+      }
+    }
+    @keyframes sectionLineShimmerX {
+      0% {
+        left: -26%;
+        opacity: 0.2;
+      }
+      50% {
+        opacity: 1;
+      }
+      100% {
+        left: 104%;
+        opacity: 0.2;
+      }
+    }
+    #sec-highlights .project-community-header-divider {
+      display: none;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .section-header-divider,
+      .section-header-divider::after {
+        animation: none !important;
+      }
     }
   </style>
   <style id="animated-bg-icons-fix">
@@ -1001,6 +1063,7 @@
           <span class="psh-dot" aria-hidden="true"></span>
           <span class="psh-title">INTERESTS AND CAREER DIRECTION</span>
         </div>
+        <div class="section-header-divider" aria-hidden="true"></div>
         <div class="focus-tabs-row" role="tablist" aria-label="Section A focus tabs">
           <button type="button" class="focus-pill-btn is-active" data-target="panel-computing">
             Computing Interests
@@ -1159,6 +1222,7 @@
           <span class="psh-dot" aria-hidden="true"></span>
           <span class="psh-title">CAREER DIRECTION , SELECTED CAREER AND FUTURE PROSPECTS</span>
         </div>
+        <div class="section-header-divider" aria-hidden="true"></div>
         <div class="focus-tabs-row career-top-tabs" role="tablist" aria-label="Career sections">
           <button type="button" class="focus-pill-btn is-active" data-target="panel-exploration">
             Career
@@ -1646,6 +1710,7 @@
           <span class="psh-dot" aria-hidden="true"></span>
           <span class="psh-title">SKILLS, CAREER PLAN AND REFLECTION</span>
         </div>
+        <div class="section-header-divider" aria-hidden="true"></div>
         <div class="focus-tabs-row growth-top-tabs" role="tablist" aria-label="Growth sections">
           <button type="button" class="focus-pill-btn is-active" data-target="panel-skills-gaps">
             Skills &amp; Gaps
@@ -1841,6 +1906,7 @@
           <span class="psh-dot" aria-hidden="true"></span>
           <span class="psh-title">PROJECT AND COMMUNITY</span>
         </div>
+        <div class="section-header-divider" aria-hidden="true"></div>
         <div class="project-community-header-divider" aria-hidden="true"></div>
         <div class="hl-tabs-bar" role="tablist" aria-label="Highlights tabs">
           <button type="button" class="hl-tab-btn is-active" id="hlTabProjectIndex" data-target="hlPanelProjectIndex" role="tab" aria-selected="true">
@@ -1963,6 +2029,7 @@
           <span class="psh-dot" aria-hidden="true"></span>
           <span class="psh-title">SUPPORTING PROOF AND EVIDENCE</span>
         </div>
+        <div class="section-header-divider" aria-hidden="true"></div>
         <div class="ev-main-tabs" role="tablist" aria-label="Evidence categories">
           <button type="button" class="ev-main-tab is-active" data-ev-tab="cv" role="tab" aria-selected="true">
             CV/Resume
@@ -3422,6 +3489,7 @@
         <div class="page-section-header page-section-header--solo">
           <span class="psh-title">REFERENCES</span>
         </div>
+        <div class="section-header-divider" aria-hidden="true"></div>
         <ul class="references-list">
           <li class="reference-item-box">
             <strong>1.</strong> Flexera. (2026). <em>2026 State of the cloud report</em>. https://info.flexera.com/CM-REPORT-State-of-the-cloud
@@ -3539,9 +3607,9 @@
       </div>
     </div>
     <footer class="footer no-print">
-      <div class="container footer-inner">
-        <span>Alfatihah Amid • Security E-Portfolio</span>
-        <a href="#top" style="color:inherit;text-decoration:none;">Back to Top ↑</a>
+      <div class="container footer-inner" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;">
+        <span>© 2026 Security E-Portfolio • Siti Noor Alfatihah Binti Che Amid</span>
+        <span style="opacity:0.82;font-size:0.92rem;">Malaysia · Built from scratch, hosted on GitHub Pages</span>
       </div>
     </footer>
   </div>
