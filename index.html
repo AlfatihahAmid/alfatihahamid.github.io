@@ -3,336 +3,102 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Home — Alfatihah Amid | Security E-Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet" />
+  <title>Alfatihah Amid • Security E-Portfolio</title>
   <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="home.css" />
   <link rel="stylesheet" href="career.css" />
-  <link rel="stylesheet" href="growth.css" />
-  <link rel="stylesheet" href="highlights.css" />
   <link rel="stylesheet" href="evidence.css" />
-  <link rel="stylesheet" href="contact.css" />
 </head>
-<body>
-  <div class="app-layout" id="appLayout">
-    <!-- TOP NAVIGATION BAR -->
+<body id="top">
+  <div class="page-shell">
     <header class="topbar no-print">
-      <div class="topbar-inner">
-        <a href="#top" class="brand" id="brandHome">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M35 35C29 22 18 11 14 14C10 17 17 29 26 35C18 35 12 39 14 44C16 49 26 46 35 37" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M35 35C41 21 51 12 53 16C55 20 46 29 37 35C45 36 50 40 47 45C44 49 38 45 35 37" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M35 36C34 42 32 47 30 51" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" />
-              <path d="M35 35C38 30 42 27 45 28C47 29 46 32 43 32C41 32 41 30 42 29" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
-              <path d="M28 45C20 45 11 49 12 55C13 60 24 60 31 56C37 52 37 46 33 45C29 44 27 48 30 51" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-dasharray="3.2 3.2" />
-              <path d="M12 24L13.3 27.2L16.5 28.5L13.3 29.8L12 33L10.7 29.8L7.5 28.5L10.7 27.2L12 24Z" fill="currentColor" />
-              <path d="M51 22L51.9 24.3L54.2 25.2L51.9 26.1L51 28.4L50.1 26.1L47.8 25.2L50.1 24.3L51 22Z" fill="currentColor" />
-              <path d="M46 49L46.8 51L48.8 51.8L46.8 52.6L46 54.6L45.2 52.6L43.2 51.8L45.2 51L46 49Z" fill="currentColor" />
-              <circle cx="56" cy="30" r="1.6" fill="currentColor" />
-              <circle cx="21" cy="54" r="1.4" fill="currentColor" />
-            </svg>
-          </span>
-          <span class="brand-text">
-            <span class="brand-title">ALFATIHAH AMID</span>
-          </span>
-        </a>
-
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-
-        <div class="nav-wrap" id="navWrap">
-          <ul class="nav-list">
-            <li><a class="nav-btn active" href="#profile-layout-sec">Home</a></li>
-            <li><a class="nav-btn" href="#sec-career">Career</a></li>
-            <li><a class="nav-btn" href="#sec-growth">Growth</a></li>
-            <li><a class="nav-btn" href="#sec-highlights">Highlights</a></li>
-            <li><a class="nav-btn" href="#sec-evidence">Evidence</a></li>
-            <li><a class="nav-btn" href="#sec-contact">Contact</a></li>
-          </ul>
-        </div>
+      <div class="container topbar-inner">
+        <a href="#top" class="brand">Alfatihah Amid</a>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="#sec-about" class="nav-btn active">About</a>
+          <a href="#sec-journey" class="nav-btn">Journey</a>
+          <a href="#sec-career" class="nav-btn">Career</a>
+          <a href="#sec-highlights" class="nav-btn">Highlights</a>
+          <a href="#sec-evidence" class="nav-btn">Evidence</a>
+          <a href="#sec-contact" class="nav-btn">Contact</a>
+        </nav>
       </div>
     </header>
 
-    <!-- 1. HOME: PORTFOLIO BANNER -->
-    <section class="opening-banner" id="top">
-      <div class="opening-bg-pattern"></div>
-      <div class="opening-glow"></div>
-      <div class="bg-sec-icons" id="bgSecIcons" aria-hidden="true"></div>
-
-      <div class="container opening-inner">
-        <div class="opening-glass-card pop-motion-box">
-          <div class="opening-lockup">
-            <span class="opening-big-word">Portfolio</span>
-            <span class="opening-script-name">Alfatihah Amid</span>
-          </div>
-
-          <a href="#profile-layout-sec" class="scroll-mouse-btn no-print" aria-label="Scroll down to explore">
-            <span class="mouse-wheel"></span>
-          </a>
+    <main class="container main-stack">
+      <!-- 1. ABOUT -->
+      <section class="glass-card about-card" id="sec-about">
+        <div class="section-head">
+          <span class="sec-badge">PROFILE &amp; IDENTITY</span>
+          <h2>About Me</h2>
         </div>
-      </div>
-    </section>
-
-    <!-- 2. HOME: PROFIL -->
-    <section class="profile-layout-sec" id="profile-layout-sec">
-      <div class="container">
-        <div class="glass-card ref-profile-card pop-motion-box">
-          <div class="ref-profile-top">
-            <div class="ref-photo-col">
-              <svg class="ref-butterfly ref-bf-fly-1" viewBox="0 0 56 50" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <g class="bf-wing-left">
-                  <path d="M28 26C21 12 7 7 5 15C3 22 14 26 25 26.5C15 28 7 35 12 41C17 46 25 37 28 28.5" fill="rgba(244, 114, 182, 0.32)" stroke="#f9a8d4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                  <path d="M22 20C17 15 11 14 10 17" stroke="#fbcfe8" stroke-width="1.1" stroke-linecap="round" />
-                  <circle cx="15" cy="35" r="1.4" fill="#fbcfe8" />
-                </g>
-                <g class="bf-wing-right">
-                  <path d="M28 26C35 12 49 7 51 15C53 22 42 26 31 26.5C41 28 49 35 44 41C39 46 31 37 28 28.5" fill="rgba(244, 114, 182, 0.32)" stroke="#f9a8d4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                  <path d="M34 20C39 15 45 14 46 17" stroke="#fbcfe8" stroke-width="1.1" stroke-linecap="round" />
-                  <circle cx="41" cy="35" r="1.4" fill="#fbcfe8" />
-                </g>
-                <path d="M28 17V35" stroke="#fbcfe8" stroke-width="1.6" stroke-linecap="round" />
-                <path d="M28 17C25.5 11.5 22.5 9.5 21 10.5M28 17C30.5 11.5 33.5 9.5 35 10.5" stroke="#fbcfe8" stroke-width="1.3" stroke-linecap="round" />
-              </svg>
-
-              <div class="ref-tilted-back"></div>
-
-              <div class="ref-photo-frame photo-float-anim">
-                <img
-                  src="images/profile.jpg"
-                  alt="Siti Noor Alfatihah binti Che Amid"
-                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                />
-                <div class="photo-fallback" style="display: none;">
-                  <span>AA</span>
-                  <small>images/profile.jpg</small>
-                </div>
-              </div>
-
-              <svg class="ref-butterfly ref-bf-fly-2" viewBox="0 0 56 50" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <g class="bf-wing-left">
-                  <path d="M28 26C21 12 7 7 5 15C3 22 14 26 25 26.5C15 28 7 35 12 41C17 46 25 37 28 28.5" fill="rgba(244, 114, 182, 0.32)" stroke="#f9a8d4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                  <path d="M22 20C17 15 11 14 10 17" stroke="#fbcfe8" stroke-width="1.1" stroke-linecap="round" />
-                  <circle cx="15" cy="35" r="1.4" fill="#fbcfe8" />
-                </g>
-                <g class="bf-wing-right">
-                  <path d="M28 26C35 12 49 7 51 15C53 22 42 26 31 26.5C41 28 49 35 44 41C39 46 31 37 28 28.5" fill="rgba(244, 114, 182, 0.32)" stroke="#f9a8d4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                  <path d="M34 20C39 15 45 14 46 17" stroke="#fbcfe8" stroke-width="1.1" stroke-linecap="round" />
-                  <circle cx="41" cy="35" r="1.4" fill="#fbcfe8" />
-                </g>
-                <path d="M28 17V35" stroke="#fbcfe8" stroke-width="1.6" stroke-linecap="round" />
-                <path d="M28 17C25.5 11.5 22.5 9.5 21 10.5M28 17C30.5 11.5 33.5 9.5 35 10.5" stroke="#fbcfe8" stroke-width="1.3" stroke-linecap="round" />
-              </svg>
-            </div>
-
-            <div class="ref-bio-col">
-              <h1 class="ref-title-plain">
-                Building <span class="ref-italic">secure systems</span><br />
-                for a connected future.
-              </h1>
-
-              <p class="ref-bio-text">
-                My name is <strong class="pink-highlight">Siti Noor Alfatihah binti Che Amid</strong>. I am currently a <strong class="pink-highlight">Semester 5</strong> student at <strong class="pink-highlight">Universiti Sultan Zainal Abidin (UniSZA)</strong>, pursuing a <strong class="pink-highlight">Bachelor of Computer Science (Software Development) with Honours</strong>. I am interested in programming, software development, and cybersecurity. I am passionate about improving my technical knowledge and exploring new technologies.
-              </p>
-            </div>
+        <div class="about-grid">
+          <div class="about-photo-col">
+            <img src="images/profile.jpg" alt="Siti Noor Alfatihah binti Che Amid" class="about-photo" />
           </div>
-
-          <hr class="ref-divider" />
-
-          <div class="ref-stats-grid">
-            <div class="sub-glass ref-stat-card pop-motion-box">
-              <strong class="ref-stat-num">3.51</strong>
-              <span class="ref-stat-label">CGPA at UniSZA</span>
-            </div>
-
-            <div class="sub-glass ref-stat-card pop-motion-box">
-              <strong class="ref-stat-num">5</strong>
-              <span class="ref-stat-label">Semester</span>
-            </div>
-
-            <div class="sub-glass ref-stat-card pop-motion-box">
-              <strong class="ref-stat-num">JPA</strong>
-              <span class="ref-stat-label">Scholar</span>
+          <div class="about-info-col">
+            <h1 class="about-name">Siti Noor Alfatihah binti Che Amid</h1>
+            <p class="about-role">Bachelor of Computer Science (Software Development) · UniSZA</p>
+            <p class="about-bio">
+              Software Development student at Universiti Sultan Zainal Abidin (UniSZA) with interests in web and mobile application development, UI/UX design, and building secure, reliable digital systems.
+            </p>
+            <div class="about-actions">
+              <a href="#sec-career" class="primary-btn">Explore Career Direction</a>
+              <a href="#sec-evidence" class="secondary-btn">View Evidence</a>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <main class="container main-content scroll-flow-main" id="next-focus-sec">
-      <!-- 3. SECTION A: INTERESTS AND CAREER DIRECTION -->
+      <!-- 2. JOURNEY -->
+      <section class="glass-card journey-card" id="sec-journey">
+        <div class="section-head">
+          <span class="sec-badge">EDUCATION &amp; EXPERIENCE</span>
+          <h2>My Journey</h2>
+        </div>
+        <p class="section-lead">
+          Academic milestones, practical projects, and work experiences shaping my software development and security foundation.
+        </p>
+        <div class="journey-list">
+          <div class="journey-item sub-glass">
+            <span class="journey-period">Current · UniSZA</span>
+            <h3>Bachelor of Computer Science (Software Development)</h3>
+            <p>Faculty of Informatics and Computing, Universiti Sultan Zainal Abidin — building web, mobile, database, and data-driven applications.</p>
+          </div>
+          <div class="journey-item sub-glass">
+            <span class="journey-period">Skills &amp; Tooling</span>
+            <h3>Web, Mobile &amp; Security Foundations</h3>
+            <p>Hands-on experience with HTML, CSS, JavaScript, PHP, CodeIgniter 4, MySQL, Flutter/Dart, and Figma alongside growing focus on secure coding and application security.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. SECTION A / FOCUS -->
       <section class="glass-card next-focus-card" id="sec-a">
         <div class="section-head">
-          <span class="sec-badge">SECTION A</span>
-          <h2>Interests and Career Direction</h2>
+          <span class="sec-badge">COMPETENCY &amp; READINESS</span>
+          <h2>Self-Assessment &amp; Focus</h2>
         </div>
 
-        <div class="focus-tabs-row" role="tablist" aria-label="Section A focus tabs">
-          <button type="button" class="focus-pill-btn is-active" data-target="panel-computing">
-            Computing Interests
-          </button>
-          <button type="button" class="focus-pill-btn" data-target="panel-skills">
-            Skills
-          </button>
-          <button type="button" class="focus-pill-btn" data-target="panel-work">
-            Work Interests &amp; Career Goals
-          </button>
+        <div class="focus-top-tabs">
+          <button type="button" class="focus-pill-btn is-active" data-target="panel-skills">Core Skills</button>
+          <button type="button" class="focus-pill-btn" data-target="panel-gaps">Growth Areas</button>
         </div>
 
-        <div class="focus-panel is-visible" id="panel-computing">
-          <div class="four-cards-grid">
-            <article class="sub-glass focus-item-card">
-              <h4 class="focus-card-title pink-cap-heading">SOFTWARE DEVELOPMENT</h4>
-              <p class="focus-card-desc">
-                I enjoy learning how to develop software and systems that can solve problems and help users.
-              </p>
-            </article>
-
-            <article class="sub-glass focus-item-card">
-              <h4 class="focus-card-title pink-cap-heading">WEB DEVELOPMENT</h4>
-              <p class="focus-card-desc">
-                I am interested in creating websites and web-based systems, especially designing interfaces and developing system functions.
-              </p>
-            </article>
-
-            <article class="sub-glass focus-item-card">
-              <h4 class="focus-card-title pink-cap-heading">APPLICATION DEVELOPMENT</h4>
-              <p class="focus-card-desc">
-                I enjoy exploring how to develop applications that are useful and make daily tasks easier.
-              </p>
-            </article>
-
-            <article class="sub-glass focus-item-card">
-              <h4 class="focus-card-title pink-cap-heading">CYBERSECURITY</h4>
-              <p class="focus-card-desc">
-                I am interested in learning how to protect systems, applications and user information from cyber threats.
-              </p>
-            </article>
+        <div class="focus-panel is-visible" id="panel-skills">
+          <div class="sub-glass focus-box">
+            <h3>Current Strengths</h3>
+            <p>
+              Familiar with developing web and mobile interfaces, structuring databases, and collaborating on software and community projects.
+            </p>
           </div>
         </div>
 
-        <div class="focus-panel" id="panel-skills">
-          <div class="skills-split-wrap">
-            <div class="skills-column">
-              <h4 class="skills-col-heading pink-cap-heading">TECHNICAL SKILLS</h4>
-              <div class="skills-cols-caption">
-                <span>Technical Skill</span>
-                <span>Self-Rated Level</span>
-              </div>
-              <div class="skill-ribbon-list">
-                <div class="skill-ribbon-row" style="--fill-w: 70%;">
-                  <span class="skill-left-name">HTML</span>
-                  <div class="skill-ribbon-track"><div class="skill-ribbon-bar"></div></div>
-                  <span class="skill-right-pct">70%</span>
-                </div>
-                <div class="skill-ribbon-row" style="--fill-w: 70%;">
-                  <span class="skill-left-name">CSS</span>
-                  <div class="skill-ribbon-track"><div class="skill-ribbon-bar"></div></div>
-                  <span class="skill-right-pct">70%</span>
-                </div>
-                <div class="skill-ribbon-row" style="--fill-w: 65%;">
-                  <span class="skill-left-name">PHP</span>
-                  <div class="skill-ribbon-track"><div class="skill-ribbon-bar"></div></div>
-                  <span class="skill-right-pct">65%</span>
-                </div>
-                <div class="skill-ribbon-row" style="--fill-w: 65%;">
-                  <span class="skill-left-name">MySQL</span>
-                  <div class="skill-ribbon-track"><div class="skill-ribbon-bar"></div></div>
-                  <span class="skill-right-pct">65%</span>
-                </div>
-                <div class="skill-ribbon-row" style="--fill-w: 50%;">
-                  <span class="skill-left-name">Java</span>
-                  <div class="skill-ribbon-track"><div class="skill-ribbon-bar"></div></div>
-                  <span class="skill-right-pct">50%</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="skills-center-divider" aria-hidden="true">
-              <span class="divider-pulse-line"></span>
-            </div>
-
-            <div class="skills-column">
-              <h4 class="skills-col-heading pink-cap-heading">PERSONAL SKILLS</h4>
-              <div class="skills-cols-caption">
-                <span>Personal Skill</span>
-                <span>Self-Rated Level</span>
-              </div>
-              <div class="skill-ribbon-list">
-                <div class="skill-ribbon-row" style="--fill-w: 90%;">
-                  <span class="skill-left-name">Teamwork</span>
-                  <div class="skill-ribbon-track"><div class="skill-ribbon-bar"></div></div>
-                  <span class="skill-right-pct">90%</span>
-                </div>
-                <div class="skill-ribbon-row" style="--fill-w: 90%;">
-                  <span class="skill-left-name">Communication</span>
-                  <div class="skill-ribbon-track"><div class="skill-ribbon-bar"></div></div>
-                  <span class="skill-right-pct">90%</span>
-                </div>
-                <div class="skill-ribbon-row" style="--fill-w: 70%;">
-                  <span class="skill-left-name">Problem-solving</span>
-                  <div class="skill-ribbon-track"><div class="skill-ribbon-bar"></div></div>
-                  <span class="skill-right-pct">70%</span>
-                </div>
-                <div class="skill-ribbon-row" style="--fill-w: 85%;">
-                  <span class="skill-left-name">Time Management</span>
-                  <div class="skill-ribbon-track"><div class="skill-ribbon-bar"></div></div>
-                  <span class="skill-right-pct">85%</span>
-                </div>
-                <div class="skill-ribbon-row" style="--fill-w: 75%;">
-                  <span class="skill-left-name">Adaptability</span>
-                  <div class="skill-ribbon-track"><div class="skill-ribbon-bar"></div></div>
-                  <span class="skill-right-pct">75%</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="focus-panel" id="panel-work">
-          <div class="work-split-wrap">
-            <div class="work-col work-col-left">
-              <h4 class="work-col-heading pink-cap-heading">TYPE OF WORK THAT INTERESTS ME</h4>
-              <div class="sub-glass work-content-box work-balanced-box">
-                <p class="work-paragraph">
-                  I have been interested in developing systems and applications since my first semester at university. As I learn more about software development throughout my studies, my interest continues to grow.
-                </p>
-                <p class="work-paragraph">
-                  I enjoy creating systems, designing user interfaces and seeing how my ideas gradually turn into working applications. I also feel excited when solving technical problems and improving system functionality.
-                </p>
-                <p class="work-paragraph">
-                  The more I explore software development, the more I enjoy the process of creating useful and user-friendly systems.
-                </p>
-              </div>
-            </div>
-
-            <div class="skills-center-divider work-center-divider" aria-hidden="true">
-              <span class="divider-pulse-line"></span>
-            </div>
-
-            <div class="work-col work-col-right">
-              <h4 class="work-col-heading pink-cap-heading">
-                INITIAL CAREER<br />
-                ASPIRATION
-              </h4>
-              <div class="sub-glass work-content-box work-balanced-box">
-                <h5 class="work-role-title pink-cap-heading">SOFTWARE DEVELOPER</h5>
-                <p class="work-paragraph">
-                  My initial career aspiration is to become a Software Developer. My interest in this career began when I entered university and started studying Software Development. As I gained more knowledge and experience through lectures, assignments and practical projects, I began to understand how to develop systems and applications independently.
-                </p>
-                <p class="work-paragraph">
-                  I feel a great sense of satisfaction whenever I successfully complete a system that I have developed myself. Although I know that my work still has room for improvement, every project motivates me to learn more, improve my skills and create better systems.
-                </p>
-                <p class="work-paragraph">
-                  I hope that one day I will become a successful and professional software developer who works with integrity, responsibility and dedication. I will continue learning and improving myself to achieve this dream.
-                </p>
-              </div>
-            </div>
+        <div class="focus-panel" id="panel-gaps">
+          <div class="sub-glass focus-box">
+            <h3>Areas to Strengthen</h3>
+            <p>
+              Expanding practical knowledge in secure coding practices, threat/vulnerability identification, and security testing across applications.
+            </p>
           </div>
         </div>
       </section>
@@ -340,556 +106,49 @@
       <!-- 4. CAREER -->
       <section class="glass-card career-shell-card" id="sec-career">
         <div class="section-head">
-          <span class="sec-badge">CAREER PATHWAY</span>
+          <span class="sec-badge">CAREER EXPLORATION</span>
           <h2>Career Direction &amp; Pathways</h2>
         </div>
 
-        <div class="focus-tabs-row career-top-tabs" role="tablist" aria-label="Career sections">
-          <button type="button" class="focus-pill-btn is-active" data-target="panel-exploration">
-            Career
-          </button>
-          <button type="button" class="focus-pill-btn" data-target="panel-selected">
-            Selected Career
-          </button>
-          <button type="button" class="focus-pill-btn" data-target="panel-prospects">
-            Future Prospects
-          </button>
+        <div class="career-top-tabs">
+          <button type="button" class="focus-pill-btn is-active" data-target="panel-role-overview">Target Role</button>
+          <button type="button" class="focus-pill-btn" data-target="panel-role-fit">Role Alignment</button>
         </div>
 
-        <div class="focus-panel is-visible" id="panel-exploration">
-          <div class="career-panel-stack">
-            <article class="sub-glass career-role-card">
-              <div class="role-header">
-                <span class="role-num">01</span>
-                <div>
-                  <h3 class="pink-cap-heading">SECURE SOFTWARE DEVELOPER</h3>
-                  <p class="role-subtitle">Building resilient applications from the ground up with security embedded in every stage.</p>
-                </div>
-              </div>
-
-              <div class="career-table-wrap">
-                <table class="career-spec-table">
-                  <thead>
-                    <tr>
-                      <th>Category</th>
-                      <th>Description</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td><strong>Job Title</strong></td>
-                      <td>Secure Software Developer</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Main Responsibilities</strong></td>
-                      <td>Develop secure software, apply secure coding practices, identify vulnerabilities and fix security issues.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Technical Skills</strong></td>
-                      <td>Java, Python, PHP, MySQL, Git and secure coding.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Personal/Professional Skills</strong></td>
-                      <td>Problem-solving, teamwork, communication, creativity and attention to detail.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Qualifications/Certifications</strong></td>
-                      <td>Bachelor's Degree in Computer Science or Software Engineering. Certifications such as CSSLP or CompTIA Security+ can be beneficial.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Possible Industries</strong></td>
-                      <td>Software companies, banking, healthcare, government and IT companies.</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="progression-box">
-                <h4 class="progression-title pink-cap-heading">CAREER PROGRESSION</h4>
-                <div class="progression-track">
-                  <div class="prog-step">Junior Software Developer</div>
-                  <span class="prog-arrow" aria-hidden="true">
-                    <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#7f1d1d" />
-                      <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#b91c1c" />
-                      <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#dc2626" />
-                      <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#ef4444" />
-                      <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#fca5a5" />
-                    </svg>
-                  </span>
-                  <div class="prog-step">Secure Software Developer</div>
-                  <span class="prog-arrow" aria-hidden="true">
-                    <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#7f1d1d" />
-                      <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#b91c1c" />
-                      <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#dc2626" />
-                      <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#ef4444" />
-                      <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#fca5a5" />
-                    </svg>
-                  </span>
-                  <div class="prog-step">Senior Developer</div>
-                  <span class="prog-arrow" aria-hidden="true">
-                    <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#7f1d1d" />
-                      <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#b91c1c" />
-                      <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#dc2626" />
-                      <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#ef4444" />
-                      <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#fca5a5" />
-                    </svg>
-                  </span>
-                  <div class="prog-step">Software Security Engineer</div>
-                  <span class="prog-arrow" aria-hidden="true">
-                    <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#7f1d1d" />
-                      <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#b91c1c" />
-                      <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#dc2626" />
-                      <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#ef4444" />
-                      <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#fca5a5" />
-                    </svg>
-                  </span>
-                  <div class="prog-step">Security Architect</div>
-                </div>
-              </div>
-            </article>
-
-            <article class="sub-glass career-role-card">
-              <div class="role-header">
-                <span class="role-num">02</span>
-                <div>
-                  <h3 class="pink-cap-heading">WEB APPLICATION SECURITY SPECIALIST</h3>
-                  <p class="role-subtitle">Identifying web weaknesses, mitigating attacks, and safeguarding sensitive user data.</p>
-                </div>
-              </div>
-
-              <div class="career-table-wrap">
-                <table class="career-spec-table">
-                  <thead>
-                    <tr>
-                      <th>Category</th>
-                      <th>Description</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td><strong>Job Title</strong></td>
-                      <td>Web Application Security Specialist</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Main Responsibilities</strong></td>
-                      <td>Test web applications for vulnerabilities (such as SQL injection, XSS, and broken access control), review authentication and session handling, and recommend remediation steps.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Technical Skills</strong></td>
-                      <td>HTTP/HTTPS, web architectures, SQL, PHP/JavaScript, OWASP Top 10 awareness, and basic security scanning tools.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Personal/Professional Skills</strong></td>
-                      <td>Analytical thinking, attention to detail, clear reporting, and ethical judgment.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Qualifications/Certifications</strong></td>
-                      <td>Bachelor's Degree in Computer Science or Cybersecurity. Certifications such as CompTIA Security+ or web security training credentials add value.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Possible Industries</strong></td>
-                      <td>E-commerce, fintech, banking, healthcare, and managed security service providers.</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="progression-box">
-                <h4 class="progression-title pink-cap-heading">CAREER PROGRESSION</h4>
-                <div class="progression-track">
-                  <div class="prog-step">Junior Security Analyst</div>
-                  <span class="prog-arrow" aria-hidden="true">
-                    <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#7f1d1d" />
-                      <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#b91c1c" />
-                      <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#dc2626" />
-                      <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#ef4444" />
-                      <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#fca5a5" />
-                    </svg>
-                  </span>
-                  <div class="prog-step">Web Application Security Specialist</div>
-                  <span class="prog-arrow" aria-hidden="true">
-                    <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#7f1d1d" />
-                      <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#b91c1c" />
-                      <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#dc2626" />
-                      <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#ef4444" />
-                      <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#fca5a5" />
-                    </svg>
-                  </span>
-                  <div class="prog-step">Application Security Engineer</div>
-                  <span class="prog-arrow" aria-hidden="true">
-                    <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#7f1d1d" />
-                      <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#b91c1c" />
-                      <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#dc2626" />
-                      <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#ef4444" />
-                      <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#fca5a5" />
-                    </svg>
-                  </span>
-                  <div class="prog-step">Lead Security Consultant</div>
-                </div>
-              </div>
-            </article>
-
-            <article class="sub-glass career-role-card">
-              <div class="role-header">
-                <span class="role-num">03</span>
-                <div>
-                  <h3 class="pink-cap-heading">APPLICATION SECURITY ENGINEER</h3>
-                  <p class="role-subtitle">Integrating security controls, threat modeling, and automated checks into software delivery pipelines.</p>
-                </div>
-              </div>
-
-              <div class="career-table-wrap">
-                <table class="career-spec-table">
-                  <thead>
-                    <tr>
-                      <th>Category</th>
-                      <th>Description</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td><strong>Job Title</strong></td>
-                      <td>Application Security Engineer</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Main Responsibilities</strong></td>
-                      <td>Perform threat modeling, integrate static/dynamic security testing in CI/CD workflows, enforce API and secrets protection, and guide development teams on secure design.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Technical Skills</strong></td>
-                      <td>Secure SDLC, API security, Git/CI-CD basics, cryptography fundamentals, and application architecture review.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Personal/Professional Skills</strong></td>
-                      <td>Cross-team collaboration, problem-solving, adaptability, and technical communication.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Qualifications/Certifications</strong></td>
-                      <td>Bachelor's Degree in Computer Science or related field. Relevant industry certifications and hands-on secure project portfolios strengthen candidacy.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Possible Industries</strong></td>
-                      <td>Cloud platforms, enterprise software, banking, telecommunications, and government agencies.</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="progression-box">
-                <h4 class="progression-title pink-cap-heading">CAREER PROGRESSION</h4>
-                <div class="progression-track">
-                  <div class="prog-step">Software / QA Engineer</div>
-                  <span class="prog-arrow" aria-hidden="true">
-                    <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#7f1d1d" />
-                      <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#b91c1c" />
-                      <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#dc2626" />
-                      <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#ef4444" />
-                      <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#fca5a5" />
-                    </svg>
-                  </span>
-                  <div class="prog-step">Application Security Engineer</div>
-                  <span class="prog-arrow" aria-hidden="true">
-                    <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#7f1d1d" />
-                      <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#b91c1c" />
-                      <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#dc2626" />
-                      <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#ef4444" />
-                      <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#fca5a5" />
-                    </svg>
-                  </span>
-                  <div class="prog-step">Senior AppSec Engineer</div>
-                  <span class="prog-arrow" aria-hidden="true">
-                    <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#7f1d1d" />
-                      <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#b91c1c" />
-                      <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#dc2626" />
-                      <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#ef4444" />
-                      <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#fca5a5" />
-                    </svg>
-                  </span>
-                  <div class="prog-step">Security Architect</div>
-                </div>
-              </div>
-            </article>
+        <div class="focus-panel is-visible" id="panel-role-overview">
+          <div class="sub-glass focus-box">
+            <h3>Secure Software Developer</h3>
+            <p>
+              Focused on writing clean, resilient code, validating inputs, protecting user data, and mitigating common vulnerabilities throughout the software development lifecycle.
+            </p>
           </div>
         </div>
 
-        <div class="focus-panel" id="panel-selected">
-          <div class="career-panel-stack">
-            <div class="selected-banner-note sub-glass">
-              <strong class="pink-cap-heading">SELECTED CAREER:</strong>
-              <span>Secure Software Developer</span>
-            </div>
-
-            <div class="sec-c-top-grid">
-              <article class="sub-glass sec-c-card">
-                <div class="sec-c-card-head">
-                  <span class="step-num">01</span>
-                  <h3 class="pink-cap-heading">WHY I SELECTED THIS CAREER</h3>
-                </div>
-                <p class="sec-c-text">
-                  I selected Secure Software Developer because I am interested in programming and developing software applications. I want to create useful, reliable and secure systems while learning how to protect applications from cybersecurity threats.
-                </p>
-              </article>
-
-              <article class="sub-glass sec-c-card">
-                <div class="sec-c-card-head">
-                  <span class="step-num">02</span>
-                  <h3 class="pink-cap-heading">HOW IT RELATES TO MY INTERESTS</h3>
-                </div>
-                <p class="sec-c-text">
-                  This career relates to my interests in software development, web development and cybersecurity. I enjoy developing systems, solving technical problems and exploring new technologies. I am also interested in learning how to improve application security.
-                </p>
-              </article>
-
-              <article class="sub-glass sec-c-card">
-                <div class="sec-c-card-head">
-                  <span class="step-num">03</span>
-                  <h3 class="pink-cap-heading">HOW IT RELATES TO MY EXISTING ACADEMIC BACKGROUND</h3>
-                </div>
-                <p class="sec-c-text">
-                  I am currently pursuing a Bachelor of Computer Science (Software Development) with Honours at Universiti Sultan Zainal Abidin (UniSZA). Through my studies, I have gained basic knowledge of HTML, CSS, PHP and MySQL. I also have experience developing web systems and mobile applications through university projects.
-                </p>
-              </article>
-            </div>
-
-            <div class="sec-c-bottom-grid">
-              <article class="sub-glass sec-c-card">
-                <div class="sec-c-card-head">
-                  <span class="step-num">04</span>
-                  <h3 class="pink-cap-heading">RELEVANCE TO NETWORK SECURITY</h3>
-                </div>
-                <p class="sec-c-text">
-                  Network security is important in software development because applications communicate with users, servers and databases through networks. Secure Software Developers need to understand security practices to protect data and prevent unauthorised access.
-                </p>
-                <p class="sec-c-sublabel">Some examples of network and application security include:</p>
-
-                <div class="sec-pillar-list">
-                  <div class="sec-pillar-item">
-                    <div>
-                      <strong>Secure Coding</strong>
-                      <p>Writing secure code to prevent software vulnerabilities.</p>
-                    </div>
-                  </div>
-                  <div class="sec-pillar-item">
-                    <div>
-                      <strong>Authentication</strong>
-                      <p>Ensuring only authorised users can access the system.</p>
-                    </div>
-                  </div>
-                  <div class="sec-pillar-item">
-                    <div>
-                      <strong>API Security</strong>
-                      <p>Protecting data exchanged between applications and servers.</p>
-                    </div>
-                  </div>
-                  <div class="sec-pillar-item">
-                    <div>
-                      <strong>Data Protection</strong>
-                      <p>Protecting sensitive user information from unauthorised access.</p>
-                    </div>
-                  </div>
-                  <div class="sec-pillar-item">
-                    <div>
-                      <strong>Application Vulnerabilities</strong>
-                      <p>Identifying and fixing security weaknesses such as SQL Injection.</p>
-                    </div>
-                  </div>
-                  <div class="sec-pillar-item">
-                    <div>
-                      <strong>Secure Communication</strong>
-                      <p>Using HTTPS and encryption to protect data transmitted over networks.</p>
-                    </div>
-                  </div>
-                </div>
-              </article>
-
-              <article class="sub-glass sec-c-card">
-                <div class="sec-c-card-head">
-                  <span class="step-num">05</span>
-                  <h3 class="pink-cap-heading">SECURITY RESPONSIBILITIES</h3>
-                </div>
-                <p class="sec-c-text">
-                  As a Secure Software Developer, my security responsibilities may include:
-                </p>
-                <ul class="clean-list sec-resp-list">
-                  <li>Applying secure coding practices during software development.</li>
-                  <li>Implementing secure authentication and access control.</li>
-                  <li>Protecting sensitive user information.</li>
-                  <li>Identifying and fixing application vulnerabilities.</li>
-                  <li>Performing security testing.</li>
-                  <li>Ensuring secure communication between applications and servers.</li>
-                </ul>
-              </article>
-            </div>
-
-            <article class="sub-glass sec-c-conclusion">
-              <div class="sec-c-card-head">
-                <h3 class="pink-cap-heading">CONCLUSION</h3>
-              </div>
-              <p class="sec-c-text">
-                In conclusion, becoming a Secure Software Developer will allow me to combine my interest in software development with cybersecurity knowledge. I aim to improve my programming and security skills to develop reliable and secure software applications in the future.
-              </p>
-            </article>
-          </div>
-        </div>
-
-        <div class="focus-panel" id="panel-prospects">
-          <div class="career-panel-stack">
-            <div class="selected-banner-note sub-glass">
-              <strong class="pink-cap-heading">SELECTED CAREER:</strong>
-              <span>Secure Software Developer</span>
-            </div>
-
-            <article class="sub-glass sec-d-block">
-              <div class="sec-d-topic-header">
-                <span class="step-num">01</span>
-                <h3 class="pink-cap-heading">ARTIFICIAL INTELLIGENCE (AI)</h3>
-              </div>
-
-              <div class="sec-d-split">
-                <div class="sec-d-col">
-                  <div class="sec-d-heading-box pink-cap-heading">FUTURE IMPACT</div>
-                  <div class="sec-d-impact-box">
-                    <p>
-                      AI can help Secure Software Developers analyse code, detect software vulnerabilities and improve security testing. In the future, developers may use AI tools to develop and secure applications more efficiently.
-                    </p>
-                  </div>
-                </div>
-
-                <div class="sec-d-col">
-                  <div class="sec-d-heading-box pink-cap-heading">PREPARATION &amp; LEARNING</div>
-                  <div class="sec-d-prep-box">
-                    <p>
-                      Building strong fundamentals in programming, software testing, and secure coding while learning how AI-assisted tools support vulnerability review without replacing human verification.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </article>
-
-            <article class="sub-glass sec-d-block">
-              <div class="sec-d-topic-header">
-                <span class="step-num">02</span>
-                <h3 class="pink-cap-heading">CLOUD &amp; DEVSECOPS PRACTICES</h3>
-              </div>
-
-              <div class="sec-d-split">
-                <div class="sec-d-col">
-                  <div class="sec-d-heading-box pink-cap-heading">FUTURE IMPACT</div>
-                  <div class="sec-d-impact-box">
-                    <p>
-                      As more applications run in the cloud, security checks are increasingly automated across deployment pipelines to catch misconfigurations and flaws earlier.
-                    </p>
-                  </div>
-                </div>
-
-                <div class="sec-d-col">
-                  <div class="sec-d-heading-box pink-cap-heading">PREPARATION &amp; LEARNING</div>
-                  <div class="sec-d-prep-box">
-                    <p>
-                      Practising version control with Git, understanding cloud hosting and configuration basics, and developing structured habits for testing and documentation.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </article>
+        <div class="focus-panel" id="panel-role-fit">
+          <div class="sub-glass focus-box">
+            <h3>Connecting Software Development &amp; Security</h3>
+            <p>
+              Combining web/mobile development experience with security awareness helps prevent flaws early rather than treating security as an afterthought.
+            </p>
           </div>
         </div>
       </section>
 
-      <!-- 5. GROWTH -->
+      <!-- 5. GROWTH / ACTION PLAN & REFLECTION -->
       <section class="glass-card growth-shell-card" id="sec-growth">
         <div class="section-head">
-          <span class="sec-badge">GROWTH ROADMAP</span>
-          <h2>Skills, Career Plan &amp; Reflection</h2>
+          <span class="sec-badge">ROADMAP &amp; REFLECTION</span>
+          <h2>Action Plan &amp; Reflection</h2>
         </div>
 
-        <div class="focus-tabs-row growth-top-tabs" role="tablist" aria-label="Growth sections">
-          <button type="button" class="focus-pill-btn is-active" data-target="panel-skills-gaps">
-            Skills &amp; Gaps
-          </button>
-          <button type="button" class="focus-pill-btn" data-target="panel-career-plan">
-            Career Plan
-          </button>
-          <button type="button" class="focus-pill-btn" data-target="panel-reflection">
-            Reflection
-          </button>
+        <div class="growth-top-tabs">
+          <button type="button" class="focus-pill-btn is-active" data-target="panel-self-assess">Self-Assessment</button>
+          <button type="button" class="focus-pill-btn" data-target="panel-career-plan">Action Plan</button>
+          <button type="button" class="focus-pill-btn" data-target="panel-reflection">Reflection</button>
         </div>
 
-        <div class="focus-panel is-visible" id="panel-skills-gaps">
+        <div class="focus-panel is-visible" id="panel-self-assess">
           <div class="career-panel-stack">
-            <div class="selected-banner-note sub-glass">
-              <strong class="pink-cap-heading">SELECTED CAREER:</strong>
-              <span>Secure Software Developer</span>
-            </div>
-
-            <article class="sub-glass growth-table-card">
-              <div class="sec-c-card-head">
-                <span class="step-num">01</span>
-                <h3 class="pink-cap-heading">SKILLS ASSESSMENT FOR SECURE SOFTWARE DEVELOPER</h3>
-              </div>
-
-              <div class="career-table-wrap">
-                <table class="career-spec-table growth-matrix-table">
-                  <thead>
-                    <tr>
-                      <th>Skill / Competency</th>
-                      <th>Current Level / Evidence</th>
-                      <th>Gap Level</th>
-                      <th>What Needs Improvement</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td><strong>Programming (HTML, CSS, PHP, MySQL, Java)</strong></td>
-                      <td>Basic to intermediate knowledge gained through university coursework and project development.</td>
-                      <td><span class="gap-pill gap-minor">Minor Gap</span></td>
-                      <td>Improve coding proficiency and write cleaner, more structured code.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Secure Coding Practices</strong></td>
-                      <td>Basic understanding of application security concepts.</td>
-                      <td><span class="gap-pill gap-moderate">Moderate Gap</span></td>
-                      <td>Learn how to write secure code and prevent vulnerabilities such as SQL Injection.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Vulnerability Assessment &amp; Security Testing</strong></td>
-                      <td>Limited practical experience in testing applications for security weaknesses.</td>
-                      <td><span class="gap-pill gap-major">Major Gap</span></td>
-                      <td>Learn security testing techniques and tools to identify application vulnerabilities.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Authentication &amp; Access Control</strong></td>
-                      <td>Basic understanding from system development coursework.</td>
-                      <td><span class="gap-pill gap-moderate">Moderate Gap</span></td>
-                      <td>Learn how to implement stronger authentication and access control mechanisms.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Problem-Solving &amp; Analytical Skills</strong></td>
-                      <td>Developed through debugging, assignments and system development projects.</td>
-                      <td><span class="gap-pill gap-minor">Minor Gap</span></td>
-                      <td>Improve analytical skills to identify and resolve security issues effectively.</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Teamwork &amp; Communication</strong></td>
-                      <td>Demonstrated through group assignments and university projects.</td>
-                      <td><span class="gap-pill gap-minor">Minor Gap</span></td>
-                      <td>Continue practising clear technical communication in team environments.</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </article>
-
             <article class="sub-glass sec-c-conclusion">
               <div class="sec-c-card-head">
                 <h3 class="pink-cap-heading">REFLECTION</h3>
@@ -1243,13 +502,14 @@
 
           <!-- 02. CERTIFICATES -->
           <div class="ev-panel" id="ev-panel-certificates">
+            <!-- COURSERA (11 SIJIL) -->
             <div class="ev-cert-view is-active" id="cert-view-coursera">
               <div class="ev-card-header">
                 <span class="ev-pill-tag">CERTIFICATES · COURSERA</span>
                 <h3>COURSERA Certificates</h3>
               </div>
               <p class="ev-card-desc">
-                Klik mana-mana kad sijil untuk lihat paparan penuh. Maklumat sijil boleh dikemas kini kemudian.
+                Klik mana-mana kad sijil untuk lihat paparan penuh.
               </p>
 
               <div class="ev-cert-grid">
@@ -1259,12 +519,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/Coursera1.png,images/Coursera2.png,images/Coursera3.png,images/Coursera4.png,images/Coursera5.png,images/Coursera6.png,images/Coursera7.png,images/Coursera8.png,images/Coursera9.png,images/Coursera10.png,images/Coursera11.png"
                     data-start="0"
-                    data-caption="COURSERA Certificate 01"
-                    aria-label="Open COURSERA Certificate 01 in large view"
+                    data-caption="Google AI Essentials"
+                    aria-label="Open Google AI Essentials certificate in large view"
                   >
                     <img
                       src="images/Coursera1.png"
-                      alt="COURSERA Certificate 01"
+                      alt="Google AI Essentials"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1274,9 +534,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 01</h4>
+                    <h4 class="ev-cert-title">Google AI Essentials</h4>
                     <p class="ev-cert-sub">Issued by: Coursera</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 13 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1286,12 +546,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/Coursera1.png,images/Coursera2.png,images/Coursera3.png,images/Coursera4.png,images/Coursera5.png,images/Coursera6.png,images/Coursera7.png,images/Coursera8.png,images/Coursera9.png,images/Coursera10.png,images/Coursera11.png"
                     data-start="1"
-                    data-caption="COURSERA Certificate 02"
-                    aria-label="Open COURSERA Certificate 02 in large view"
+                    data-caption="Google Prompting Essential"
+                    aria-label="Open Google Prompting Essential certificate in large view"
                   >
                     <img
                       src="images/Coursera2.png"
-                      alt="COURSERA Certificate 02"
+                      alt="Google Prompting Essential"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1301,9 +561,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 02</h4>
+                    <h4 class="ev-cert-title">Google Prompting Essential</h4>
                     <p class="ev-cert-sub">Issued by: Coursera</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 12 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1313,12 +573,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/Coursera1.png,images/Coursera2.png,images/Coursera3.png,images/Coursera4.png,images/Coursera5.png,images/Coursera6.png,images/Coursera7.png,images/Coursera8.png,images/Coursera9.png,images/Coursera10.png,images/Coursera11.png"
                     data-start="2"
-                    data-caption="COURSERA Certificate 03"
-                    aria-label="Open COURSERA Certificate 03 in large view"
+                    data-caption="Use AI Responsibly"
+                    aria-label="Open Use AI Responsibly certificate in large view"
                   >
                     <img
                       src="images/Coursera3.png"
-                      alt="COURSERA Certificate 03"
+                      alt="Use AI Responsibly"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1328,9 +588,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 03</h4>
+                    <h4 class="ev-cert-title">Use AI Responsibly</h4>
                     <p class="ev-cert-sub">Issued by: Coursera</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 13 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1340,12 +600,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/Coursera1.png,images/Coursera2.png,images/Coursera3.png,images/Coursera4.png,images/Coursera5.png,images/Coursera6.png,images/Coursera7.png,images/Coursera8.png,images/Coursera9.png,images/Coursera10.png,images/Coursera11.png"
                     data-start="3"
-                    data-caption="COURSERA Certificate 04"
-                    aria-label="Open COURSERA Certificate 04 in large view"
+                    data-caption="Use AI as a Creative or Expert Partner"
+                    aria-label="Open Use AI as a Creative or Expert Partner certificate in large view"
                   >
                     <img
                       src="images/Coursera4.png"
-                      alt="COURSERA Certificate 04"
+                      alt="Use AI as a Creative or Expert Partner"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1355,9 +615,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 04</h4>
+                    <h4 class="ev-cert-title">Use AI as a Creative or Expert Partner</h4>
                     <p class="ev-cert-sub">Issued by: Coursera</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 12 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1367,12 +627,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/Coursera1.png,images/Coursera2.png,images/Coursera3.png,images/Coursera4.png,images/Coursera5.png,images/Coursera6.png,images/Coursera7.png,images/Coursera8.png,images/Coursera9.png,images/Coursera10.png,images/Coursera11.png"
                     data-start="4"
-                    data-caption="COURSERA Certificate 05"
-                    aria-label="Open COURSERA Certificate 05 in large view"
+                    data-caption="Stay Ahead of the AI Curve"
+                    aria-label="Open Stay Ahead of the AI Curve certificate in large view"
                   >
                     <img
                       src="images/Coursera5.png"
-                      alt="COURSERA Certificate 05"
+                      alt="Stay Ahead of the AI Curve"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1382,9 +642,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 05</h4>
+                    <h4 class="ev-cert-title">Stay Ahead of the AI Curve</h4>
                     <p class="ev-cert-sub">Issued by: Coursera</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 13 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1394,12 +654,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/Coursera1.png,images/Coursera2.png,images/Coursera3.png,images/Coursera4.png,images/Coursera5.png,images/Coursera6.png,images/Coursera7.png,images/Coursera8.png,images/Coursera9.png,images/Coursera10.png,images/Coursera11.png"
                     data-start="5"
-                    data-caption="COURSERA Certificate 06"
-                    aria-label="Open COURSERA Certificate 06 in large view"
+                    data-caption="Design Prompts for Everyday Work Tasks"
+                    aria-label="Open Design Prompts for Everyday Work Tasks certificate in large view"
                   >
                     <img
                       src="images/Coursera6.png"
-                      alt="COURSERA Certificate 06"
+                      alt="Design Prompts for Everyday Work Tasks"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1409,9 +669,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 06</h4>
+                    <h4 class="ev-cert-title">Design Prompts for Everyday Work Tasks</h4>
                     <p class="ev-cert-sub">Issued by: Coursera</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 12 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1421,12 +681,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/Coursera1.png,images/Coursera2.png,images/Coursera3.png,images/Coursera4.png,images/Coursera5.png,images/Coursera6.png,images/Coursera7.png,images/Coursera8.png,images/Coursera9.png,images/Coursera10.png,images/Coursera11.png"
                     data-start="6"
-                    data-caption="COURSERA Certificate 07"
-                    aria-label="Open COURSERA Certificate 07 in large view"
+                    data-caption="Discover the Art of Prompting"
+                    aria-label="Open Discover the Art of Prompting certificate in large view"
                   >
                     <img
                       src="images/Coursera7.png"
-                      alt="COURSERA Certificate 07"
+                      alt="Discover the Art of Prompting"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1436,9 +696,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 07</h4>
+                    <h4 class="ev-cert-title">Discover the Art of Prompting</h4>
                     <p class="ev-cert-sub">Issued by: Coursera</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 12 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1448,12 +708,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/Coursera1.png,images/Coursera2.png,images/Coursera3.png,images/Coursera4.png,images/Coursera5.png,images/Coursera6.png,images/Coursera7.png,images/Coursera8.png,images/Coursera9.png,images/Coursera10.png,images/Coursera11.png"
                     data-start="7"
-                    data-caption="COURSERA Certificate 08"
-                    aria-label="Open COURSERA Certificate 08 in large view"
+                    data-caption="Introduction to AI"
+                    aria-label="Open Introduction to AI certificate in large view"
                   >
                     <img
                       src="images/Coursera8.png"
-                      alt="COURSERA Certificate 08"
+                      alt="Introduction to AI"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1463,9 +723,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 08</h4>
+                    <h4 class="ev-cert-title">Introduction to AI</h4>
                     <p class="ev-cert-sub">Issued by: Coursera</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 12 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1475,12 +735,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/Coursera1.png,images/Coursera2.png,images/Coursera3.png,images/Coursera4.png,images/Coursera5.png,images/Coursera6.png,images/Coursera7.png,images/Coursera8.png,images/Coursera9.png,images/Coursera10.png,images/Coursera11.png"
                     data-start="8"
-                    data-caption="COURSERA Certificate 09"
-                    aria-label="Open COURSERA Certificate 09 in large view"
+                    data-caption="Maximize Productivity With AI Tools"
+                    aria-label="Open Maximize Productivity With AI Tools certificate in large view"
                   >
                     <img
                       src="images/Coursera9.png"
-                      alt="COURSERA Certificate 09"
+                      alt="Maximize Productivity With AI Tools"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1490,9 +750,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 09</h4>
+                    <h4 class="ev-cert-title">Maximize Productivity With AI Tools</h4>
                     <p class="ev-cert-sub">Issued by: Coursera</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 13 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1502,12 +762,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/Coursera1.png,images/Coursera2.png,images/Coursera3.png,images/Coursera4.png,images/Coursera5.png,images/Coursera6.png,images/Coursera7.png,images/Coursera8.png,images/Coursera9.png,images/Coursera10.png,images/Coursera11.png"
                     data-start="9"
-                    data-caption="COURSERA Certificate 10"
-                    aria-label="Open COURSERA Certificate 10 in large view"
+                    data-caption="Speed Up Data Analysis and Presentation Building"
+                    aria-label="Open Speed Up Data Analysis and Presentation Building certificate in large view"
                   >
                     <img
                       src="images/Coursera10.png"
-                      alt="COURSERA Certificate 10"
+                      alt="Speed Up Data Analysis and Presentation Building"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1517,9 +777,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 10</h4>
+                    <h4 class="ev-cert-title">Speed Up Data Analysis and Presentation Building</h4>
                     <p class="ev-cert-sub">Issued by: Coursera</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 12 Nov</span>
                   </div>
                 </article>
 
@@ -1529,12 +789,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/Coursera1.png,images/Coursera2.png,images/Coursera3.png,images/Coursera4.png,images/Coursera5.png,images/Coursera6.png,images/Coursera7.png,images/Coursera8.png,images/Coursera9.png,images/Coursera10.png,images/Coursera11.png"
                     data-start="10"
-                    data-caption="COURSERA Certificate 11"
-                    aria-label="Open COURSERA Certificate 11 in large view"
+                    data-caption="Start Writing Prompts like a Pro"
+                    aria-label="Open Start Writing Prompts like a Pro certificate in large view"
                   >
                     <img
                       src="images/Coursera11.png"
-                      alt="COURSERA Certificate 11"
+                      alt="Start Writing Prompts like a Pro"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1544,21 +804,22 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 11</h4>
+                    <h4 class="ev-cert-title">Start Writing Prompts like a Pro</h4>
                     <p class="ev-cert-sub">Issued by: Coursera</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 12 Nov 2026</span>
                   </div>
                 </article>
               </div>
             </div>
 
+            <!-- IBM (21 SIJIL) -->
             <div class="ev-cert-view" id="cert-view-ibm">
               <div class="ev-card-header">
                 <span class="ev-pill-tag">CERTIFICATES · IBM</span>
                 <h3>IBM Certificates</h3>
               </div>
               <p class="ev-card-desc">
-                Klik mana-mana kad sijil untuk lihat paparan penuh. Maklumat sijil boleh dikemas kini kemudian.
+                Klik mana-mana kad sijil untuk lihat paparan penuh.
               </p>
 
               <div class="ev-cert-grid">
@@ -1568,12 +829,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="0"
-                    data-caption="IBM Certificate 01"
-                    aria-label="Open IBM Certificate 01 in large view"
+                    data-caption="Web Development Fundamentals – Badge"
+                    aria-label="Open Web Development Fundamentals – Badge certificate in large view"
                   >
                     <img
                       src="images/IBM1.png"
-                      alt="IBM Certificate 01"
+                      alt="Web Development Fundamentals – Badge"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1583,9 +844,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 01</h4>
+                    <h4 class="ev-cert-title">Web Development Fundamentals – Badge</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1595,12 +856,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="1"
-                    data-caption="IBM Certificate 02"
-                    aria-label="Open IBM Certificate 02 in large view"
+                    data-caption="AI Enabled Applications for Customer Service – Badge"
+                    aria-label="Open AI Enabled Applications for Customer Service – Badge certificate in large view"
                   >
                     <img
                       src="images/IBM2.png"
-                      alt="IBM Certificate 02"
+                      alt="AI Enabled Applications for Customer Service – Badge"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1610,9 +871,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 02</h4>
+                    <h4 class="ev-cert-title">AI Enabled Applications for Customer Service – Badge</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1622,12 +883,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="2"
-                    data-caption="IBM Certificate 03"
-                    aria-label="Open IBM Certificate 03 in large view"
+                    data-caption="AI Fundamentals Language and Vision in AI – Badge"
+                    aria-label="Open AI Fundamentals Language and Vision in AI – Badge certificate in large view"
                   >
                     <img
                       src="images/IBM3.png"
-                      alt="IBM Certificate 03"
+                      alt="AI Fundamentals Language and Vision in AI – Badge"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1637,9 +898,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 03</h4>
+                    <h4 class="ev-cert-title">AI Fundamentals Language and Vision in AI – Badge</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 27 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1649,12 +910,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="3"
-                    data-caption="IBM Certificate 04"
-                    aria-label="Open IBM Certificate 04 in large view"
+                    data-caption="AI-Enabled Applications for Customer Service"
+                    aria-label="Open AI-Enabled Applications for Customer Service certificate in large view"
                   >
                     <img
                       src="images/IBM4.png"
-                      alt="IBM Certificate 04"
+                      alt="AI-Enabled Applications for Customer Service"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1664,9 +925,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 04</h4>
+                    <h4 class="ev-cert-title">AI-Enabled Applications for Customer Service</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1676,12 +937,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="4"
-                    data-caption="IBM Certificate 05"
-                    aria-label="Open IBM Certificate 05 in large view"
+                    data-caption="AI-Powered Chatbots"
+                    aria-label="Open AI-Powered Chatbots certificate in large view"
                   >
                     <img
                       src="images/IBM5.png"
-                      alt="IBM Certificate 05"
+                      alt="AI-Powered Chatbots"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1691,9 +952,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 05</h4>
+                    <h4 class="ev-cert-title">AI-Powered Chatbots</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1703,12 +964,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="5"
-                    data-caption="IBM Certificate 06"
-                    aria-label="Open IBM Certificate 06 in large view"
+                    data-caption="AI-Powered Ticket Routing and Recommendation System"
+                    aria-label="Open AI-Powered Ticket Routing and Recommendation System certificate in large view"
                   >
                     <img
                       src="images/IBM6.png"
-                      alt="IBM Certificate 06"
+                      alt="AI-Powered Ticket Routing and Recommendation System"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1718,9 +979,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 06</h4>
+                    <h4 class="ev-cert-title">AI-Powered Ticket Routing and Recommendation System</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1730,12 +991,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="6"
-                    data-caption="IBM Certificate 07"
-                    aria-label="Open IBM Certificate 07 in large view"
+                    data-caption="Knowledge Management Systems and Customer Analytics"
+                    aria-label="Open Knowledge Management Systems and Customer Analytics certificate in large view"
                   >
                     <img
                       src="images/IBM7.png"
-                      alt="IBM Certificate 07"
+                      alt="Knowledge Management Systems and Customer Analytics"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1745,9 +1006,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 07</h4>
+                    <h4 class="ev-cert-title">Knowledge Management Systems and Customer Analytics</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1757,12 +1018,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="7"
-                    data-caption="IBM Certificate 08"
-                    aria-label="Open IBM Certificate 08 in large view"
+                    data-caption="AI Fundamentals Language and Vision in AI"
+                    aria-label="Open AI Fundamentals Language and Vision in AI certificate in large view"
                   >
                     <img
                       src="images/IBM8.png"
-                      alt="IBM Certificate 08"
+                      alt="AI Fundamentals Language and Vision in AI"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1772,9 +1033,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 08</h4>
+                    <h4 class="ev-cert-title">AI Fundamentals Language and Vision in AI</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 27 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1784,12 +1045,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="8"
-                    data-caption="IBM Certificate 09"
-                    aria-label="Open IBM Certificate 09 in large view"
+                    data-caption="AI in the Real World"
+                    aria-label="Open AI in the Real World certificate in large view"
                   >
                     <img
                       src="images/IBM9.png"
-                      alt="IBM Certificate 09"
+                      alt="AI in the Real World"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1799,9 +1060,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 09</h4>
+                    <h4 class="ev-cert-title">AI in the Real World</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 27 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1811,12 +1072,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="9"
-                    data-caption="IBM Certificate 10"
-                    aria-label="Open IBM Certificate 10 in large view"
+                    data-caption="Computer Vision"
+                    aria-label="Open Computer Vision certificate in large view"
                   >
                     <img
                       src="images/IBM10.png"
-                      alt="IBM Certificate 10"
+                      alt="Computer Vision"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1826,9 +1087,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 10</h4>
+                    <h4 class="ev-cert-title">Computer Vision</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 27 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1838,12 +1099,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="10"
-                    data-caption="IBM Certificate 11"
-                    aria-label="Open IBM Certificate 11 in large view"
+                    data-caption="Natural and Artificial Language Processing"
+                    aria-label="Open Natural and Artificial Language Processing certificate in large view"
                   >
                     <img
                       src="images/IBM11.png"
-                      alt="IBM Certificate 11"
+                      alt="Natural and Artificial Language Processing"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1853,9 +1114,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 11</h4>
+                    <h4 class="ev-cert-title">Natural and Artificial Language Processing</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 27 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1865,12 +1126,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="11"
-                    data-caption="IBM Certificate 12"
-                    aria-label="Open IBM Certificate 12 in large view"
+                    data-caption="Your Future in AI"
+                    aria-label="Open Your Future in AI certificate in large view"
                   >
                     <img
                       src="images/IBM12.png"
-                      alt="IBM Certificate 12"
+                      alt="Your Future in AI"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1880,9 +1141,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 12</h4>
+                    <h4 class="ev-cert-title">Your Future in AI</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 27 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1892,12 +1153,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="12"
-                    data-caption="IBM Certificate 13"
-                    aria-label="Open IBM Certificate 13 in large view"
+                    data-caption="AI Fundamentals Glossary"
+                    aria-label="Open AI Fundamentals Glossary certificate in large view"
                   >
                     <img
                       src="images/IBM13.png"
-                      alt="IBM Certificate 13"
+                      alt="AI Fundamentals Glossary"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1907,9 +1168,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 13</h4>
+                    <h4 class="ev-cert-title">AI Fundamentals Glossary</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 27 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1919,12 +1180,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="13"
-                    data-caption="IBM Certificate 14"
-                    aria-label="Open IBM Certificate 14 in large view"
+                    data-caption="Bringing Websites to Life with JavaScript"
+                    aria-label="Open Bringing Websites to Life with JavaScript certificate in large view"
                   >
                     <img
                       src="images/IBM14.png"
-                      alt="IBM Certificate 14"
+                      alt="Bringing Websites to Life with JavaScript"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1934,9 +1195,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 14</h4>
+                    <h4 class="ev-cert-title">Bringing Websites to Life with JavaScript</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1946,12 +1207,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="14"
-                    data-caption="IBM Certificate 15"
-                    aria-label="Open IBM Certificate 15 in large view"
+                    data-caption="Develop an Interactive Task List Web Page"
+                    aria-label="Open Develop an Interactive Task List Web Page certificate in large view"
                   >
                     <img
                       src="images/IBM15.png"
-                      alt="IBM Certificate 15"
+                      alt="Develop an Interactive Task List Web Page"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1961,9 +1222,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 15</h4>
+                    <h4 class="ev-cert-title">Develop an Interactive Task List Web Page</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
 
@@ -1973,12 +1234,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="15"
-                    data-caption="IBM Certificate 16"
-                    aria-label="Open IBM Certificate 16 in large view"
+                    data-caption="Developing Sites for the Web"
+                    aria-label="Open Developing Sites for the Web certificate in large view"
                   >
                     <img
                       src="images/IBM16.png"
-                      alt="IBM Certificate 16"
+                      alt="Developing Sites for the Web"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -1988,9 +1249,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 16</h4>
+                    <h4 class="ev-cert-title">Developing Sites for the Web</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
 
@@ -2000,12 +1261,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="16"
-                    data-caption="IBM Certificate 17"
-                    aria-label="Open IBM Certificate 17 in large view"
+                    data-caption="Introduction to HTML and CSS"
+                    aria-label="Open Introduction to HTML and CSS certificate in large view"
                   >
                     <img
                       src="images/IBM17.png"
-                      alt="IBM Certificate 17"
+                      alt="Introduction to HTML and CSS"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -2015,9 +1276,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 17</h4>
+                    <h4 class="ev-cert-title">Introduction to HTML and CSS</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
 
@@ -2027,12 +1288,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="17"
-                    data-caption="IBM Certificate 18"
-                    aria-label="Open IBM Certificate 18 in large view"
+                    data-caption="Web Development Basics"
+                    aria-label="Open Web Development Basics certificate in large view"
                   >
                     <img
                       src="images/IBM18.png"
-                      alt="IBM Certificate 18"
+                      alt="Web Development Basics"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -2042,9 +1303,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 18</h4>
+                    <h4 class="ev-cert-title">Web Development Basics</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
 
@@ -2054,12 +1315,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="18"
-                    data-caption="IBM Certificate 19"
-                    aria-label="Open IBM Certificate 19 in large view"
+                    data-caption="Web Development Fundamentals Earn a credential"
+                    aria-label="Open Web Development Fundamentals Earn a credential certificate in large view"
                   >
                     <img
                       src="images/IBM19.png"
-                      alt="IBM Certificate 19"
+                      alt="Web Development Fundamentals Earn a credential"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -2069,9 +1330,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 19</h4>
+                    <h4 class="ev-cert-title">Web Development Fundamentals Earn a credential</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
 
@@ -2081,12 +1342,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="19"
-                    data-caption="IBM Certificate 20"
-                    aria-label="Open IBM Certificate 20 in large view"
+                    data-caption="Website Testing and Deployment"
+                    aria-label="Open Website Testing and Deployment certificate in large view"
                   >
                     <img
                       src="images/IBM20.png"
-                      alt="IBM Certificate 20"
+                      alt="Website Testing and Deployment"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -2096,9 +1357,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 20</h4>
+                    <h4 class="ev-cert-title">Website Testing and Deployment</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
 
@@ -2108,12 +1369,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/IBM1.png,images/IBM2.png,images/IBM3.png,images/IBM4.png,images/IBM5.png,images/IBM6.png,images/IBM7.png,images/IBM8.png,images/IBM9.png,images/IBM10.png,images/IBM11.png,images/IBM12.png,images/IBM13.png,images/IBM14.png,images/IBM15.png,images/IBM16.png,images/IBM17.png,images/IBM18.png,images/IBM19.png,images/IBM20.png,images/IBM21.png"
                     data-start="20"
-                    data-caption="IBM Certificate 21"
-                    aria-label="Open IBM Certificate 21 in large view"
+                    data-caption="Your Future in Web Development The Job Landscape"
+                    aria-label="Open Your Future in Web Development The Job Landscape certificate in large view"
                   >
                     <img
                       src="images/IBM21.png"
-                      alt="IBM Certificate 21"
+                      alt="Your Future in Web Development The Job Landscape"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -2123,21 +1384,22 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 21</h4>
+                    <h4 class="ev-cert-title">Your Future in Web Development The Job Landscape</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
               </div>
             </div>
 
+            <!-- DIGITAL RAKYAT (12 SIJIL) -->
             <div class="ev-cert-view" id="cert-view-digital-rakyat">
               <div class="ev-card-header">
                 <span class="ev-pill-tag">CERTIFICATES · DIGITAL RAKYAT</span>
                 <h3>DIGITAL RAKYAT Certificates</h3>
               </div>
               <p class="ev-card-desc">
-                Klik mana-mana kad sijil untuk lihat paparan penuh. Maklumat sijil boleh dikemas kini kemudian.
+                Klik mana-mana kad sijil untuk lihat paparan penuh.
               </p>
 
               <div class="ev-cert-grid">
@@ -2147,12 +1409,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
                     data-start="0"
-                    data-caption="DIGITAL RAKYAT Certificate 01"
-                    aria-label="Open DIGITAL RAKYAT Certificate 01 in large view"
+                    data-caption="CYBERSAFE"
+                    aria-label="Open CYBERSAFE certificate in large view"
                   >
                     <img
                       src="images/DG1.png"
-                      alt="DIGITAL RAKYAT Certificate 01"
+                      alt="CYBERSAFE"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -2162,9 +1424,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 01</h4>
+                    <h4 class="ev-cert-title">CYBERSAFE</h4>
                     <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 23 Okt 2026</span>
                   </div>
                 </article>
 
@@ -2174,12 +1436,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
                     data-start="1"
-                    data-caption="DIGITAL RAKYAT Certificate 02"
-                    aria-label="Open DIGITAL RAKYAT Certificate 02 in large view"
+                    data-caption="INTRODUCTION TO AI"
+                    aria-label="Open INTRODUCTION TO AI certificate in large view"
                   >
                     <img
                       src="images/DG2.png"
-                      alt="DIGITAL RAKYAT Certificate 02"
+                      alt="INTRODUCTION TO AI"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -2189,9 +1451,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 02</h4>
+                    <h4 class="ev-cert-title">INTRODUCTION TO AI</h4>
                     <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 23 Okt 2026</span>
                   </div>
                 </article>
 
@@ -2201,12 +1463,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
                     data-start="2"
-                    data-caption="DIGITAL RAKYAT Certificate 03"
-                    aria-label="Open DIGITAL RAKYAT Certificate 03 in large view"
+                    data-caption="INTRODUCTION TO GENERATIVE AI"
+                    aria-label="Open INTRODUCTION TO GENERATIVE AI certificate in large view"
                   >
                     <img
                       src="images/DG3.png"
-                      alt="DIGITAL RAKYAT Certificate 03"
+                      alt="INTRODUCTION TO GENERATIVE AI"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -2216,9 +1478,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 03</h4>
+                    <h4 class="ev-cert-title">INTRODUCTION TO GENERATIVE AI</h4>
                     <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 20 Okt 2026</span>
                   </div>
                 </article>
 
@@ -2228,12 +1490,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
                     data-start="3"
-                    data-caption="DIGITAL RAKYAT Certificate 04"
-                    aria-label="Open DIGITAL RAKYAT Certificate 04 in large view"
+                    data-caption="PERSONAL DATA PROTECTION RIGHT OF DATA SUBJECTS"
+                    aria-label="Open PERSONAL DATA PROTECTION RIGHT OF DATA SUBJECTS certificate in large view"
                   >
                     <img
                       src="images/DG4.png"
-                      alt="DIGITAL RAKYAT Certificate 04"
+                      alt="PERSONAL DATA PROTECTION RIGHT OF DATA SUBJECTS"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -2243,9 +1505,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 04</h4>
+                    <h4 class="ev-cert-title">PERSONAL DATA PROTECTION RIGHT OF DATA SUBJECTS</h4>
                     <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
 
@@ -2255,12 +1517,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
                     data-start="4"
-                    data-caption="DIGITAL RAKYAT Certificate 05"
-                    aria-label="Open DIGITAL RAKYAT Certificate 05 in large view"
+                    data-caption="PERSONAL DATA PROTECTION RIGHT OF DATA SUBJECTS"
+                    aria-label="Open PERSONAL DATA PROTECTION RIGHT OF DATA SUBJECTS certificate in large view"
                   >
                     <img
                       src="images/DG5.png"
-                      alt="DIGITAL RAKYAT Certificate 05"
+                      alt="PERSONAL DATA PROTECTION RIGHT OF DATA SUBJECTS"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -2270,9 +1532,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 05</h4>
+                    <h4 class="ev-cert-title">PERSONAL DATA PROTECTION RIGHT OF DATA SUBJECTS</h4>
                     <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 23 Okt 2026</span>
                   </div>
                 </article>
 
@@ -2282,12 +1544,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
                     data-start="5"
-                    data-caption="DIGITAL RAKYAT Certificate 06"
-                    aria-label="Open DIGITAL RAKYAT Certificate 06 in large view"
+                    data-caption="Cloud"
+                    aria-label="Open Cloud certificate in large view"
                   >
                     <img
                       src="images/DG6.png"
-                      alt="DIGITAL RAKYAT Certificate 06"
+                      alt="Cloud"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -2297,9 +1559,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 06</h4>
+                    <h4 class="ev-cert-title">Cloud</h4>
                     <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 23 Okt 2026</span>
                   </div>
                 </article>
 
@@ -2309,12 +1571,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
                     data-start="6"
-                    data-caption="DIGITAL RAKYAT Certificate 07"
-                    aria-label="Open DIGITAL RAKYAT Certificate 07 in large view"
+                    data-caption="Blockchain"
+                    aria-label="Open Blockchain certificate in large view"
                   >
                     <img
                       src="images/DG7.png"
-                      alt="DIGITAL RAKYAT Certificate 07"
+                      alt="Blockchain"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -2324,9 +1586,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 07</h4>
+                    <h4 class="ev-cert-title">Blockchain</h4>
                     <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 23 Okt 2016</span>
                   </div>
                 </article>
 
@@ -2336,12 +1598,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
                     data-start="7"
-                    data-caption="DIGITAL RAKYAT Certificate 08"
-                    aria-label="Open DIGITAL RAKYAT Certificate 08 in large view"
+                    data-caption="Penilaian Garis Panduan Pengadaptasian Kecerdasan Buatan (AI) Sektor Awam (GPAISA)"
+                    aria-label="Open Penilaian Garis Panduan Pengadaptasian Kecerdasan Buatan (AI) Sektor Awam (GPAISA) certificate in large view"
                   >
                     <img
                       src="images/DG8.png"
-                      alt="DIGITAL RAKYAT Certificate 08"
+                      alt="Penilaian Garis Panduan Pengadaptasian Kecerdasan Buatan (AI) Sektor Awam (GPAISA)"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -2351,9 +1613,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 08</h4>
+                    <h4 class="ev-cert-title">Penilaian Garis Panduan Pengadaptasian Kecerdasan Buatan (AI) Sektor Awam (GPAISA)</h4>
                     <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 23 Okt 2026</span>
                   </div>
                 </article>
 
@@ -2363,12 +1625,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
                     data-start="8"
-                    data-caption="DIGITAL RAKYAT Certificate 09"
-                    aria-label="Open DIGITAL RAKYAT Certificate 09 in large view"
+                    data-caption="AI Safety"
+                    aria-label="Open AI Safety certificate in large view"
                   >
                     <img
                       src="images/DG9.png"
-                      alt="DIGITAL RAKYAT Certificate 09"
+                      alt="AI Safety"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -2378,9 +1640,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 09</h4>
+                    <h4 class="ev-cert-title">AI Safety</h4>
                     <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 23 Okt 2026</span>
                   </div>
                 </article>
 
@@ -2390,12 +1652,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
                     data-start="9"
-                    data-caption="DIGITAL RAKYAT Certificate 10"
-                    aria-label="Open DIGITAL RAKYAT Certificate 10 in large view"
+                    data-caption="AI Nation: 2030 the MADANI Approach"
+                    aria-label="Open AI Nation: 2030 the MADANI Approach certificate in large view"
                   >
                     <img
                       src="images/DG10.png"
-                      alt="DIGITAL RAKYAT Certificate 10"
+                      alt="AI Nation: 2030 the MADANI Approach"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -2405,9 +1667,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 10</h4>
+                    <h4 class="ev-cert-title">AI Nation: 2030 the MADANI Approach</h4>
                     <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 20 Okt 2026</span>
                   </div>
                 </article>
 
@@ -2417,12 +1679,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
                     data-start="10"
-                    data-caption="DIGITAL RAKYAT Certificate 11"
-                    aria-label="Open DIGITAL RAKYAT Certificate 11 in large view"
+                    data-caption="AI Fluency"
+                    aria-label="Open AI Fluency certificate in large view"
                   >
                     <img
                       src="images/DG11.png"
-                      alt="DIGITAL RAKYAT Certificate 11"
+                      alt="AI Fluency"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -2432,9 +1694,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 11</h4>
+                    <h4 class="ev-cert-title">AI Fluency</h4>
                     <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 23 Okt 2026</span>
                   </div>
                 </article>
 
@@ -2444,12 +1706,12 @@
                     class="ev-cert-img-btn"
                     data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
                     data-start="11"
-                    data-caption="DIGITAL RAKYAT Certificate 12"
-                    aria-label="Open DIGITAL RAKYAT Certificate 12 in large view"
+                    data-caption="Agentic AI"
+                    aria-label="Open Agentic AI certificate in large view"
                   >
                     <img
                       src="images/DG12.png"
-                      alt="DIGITAL RAKYAT Certificate 12"
+                      alt="Agentic AI"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
@@ -2459,14 +1721,15 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title">Certificate Name 12</h4>
+                    <h4 class="ev-cert-title">Agentic AI</h4>
                     <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: —</span>
+                    <span class="ev-cert-year">Year: 20 Okt 2026</span>
                   </div>
                 </article>
               </div>
             </div>
 
+            <!-- UNIVERSITI -->
             <div class="ev-cert-view" id="cert-view-universiti">
               <div class="ev-card-header">
                 <span class="ev-pill-tag">CERTIFICATES · UNIVERSITI</span>
