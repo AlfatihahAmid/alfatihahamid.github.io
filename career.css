@@ -116,7 +116,7 @@
   border-bottom: none;
 }
 
-/* LALUAN KEMAJUAN KERJAYA & ANIMASI ANAK PANAH */
+/* LALUAN KEMAJUAN KERJAYA & ANIMASI ANAK PANAH MERAH */
 .progression-box {
   padding: 16px 18px;
   border-radius: 14px;
@@ -175,11 +175,11 @@
   }
 }
 
-.prog-arrow .chev-1 { animation: chevronPulse 1.5s infinite 0s; }
-.prog-arrow .chev-2 { animation: chevronPulse 1.5s infinite 0.18s; }
-.prog-arrow .chev-3 { animation: chevronPulse 1.5s infinite 0.36s; }
-.prog-arrow .chev-4 { animation: chevronPulse 1.5s infinite 0.54s; }
-.prog-arrow .chev-5 { animation: chevronPulse 1.5s infinite 0.72s; }
+.prog-arrow .chev-1 { fill: #7f1d1d; animation: chevronPulse 1.5s infinite 0s; }
+.prog-arrow .chev-2 { fill: #b91c1c; animation: chevronPulse 1.5s infinite 0.18s; }
+.prog-arrow .chev-3 { fill: #dc2626; animation: chevronPulse 1.5s infinite 0.36s; }
+.prog-arrow .chev-4 { fill: #ef4444; animation: chevronPulse 1.5s infinite 0.54s; }
+.prog-arrow .chev-5 { fill: #fca5a5; animation: chevronPulse 1.5s infinite 0.72s; }
 
 /* BAHAGIAN SELECTED CAREER (PART C) */
 .selected-banner-note {
