@@ -631,6 +631,70 @@
       }
     }
   </style>
+  <style id="career-theme-arrow-fix">
+    #panel-exploration .progression-track {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    #panel-exploration .prog-arrow {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 66px;
+      height: 22px;
+      flex: 0 0 auto;
+    }
+
+    #panel-exploration .prog-arrow svg {
+      width: 66px;
+      height: 22px;
+      overflow: visible;
+    }
+
+    #panel-exploration .prog-arrow .chev-1,
+    #panel-exploration .prog-arrow .chev-2,
+    #panel-exploration .prog-arrow .chev-3,
+    #panel-exploration .prog-arrow .chev-4,
+    #panel-exploration .prog-arrow .chev-5 {
+      animation: themeChevronFlow 1.45s ease-in-out infinite;
+    }
+
+    #panel-exploration .prog-arrow .chev-1 {
+      stroke: rgba(244, 114, 182, 0.35);
+      animation-delay: 0s;
+    }
+    #panel-exploration .prog-arrow .chev-2 {
+      stroke: rgba(244, 114, 182, 0.52);
+      animation-delay: 0.16s;
+    }
+    #panel-exploration .prog-arrow .chev-3 {
+      stroke: rgba(232, 121, 249, 0.72);
+      animation-delay: 0.32s;
+    }
+    #panel-exploration .prog-arrow .chev-4 {
+      stroke: rgba(249, 168, 212, 0.9);
+      animation-delay: 0.48s;
+    }
+    #panel-exploration .prog-arrow .chev-5 {
+      stroke: #fbcfe8;
+      animation-delay: 0.64s;
+      filter: drop-shadow(0 0 6px rgba(244, 114, 182, 0.7));
+    }
+
+    @keyframes themeChevronFlow {
+      0%, 100% {
+        opacity: 0.28;
+        transform: translateX(0px);
+      }
+      50% {
+        opacity: 1;
+        transform: translateX(2.5px);
+      }
+    }
+  </style>
 </head>
 <body>
   <div class="app-layout" id="appLayout">
@@ -978,11 +1042,11 @@
                     </tr>
                     <tr>
                       <td><strong>Main Responsibilities</strong></td>
-                      <td>Develop secure software, apply secure coding practices, identify vulnerabilities and fix security issues.</td>
+                      <td>Develop software applications, apply secure coding practices, identify vulnerabilities and fix security issues.</td>
                     </tr>
                     <tr>
                       <td><strong>Technical Skills</strong></td>
-                      <td>Java, Python, PHP, MySQL, Git and secure coding.</td>
+                      <td>Java, Python, PHP, MySQL, Git and secure coding practices.</td>
                     </tr>
                     <tr>
                       <td><strong>Personal/Professional Skills</strong></td>
@@ -990,7 +1054,7 @@
                     </tr>
                     <tr>
                       <td><strong>Qualifications/Certifications</strong></td>
-                      <td>Bachelor's Degree in Computer Science or Software Engineering. Certifications such as CSSLP or CompTIA Security+ can be beneficial.</td>
+                      <td>Bachelor's Degree in Computer Science or Software Engineering. Certifications such as CSSLP and CompTIA Security+ can be beneficial.</td>
                     </tr>
                     <tr>
                       <td><strong>Possible Industries</strong></td>
@@ -1006,41 +1070,41 @@
                   <div class="prog-step">Junior Software Developer</div>
                   <span class="prog-arrow" aria-hidden="true">
                     <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#7f1d1d" />
-                      <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#b91c1c" />
-                      <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#dc2626" />
-                      <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#ef4444" />
-                      <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#fca5a5" />
+                      <path class="chev-1" d="M5 4L16 12L5 20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-2" d="M20 4L31 12L20 20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-3" d="M35 4L46 12L35 20" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-4" d="M50 4L61 12L50 20" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-5" d="M65 4L76 12L65 20" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
                   </span>
                   <div class="prog-step">Secure Software Developer</div>
                   <span class="prog-arrow" aria-hidden="true">
                     <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#7f1d1d" />
-                      <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#b91c1c" />
-                      <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#dc2626" />
-                      <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#ef4444" />
-                      <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#fca5a5" />
+                      <path class="chev-1" d="M5 4L16 12L5 20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-2" d="M20 4L31 12L20 20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-3" d="M35 4L46 12L35 20" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-4" d="M50 4L61 12L50 20" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-5" d="M65 4L76 12L65 20" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
                   </span>
                   <div class="prog-step">Senior Developer</div>
                   <span class="prog-arrow" aria-hidden="true">
                     <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#7f1d1d" />
-                      <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#b91c1c" />
-                      <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#dc2626" />
-                      <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#ef4444" />
-                      <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#fca5a5" />
+                      <path class="chev-1" d="M5 4L16 12L5 20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-2" d="M20 4L31 12L20 20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-3" d="M35 4L46 12L35 20" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-4" d="M50 4L61 12L50 20" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-5" d="M65 4L76 12L65 20" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
                   </span>
                   <div class="prog-step">Software Security Engineer</div>
                   <span class="prog-arrow" aria-hidden="true">
                     <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#7f1d1d" />
-                      <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#b91c1c" />
-                      <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#dc2626" />
-                      <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#ef4444" />
-                      <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#fca5a5" />
+                      <path class="chev-1" d="M5 4L16 12L5 20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-2" d="M20 4L31 12L20 20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-3" d="M35 4L46 12L35 20" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-4" d="M50 4L61 12L50 20" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-5" d="M65 4L76 12L65 20" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
                   </span>
                   <div class="prog-step">Security Architect</div>
@@ -1072,23 +1136,23 @@
                     </tr>
                     <tr>
                       <td><strong>Main Responsibilities</strong></td>
-                      <td>Test web applications for vulnerabilities (such as SQL injection, XSS, and broken access control), review authentication and session handling, and recommend remediation steps.</td>
+                      <td>Test web applications for security vulnerabilities, review authentication and access controls, and recommend solutions to improve application security.</td>
                     </tr>
                     <tr>
                       <td><strong>Technical Skills</strong></td>
-                      <td>HTTP/HTTPS, web architectures, SQL, PHP/JavaScript, OWASP Top 10 awareness, and basic security scanning tools.</td>
+                      <td>HTML, CSS, JavaScript, PHP, SQL, HTTP/HTTPS and knowledge of OWASP Top 10.</td>
                     </tr>
                     <tr>
                       <td><strong>Personal/Professional Skills</strong></td>
-                      <td>Analytical thinking, attention to detail, clear reporting, and ethical judgment.</td>
+                      <td>Analytical thinking, problem-solving, attention to detail, communication and ethical judgment.</td>
                     </tr>
                     <tr>
                       <td><strong>Qualifications/Certifications</strong></td>
-                      <td>Bachelor's Degree in Computer Science or Cybersecurity. Certifications such as CompTIA Security+ or web security training credentials add value.</td>
+                      <td>Bachelor's Degree in Computer Science, Cybersecurity or a related field. CompTIA Security+ and relevant web security training can be beneficial.</td>
                     </tr>
                     <tr>
                       <td><strong>Possible Industries</strong></td>
-                      <td>E-commerce, fintech, banking, healthcare, and managed security service providers.</td>
+                      <td>E-commerce, banking, financial technology, healthcare and cybersecurity companies.</td>
                     </tr>
                   </tbody>
                 </table>
@@ -1100,31 +1164,31 @@
                   <div class="prog-step">Junior Security Analyst</div>
                   <span class="prog-arrow" aria-hidden="true">
                     <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#7f1d1d" />
-                      <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#b91c1c" />
-                      <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#dc2626" />
-                      <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#ef4444" />
-                      <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#fca5a5" />
+                      <path class="chev-1" d="M5 4L16 12L5 20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-2" d="M20 4L31 12L20 20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-3" d="M35 4L46 12L35 20" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-4" d="M50 4L61 12L50 20" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-5" d="M65 4L76 12L65 20" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
                   </span>
                   <div class="prog-step">Web Application Security Specialist</div>
                   <span class="prog-arrow" aria-hidden="true">
                     <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#7f1d1d" />
-                      <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#b91c1c" />
-                      <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#dc2626" />
-                      <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#ef4444" />
-                      <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#fca5a5" />
+                      <path class="chev-1" d="M5 4L16 12L5 20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-2" d="M20 4L31 12L20 20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-3" d="M35 4L46 12L35 20" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-4" d="M50 4L61 12L50 20" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-5" d="M65 4L76 12L65 20" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
                   </span>
                   <div class="prog-step">Application Security Engineer</div>
                   <span class="prog-arrow" aria-hidden="true">
                     <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#7f1d1d" />
-                      <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#b91c1c" />
-                      <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#dc2626" />
-                      <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#ef4444" />
-                      <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#fca5a5" />
+                      <path class="chev-1" d="M5 4L16 12L5 20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-2" d="M20 4L31 12L20 20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-3" d="M35 4L46 12L35 20" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-4" d="M50 4L61 12L50 20" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-5" d="M65 4L76 12L65 20" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
                   </span>
                   <div class="prog-step">Lead Security Consultant</div>
@@ -1156,23 +1220,23 @@
                     </tr>
                     <tr>
                       <td><strong>Main Responsibilities</strong></td>
-                      <td>Perform threat modeling, integrate static/dynamic security testing in CI/CD workflows, enforce API and secrets protection, and guide development teams on secure design.</td>
+                      <td>Perform security assessments, identify application vulnerabilities, conduct threat modelling and integrate security testing into software development processes.</td>
                     </tr>
                     <tr>
                       <td><strong>Technical Skills</strong></td>
-                      <td>Secure SDLC, API security, Git/CI-CD basics, cryptography fundamentals, and application architecture review.</td>
+                      <td>Secure SDLC, API security, Git, CI/CD, cryptography fundamentals and application security testing.</td>
                     </tr>
                     <tr>
                       <td><strong>Personal/Professional Skills</strong></td>
-                      <td>Cross-team collaboration, problem-solving, adaptability, and technical communication.</td>
+                      <td>Critical thinking, problem-solving, teamwork, adaptability and technical communication.</td>
                     </tr>
                     <tr>
                       <td><strong>Qualifications/Certifications</strong></td>
-                      <td>Bachelor's Degree in Computer Science or related field. Relevant industry certifications and hands-on secure project portfolios strengthen candidacy.</td>
+                      <td>Bachelor's Degree in Computer Science, Software Engineering or Cybersecurity. Relevant security certifications and practical experience can be beneficial.</td>
                     </tr>
                     <tr>
                       <td><strong>Possible Industries</strong></td>
-                      <td>Cloud platforms, enterprise software, banking, telecommunications, and government agencies.</td>
+                      <td>Software companies, banking, cloud computing, telecommunications and government agencies.</td>
                     </tr>
                   </tbody>
                 </table>
@@ -1181,34 +1245,34 @@
               <div class="progression-box">
                 <h4 class="progression-title pink-cap-heading">CAREER PROGRESSION</h4>
                 <div class="progression-track">
-                  <div class="prog-step">Software / QA Engineer</div>
+                  <div class="prog-step">Software Developer / QA Engineer</div>
                   <span class="prog-arrow" aria-hidden="true">
                     <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#7f1d1d" />
-                      <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#b91c1c" />
-                      <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#dc2626" />
-                      <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#ef4444" />
-                      <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#fca5a5" />
+                      <path class="chev-1" d="M5 4L16 12L5 20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-2" d="M20 4L31 12L20 20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-3" d="M35 4L46 12L35 20" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-4" d="M50 4L61 12L50 20" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-5" d="M65 4L76 12L65 20" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
                   </span>
                   <div class="prog-step">Application Security Engineer</div>
                   <span class="prog-arrow" aria-hidden="true">
                     <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#7f1d1d" />
-                      <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#b91c1c" />
-                      <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#dc2626" />
-                      <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#ef4444" />
-                      <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#fca5a5" />
+                      <path class="chev-1" d="M5 4L16 12L5 20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-2" d="M20 4L31 12L20 20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-3" d="M35 4L46 12L35 20" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-4" d="M50 4L61 12L50 20" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-5" d="M65 4L76 12L65 20" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
                   </span>
-                  <div class="prog-step">Senior AppSec Engineer</div>
+                  <div class="prog-step">Senior Application Security Engineer</div>
                   <span class="prog-arrow" aria-hidden="true">
                     <svg viewBox="0 0 84 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="chev-1" d="M4 3L16 12L4 21H11L23 12L11 3H4Z" fill="#7f1d1d" />
-                      <path class="chev-2" d="M19 3L31 12L19 21H26L38 12L26 3H19Z" fill="#b91c1c" />
-                      <path class="chev-3" d="M34 3L46 12L34 21H41L53 12L41 3H34Z" fill="#dc2626" />
-                      <path class="chev-4" d="M49 3L61 12L49 21H56L68 12L56 3H49Z" fill="#ef4444" />
-                      <path class="chev-5" d="M64 3L76 12L64 21H71L83 12L71 3H64Z" fill="#fca5a5" />
+                      <path class="chev-1" d="M5 4L16 12L5 20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-2" d="M20 4L31 12L20 20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-3" d="M35 4L46 12L35 20" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-4" d="M50 4L61 12L50 20" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                      <path class="chev-5" d="M65 4L76 12L65 20" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
                   </span>
                   <div class="prog-step">Security Architect</div>
