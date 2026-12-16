@@ -1174,206 +1174,207 @@
         </div>
       </section>
 
-      <!-- 7. EVIDENCE -->
-      <section class="glass-card evidence-shell-card" id="sec-evidence">
-        <div class="section-head">
-          <span class="sec-badge">SUPPORTING PROOF &amp; SOURCES</span>
-          <h2>Evidence</h2>
+<!-- 7. EVIDENCE -->
+<section class="glass-card evidence-shell-card" id="sec-evidence">
+  <div class="section-head">
+    <span class="sec-badge">SUPPORTING PROOF &amp; SOURCES</span>
+    <h2>Evidence</h2>
+  </div>
+
+  <div class="ev-main-tabs" role="tablist" aria-label="Evidence categories">
+    <button type="button" class="ev-main-tab is-active" data-ev-tab="cv" role="tab" aria-selected="true">
+      CV/Resume
+    </button>
+    <button type="button" class="ev-main-tab" data-ev-tab="certificates" role="tab" aria-selected="false">
+      Certificates
+    </button>
+    <button type="button" class="ev-main-tab" data-ev-tab="job-ad" role="tab" aria-selected="false">
+      Job Advertisement
+    </button>
+    <button type="button" class="ev-main-tab" data-ev-tab="training" role="tab" aria-selected="false">
+      Training Opportunities
+    </button>
+  </div>
+
+  <!-- HANYA MUNCUL BILA TAB CERTIFICATES DIPILIH -->
+  <div class="ev-subtabs-wrap" id="evCertSubtabs" role="tablist" aria-label="Certificate sources" hidden>
+    <button type="button" class="ev-sub-tab is-active" data-cert-source="coursera" role="tab" aria-selected="true">
+      COURSERA
+    </button>
+    <button type="button" class="ev-sub-tab" data-cert-source="ibm" role="tab" aria-selected="false">
+      IBM
+    </button>
+    <button type="button" class="ev-sub-tab" data-cert-source="digital-rakyat" role="tab" aria-selected="false">
+      DIGITAL RAKYAT
+    </button>
+    <button type="button" class="ev-sub-tab" data-cert-source="universiti" role="tab" aria-selected="false">
+      UNIVERSITI
+    </button>
+  </div>
+
+  <div class="ev-showcase-box" id="evShowcaseBox">
+    <div class="ev-panel is-active" id="ev-panel-cv">
+      <div class="ev-card-header">
+        <span class="ev-pill-tag">01 · CV / RESUME</span>
+        <h3>Latest Resume — Siti Noor Alfatihah binti Che Amid</h3>
+      </div>
+      <p class="ev-card-desc">
+        Updated resume presenting Software Development degree coursework at UniSZA, technical and personal skills, work experience, and software projects.
+      </p>
+      <div class="ev-preview-frame">
+        <img
+          src="images/cv-preview.png"
+          alt="Latest CV / Resume Preview"
+          class="ev-preview-img"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div class="ev-placeholder-note" style="display: none;">
+          <strong>CV / Resume Preview Box</strong>
+          <span>Letakkan gambar resume di <code>images/cv-preview.png</code>.</span>
         </div>
+      </div>
+      <div class="ev-action-row">
+        <a href="files/CV_Alfatihah_Amid.pdf" target="_blank" rel="noopener noreferrer" class="ev-link-btn">
+          View / Download CV (PDF) →
+        </a>
+      </div>
+    </div>
 
-        <div class="ev-main-tabs" role="tablist" aria-label="Evidence categories">
-          <button type="button" class="ev-main-tab is-active" data-ev-tab="cv" role="tab" aria-selected="true">
-            CV/Resume
-          </button>
-          <button type="button" class="ev-main-tab" data-ev-tab="certificates" role="tab" aria-selected="false">
-            Certificates
-          </button>
-          <button type="button" class="ev-main-tab" data-ev-tab="job-ad" role="tab" aria-selected="false">
-            Job Advertisement
-          </button>
-          <button type="button" class="ev-main-tab" data-ev-tab="training" role="tab" aria-selected="false">
-            Training Opportunities
-          </button>
+    <div class="ev-panel" id="ev-panel-certificates">
+      <div class="ev-cert-view is-active" id="cert-view-coursera">
+        <div class="ev-card-header">
+          <span class="ev-pill-tag">CERTIFICATES · COURSERA</span>
+          <h3>COURSERA Certificates</h3>
         </div>
-
-        <div class="ev-subtabs-wrap" id="evCertSubtabs" role="tablist" aria-label="Certificate sources" hidden>
-          <button type="button" class="ev-sub-tab is-active" data-cert-source="coursera" role="tab" aria-selected="true">
-            Coursera
-          </button>
-          <button type="button" class="ev-sub-tab" data-cert-source="ibm" role="tab" aria-selected="false">
-            IBM
-          </button>
-          <button type="button" class="ev-sub-tab" data-cert-source="digital-rakyat" role="tab" aria-selected="false">
-            DIGITAL RAKYAT
-          </button>
-          <button type="button" class="ev-sub-tab" data-cert-source="universiti" role="tab" aria-selected="false">
-            UNIVERSITI
-          </button>
-        </div>
-
-        <div class="ev-showcase-box" id="evShowcaseBox">
-          <div class="ev-panel is-active" id="ev-panel-cv">
-            <div class="ev-card-header">
-              <span class="ev-pill-tag">01 · CV / RESUME</span>
-              <h3>Latest Resume — Siti Noor Alfatihah binti Che Amid</h3>
-            </div>
-            <p class="ev-card-desc">
-              Updated resume presenting Software Development degree coursework at UniSZA, technical and personal skills, work experience, and software projects.
-            </p>
-            <div class="ev-preview-frame">
-              <img
-                src="images/cv-preview.png"
-                alt="Latest CV / Resume Preview"
-                class="ev-preview-img"
-                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-              />
-              <div class="ev-placeholder-note" style="display: none;">
-                <strong>CV / Resume Preview Box</strong>
-                <span>Letakkan gambar resume di <code>images/cv-preview.png</code>.</span>
-              </div>
-            </div>
-            <div class="ev-action-row">
-              <a href="files/CV_Alfatihah_Amid.pdf" target="_blank" rel="noopener noreferrer" class="ev-link-btn">
-                View / Download CV (PDF) →
-              </a>
-            </div>
-          </div>
-
-          <div class="ev-panel" id="ev-panel-certificates">
-            <div class="ev-cert-view is-active" id="cert-view-coursera">
-              <div class="ev-card-header">
-                <span class="ev-pill-tag">CERTIFICATES · COURSERA</span>
-                <h3>Coursera Certificates</h3>
-              </div>
-              <p class="ev-card-desc">
-                Certificates earned from online courses, guided projects, and learning tracks on Coursera.
-              </p>
-              <div class="ev-preview-frame">
-                <img
-                  src="images/cert-coursera.png"
-                  alt="Coursera Certificate"
-                  class="ev-preview-img"
-                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                />
-                <div class="ev-placeholder-note" style="display: none;">
-                  <strong>Coursera Certificate Box</strong>
-                  <span>Letakkan gambar sijil Coursera di <code>images/cert-coursera.png</code>.</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="ev-cert-view" id="cert-view-ibm">
-              <div class="ev-card-header">
-                <span class="ev-pill-tag">CERTIFICATES · IBM</span>
-                <h3>IBM Certificates</h3>
-              </div>
-              <p class="ev-card-desc">
-                Certificates or credentials earned through IBM technical courses and learning modules.
-              </p>
-              <div class="ev-preview-frame">
-                <img
-                  src="images/cert-ibm.png"
-                  alt="IBM Certificate"
-                  class="ev-preview-img"
-                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                />
-                <div class="ev-placeholder-note" style="display: none;">
-                  <strong>IBM Certificate Box</strong>
-                  <span>Letakkan gambar sijil IBM di <code>images/cert-ibm.png</code>.</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="ev-cert-view" id="cert-view-digital-rakyat">
-              <div class="ev-card-header">
-                <span class="ev-pill-tag">CERTIFICATES · DIGITAL RAKYAT</span>
-                <h3>Digital Rakyat Certificates</h3>
-              </div>
-              <p class="ev-card-desc">
-                Certificates from Digital Rakyat programmes supporting digital literacy and security awareness.
-              </p>
-              <div class="ev-preview-frame">
-                <img
-                  src="images/cert-digital-rakyat.png"
-                  alt="Digital Rakyat Certificate"
-                  class="ev-preview-img"
-                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                />
-                <div class="ev-placeholder-note" style="display: none;">
-                  <strong>Digital Rakyat Certificate Box</strong>
-                  <span>Letakkan gambar sijil Digital Rakyat di <code>images/cert-digital-rakyat.png</code>.</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="ev-cert-view" id="cert-view-universiti">
-              <div class="ev-card-header">
-                <span class="ev-pill-tag">CERTIFICATES · UNIVERSITI</span>
-                <h3>University Certificates &amp; Workshops</h3>
-              </div>
-              <p class="ev-card-desc">
-                Certificates from university workshops, seminars, clubs, and academic programmes.
-              </p>
-              <div class="ev-preview-frame">
-                <img
-                  src="images/cert-universiti.png"
-                  alt="University Certificate"
-                  class="ev-preview-img"
-                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                />
-                <div class="ev-placeholder-note" style="display: none;">
-                  <strong>University Certificate Box</strong>
-                  <span>Letakkan gambar sijil universiti di <code>images/cert-universiti.png</code>.</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="ev-panel" id="ev-panel-job-ad">
-            <div class="ev-card-header">
-              <span class="ev-pill-tag">03 · JOB ADVERTISEMENT</span>
-              <h3>Secure Software Developer — Job Posting</h3>
-            </div>
-            <p class="ev-card-desc">
-              Screenshot of a Secure Software Developer job advertisement showing core responsibilities, technical stack, and role requirements.
-            </p>
-            <div class="ev-preview-frame">
-              <img
-                src="images/job-ad-ssd.png"
-                alt="Secure Software Developer Job Advertisement Screenshot"
-                class="ev-preview-img"
-                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-              />
-              <div class="ev-placeholder-note" style="display: none;">
-                <strong>Job Advertisement Screenshot Box</strong>
-                <span>Letakkan tangkapan skrin iklan kerja di <code>images/job-ad-ssd.png</code>.</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="ev-panel" id="ev-panel-training">
-            <div class="ev-card-header">
-              <span class="ev-pill-tag">04 · TRAINING OPPORTUNITIES</span>
-              <h3>Training &amp; Skill Development Opportunities</h3>
-            </div>
-            <p class="ev-card-desc">
-              Internship tracks, training programmes, and hands-on learning opportunities relevant to secure software development.
-            </p>
-            <div class="ev-preview-frame">
-              <img
-                src="images/training-opportunity.png"
-                alt="Training Opportunities Overview"
-                class="ev-preview-img"
-                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-              />
-              <div class="ev-placeholder-note" style="display: none;">
-                <strong>Training Opportunities Box</strong>
-                <span>Letakkan gambar peluang latihan di <code>images/training-opportunity.png</code>.</span>
-              </div>
-            </div>
+        <p class="ev-card-desc">
+          Certificates earned from online courses, guided projects, and learning tracks on Coursera.
+        </p>
+        <div class="ev-preview-frame">
+          <img
+            src="images/cert-coursera.png"
+            alt="COURSERA Certificate"
+            class="ev-preview-img"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="ev-placeholder-note" style="display: none;">
+            <strong>COURSERA Certificate Box</strong>
+            <span>Letakkan gambar sijil Coursera di <code>images/cert-coursera.png</code>.</span>
           </div>
         </div>
-      </section>
+      </div>
+
+      <div class="ev-cert-view" id="cert-view-ibm">
+        <div class="ev-card-header">
+          <span class="ev-pill-tag">CERTIFICATES · IBM</span>
+          <h3>IBM Certificates</h3>
+        </div>
+        <p class="ev-card-desc">
+          Certificates or credentials earned through IBM technical courses and learning modules.
+        </p>
+        <div class="ev-preview-frame">
+          <img
+            src="images/cert-ibm.png"
+            alt="IBM Certificate"
+            class="ev-preview-img"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="ev-placeholder-note" style="display: none;">
+            <strong>IBM Certificate Box</strong>
+            <span>Letakkan gambar sijil IBM di <code>images/cert-ibm.png</code>.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ev-cert-view" id="cert-view-digital-rakyat">
+        <div class="ev-card-header">
+          <span class="ev-pill-tag">CERTIFICATES · DIGITAL RAKYAT</span>
+          <h3>DIGITAL RAKYAT Certificates</h3>
+        </div>
+        <p class="ev-card-desc">
+          Certificates from Digital Rakyat programmes supporting digital literacy and security awareness.
+        </p>
+        <div class="ev-preview-frame">
+          <img
+            src="images/cert-digital-rakyat.png"
+            alt="DIGITAL RAKYAT Certificate"
+            class="ev-preview-img"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="ev-placeholder-note" style="display: none;">
+            <strong>DIGITAL RAKYAT Certificate Box</strong>
+            <span>Letakkan gambar sijil Digital Rakyat di <code>images/cert-digital-rakyat.png</code>.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ev-cert-view" id="cert-view-universiti">
+        <div class="ev-card-header">
+          <span class="ev-pill-tag">CERTIFICATES · UNIVERSITI</span>
+          <h3>UNIVERSITI Certificates &amp; Workshops</h3>
+        </div>
+        <p class="ev-card-desc">
+          Certificates from university workshops, seminars, clubs, and academic programmes.
+        </p>
+        <div class="ev-preview-frame">
+          <img
+            src="images/cert-universiti.png"
+            alt="UNIVERSITI Certificate"
+            class="ev-preview-img"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="ev-placeholder-note" style="display: none;">
+            <strong>UNIVERSITI Certificate Box</strong>
+            <span>Letakkan gambar sijil universiti di <code>images/cert-universiti.png</code>.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ev-panel" id="ev-panel-job-ad">
+      <div class="ev-card-header">
+        <span class="ev-pill-tag">03 · JOB ADVERTISEMENT</span>
+        <h3>Secure Software Developer — Job Posting</h3>
+      </div>
+      <p class="ev-card-desc">
+        Screenshot of a Secure Software Developer job advertisement showing core responsibilities, technical stack, and role requirements.
+      </p>
+      <div class="ev-preview-frame">
+        <img
+          src="images/job-ad-ssd.png"
+          alt="Secure Software Developer Job Advertisement Screenshot"
+          class="ev-preview-img"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div class="ev-placeholder-note" style="display: none;">
+          <strong>Job Advertisement Screenshot Box</strong>
+          <span>Letakkan tangkapan skrin iklan kerja di <code>images/job-ad-ssd.png</code>.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ev-panel" id="ev-panel-training">
+      <div class="ev-card-header">
+        <span class="ev-pill-tag">04 · TRAINING OPPORTUNITIES</span>
+        <h3>Training &amp; Skill Development Opportunities</h3>
+      </div>
+      <p class="ev-card-desc">
+        Internship tracks, training programmes, and hands-on learning opportunities relevant to secure software development.
+      </p>
+      <div class="ev-preview-frame">
+        <img
+          src="images/training-opportunity.png"
+          alt="Training Opportunities Overview"
+          class="ev-preview-img"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div class="ev-placeholder-note" style="display: none;">
+          <strong>Training Opportunities Box</strong>
+          <span>Letakkan gambar peluang latihan di <code>images/training-opportunity.png</code>.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
       <!-- 8. CONTACT -->
       <section class="glass-card contact-me-card" id="sec-contact">
