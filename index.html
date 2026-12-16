@@ -14,6 +14,27 @@
   <link rel="stylesheet" href="highlights.css" />
   <link rel="stylesheet" href="evidence.css" />
   <link rel="stylesheet" href="contact.css" />
+  <style id="topbar-clean-nav-fix">
+    .topbar .nav-btn,
+    .topbar .nav-btn:hover,
+    .topbar .nav-btn:focus,
+    .topbar .nav-btn.active {
+      background: transparent !important;
+      background-color: transparent !important;
+      border: none !important;
+      border-color: transparent !important;
+      border-radius: 0 !important;
+      box-shadow: none !important;
+      font-size: 1.08rem !important;
+      font-weight: 500;
+    }
+
+    .topbar .nav-btn.active {
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 6px;
+    }
+  </style>
   <style id="skills-ribbon-fix">
     #panel-skills .skills-split-wrap {
       display: grid;
@@ -155,6 +176,28 @@
     }
   </style>
   <style id="work-side-by-side-fix">
+    #panel-computing .four-cards-grid .focus-item-card {
+      display: grid;
+      grid-template-rows: 3.1rem 1fr;
+      align-items: start;
+    }
+
+    #panel-computing .four-cards-grid .focus-card-title {
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: 3.1rem;
+      line-height: 1.25;
+      font-size: 0.96rem;
+    }
+
+    #panel-computing .four-cards-grid .focus-card-desc {
+      margin: 0.5rem 0 0;
+      text-align: center;
+    }
+
     #panel-work .work-split-wrap {
       display: grid;
       grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
@@ -175,6 +218,11 @@
       margin: 0 0 0.9rem;
     }
 
+    #panel-work .work-col-right .work-col-heading {
+      white-space: nowrap;
+      font-size: 0.98rem;
+    }
+
     #panel-work .work-content-box {
       flex: 1 1 auto;
       display: flex;
@@ -186,6 +234,8 @@
 
     #panel-work .work-role-title {
       margin: 0;
+      text-align: center;
+      width: 100%;
     }
 
     #panel-work .work-paragraph {
@@ -276,6 +326,10 @@
       #panel-work .work-col-heading {
         min-height: 0;
         align-items: flex-start;
+      }
+
+      #panel-work .work-col-right .work-col-heading {
+        white-space: normal;
       }
 
       #panel-work .work-center-divider {
@@ -567,10 +621,7 @@
             </div>
 
             <div class="work-col work-col-right">
-              <h4 class="work-col-heading pink-cap-heading">
-                INITIAL CAREER<br />
-                ASPIRATION
-              </h4>
+              <h4 class="work-col-heading pink-cap-heading">INITIAL CAREER ASPIRATION</h4>
               <div class="sub-glass work-content-box work-balanced-box">
                 <h5 class="work-role-title pink-cap-heading">SOFTWARE DEVELOPER</h5>
                 <p class="work-paragraph">
