@@ -162,10 +162,10 @@
       </div>
     </section>
 
-    <!-- ALIRAN SCROLL BERTERUSAN: SECTION A -> CAREER -> GROWTH -> HIGHLIGHTS -> EVIDENCE -> CONTACT -->
+    <!-- ALIRAN SCROLL BERTERUSAN SEPERTI PAGE PENUH: HOME -> CAREER -> GROWTH -> HIGHLIGHTS -> EVIDENCE -> CONTACT -->
     <main class="container main-content scroll-flow-main" id="next-focus-sec">
-      <!-- HOME: SECTION A -->
-      <section class="glass-card next-focus-card pop-motion-box" id="sec-a">
+      <!-- 1. HOME: SECTION A -->
+      <section class="glass-card next-focus-card" id="sec-a">
         <div class="section-head">
           <span class="sec-badge">HOME · SECTION A</span>
           <h2>Interests and Career Direction</h2>
@@ -185,28 +185,28 @@
 
         <div class="focus-panel is-visible" id="panel-computing">
           <div class="four-cards-grid">
-            <article class="sub-glass focus-item-card pop-motion-box">
+            <article class="sub-glass focus-item-card">
               <h4 class="focus-card-title pink-cap-heading">SOFTWARE DEVELOPMENT</h4>
               <p class="focus-card-desc">
                 I enjoy learning how to develop software and systems that can solve problems and help users.
               </p>
             </article>
 
-            <article class="sub-glass focus-item-card pop-motion-box">
+            <article class="sub-glass focus-item-card">
               <h4 class="focus-card-title pink-cap-heading">WEB DEVELOPMENT</h4>
               <p class="focus-card-desc">
                 I am interested in creating websites and web-based systems, especially designing interfaces and developing system functions.
               </p>
             </article>
 
-            <article class="sub-glass focus-item-card pop-motion-box">
+            <article class="sub-glass focus-item-card">
               <h4 class="focus-card-title pink-cap-heading">APPLICATION DEVELOPMENT</h4>
               <p class="focus-card-desc">
                 I enjoy exploring how to develop applications that are useful and make daily tasks easier.
               </p>
             </article>
 
-            <article class="sub-glass focus-item-card pop-motion-box">
+            <article class="sub-glass focus-item-card">
               <h4 class="focus-card-title pink-cap-heading">CYBERSECURITY</h4>
               <p class="focus-card-desc">
                 I am interested in learning how to protect systems, applications and user information from cyber threats.
@@ -297,7 +297,7 @@
           <div class="work-split-wrap">
             <div class="work-col work-col-left">
               <h4 class="work-col-heading pink-cap-heading">TYPE OF WORK THAT INTERESTS ME</h4>
-              <div class="sub-glass work-content-box work-balanced-box pop-motion-box">
+              <div class="sub-glass work-content-box work-balanced-box">
                 <p class="work-paragraph">
                   I have been interested in developing systems and applications since my first semester at university. As I learn more about software development throughout my studies, my interest continues to grow.
                 </p>
@@ -319,7 +319,7 @@
                 INITIAL CAREER<br />
                 ASPIRATION
               </h4>
-              <div class="sub-glass work-content-box work-balanced-box pop-motion-box">
+              <div class="sub-glass work-content-box work-balanced-box">
                 <h5 class="work-role-title pink-cap-heading">SOFTWARE DEVELOPER</h5>
                 <p class="work-paragraph">
                   My initial career aspiration is to become a Software Developer. My interest in this career began when I entered university and started studying Software Development. As I gained more knowledge and experience through lectures, assignments and practical projects, I began to understand how to develop systems and applications independently.
@@ -336,79 +336,155 @@
         </div>
       </section>
 
-      <!-- 2. CAREER -->
-      <section class="glass-card flow-section-card pop-motion-box" id="sec-career">
-        <div class="section-head flow-head">
-          <div>
-            <span class="sec-badge">CAREER</span>
-            <h2>Career Direction &amp; Experience</h2>
-          </div>
-          <a href="career.html" class="flow-page-link">Full Career Page →</a>
+      <!-- 2. CAREER PAGE SECTION -->
+      <section class="glass-card page-flow-card" id="sec-career">
+        <div class="section-head">
+          <span class="sec-badge">CAREER PATHWAY</span>
+          <h2>Career Direction &amp; Pathways</h2>
         </div>
 
-        <p class="flow-lead">
-          Focused on software development, web &amp; mobile applications, and cybersecurity pathways, supported by hands-on academic builds and practical work experience.
-        </p>
+        <div class="focus-tabs-row" role="tablist" aria-label="Career pathway tabs">
+          <button type="button" class="career-pill-btn is-active" data-target="career-panel-1">Career</button>
+          <button type="button" class="career-pill-btn" data-target="career-panel-2">Selected Career</button>
+          <button type="button" class="career-pill-btn" data-target="career-panel-3">Future Prospects</button>
+        </div>
+
+        <div class="career-panel is-visible" id="career-panel-1">
+          <div class="sub-glass page-detail-block">
+            <div class="page-block-head">
+              <span class="page-num-badge">01</span>
+              <div>
+                <h3 class="pink-cap-heading">SECURE SOFTWARE DEVELOPER</h3>
+                <p class="page-block-sub">Building resilient applications from the ground up with security embedded in every stage.</p>
+              </div>
+            </div>
+
+            <div class="page-info-table">
+              <div class="page-info-row">
+                <span class="page-info-cat pink-cap-heading">CATEGORY</span>
+                <span class="page-info-desc">Core focus in application engineering, input validation, authentication, and clean system architecture.</span>
+              </div>
+              <div class="page-info-row">
+                <span class="page-info-cat pink-cap-heading">DESCRIPTION</span>
+                <span class="page-info-desc">Developing web and mobile solutions while applying secure coding practices and database protection.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="career-panel" id="career-panel-2">
+          <div class="sub-glass page-detail-block">
+            <div class="page-block-head">
+              <span class="page-num-badge">02</span>
+              <div>
+                <h3 class="pink-cap-heading">SELECTED CAREER DIRECTION</h3>
+                <p class="page-block-sub">Software Developer with growing interest in Web Application Security.</p>
+              </div>
+            </div>
+            <p class="page-body-copy">
+              Combining practical experience in PHP, MySQL, Flutter, and UI/UX prototyping with structured security awareness.
+            </p>
+          </div>
+        </div>
+
+        <div class="career-panel" id="career-panel-3">
+          <div class="sub-glass page-detail-block">
+            <div class="page-block-head">
+              <span class="page-num-badge">03</span>
+              <div>
+                <h3 class="pink-cap-heading">FUTURE PROSPECTS</h3>
+                <p class="page-block-sub">Expanding into DevSecOps, AI Security, and full-cycle secure systems.</p>
+              </div>
+            </div>
+            <p class="page-body-copy">
+              Aiming to build dependable software systems while continuously strengthening threat awareness and technical depth.
+            </p>
+          </div>
+        </div>
       </section>
 
-      <!-- 3. GROWTH -->
-      <section class="glass-card flow-section-card pop-motion-box" id="sec-growth">
-        <div class="section-head flow-head">
-          <div>
-            <span class="sec-badge">GROWTH</span>
-            <h2>Continuous Learning &amp; Development</h2>
-          </div>
-          <a href="growth.html" class="flow-page-link">Full Growth Page →</a>
+      <!-- 3. GROWTH PAGE SECTION -->
+      <section class="glass-card page-flow-card" id="sec-growth">
+        <div class="section-head">
+          <span class="sec-badge">GROWTH</span>
+          <h2>Continuous Learning &amp; Development</h2>
         </div>
 
-        <p class="flow-lead">
-          Growing steadily through UniSZA coursework, UI/UX prototyping, Flutter &amp; PHP projects, and practical problem-solving.
-        </p>
+        <div class="sub-glass page-detail-block">
+          <div class="page-block-head">
+            <span class="page-num-badge">01</span>
+            <div>
+              <h3 class="pink-cap-heading">ACADEMIC &amp; PRACTICAL PROGRESSION</h3>
+              <p class="page-block-sub">UniSZA Software Development coursework, projects, and hands-on work experience.</p>
+            </div>
+          </div>
+          <p class="page-body-copy">
+            Developed systems and prototypes across web, mobile, and UI/UX workflows while building teamwork, communication, and adaptability through real tasks.
+          </p>
+        </div>
       </section>
 
-      <!-- 4. HIGHLIGHTS -->
-      <section class="glass-card flow-section-card pop-motion-box" id="sec-highlights">
-        <div class="section-head flow-head">
-          <div>
-            <span class="sec-badge">HIGHLIGHTS</span>
-            <h2>Projects &amp; Community (GPS 25/26)</h2>
-          </div>
-          <a href="highlights.html" class="flow-page-link">Full Highlights Page →</a>
+      <!-- 4. HIGHLIGHTS PAGE SECTION -->
+      <section class="glass-card page-flow-card" id="sec-highlights">
+        <div class="section-head">
+          <span class="sec-badge">HIGHLIGHTS</span>
+          <h2>Projects &amp; Community</h2>
         </div>
 
-        <p class="flow-lead">
-          Featured projects including Web-Based System, Smart Study Timer, and Sustainable Water Management prototype, alongside involvement in Sekretariat Gerakan Pengguna Siswa (GPS) 25/26.
-        </p>
+        <div class="sub-glass page-detail-block">
+          <div class="page-block-head">
+            <span class="page-num-badge">01</span>
+            <div>
+              <h3 class="pink-cap-heading">FEATURED BUILDS &amp; GPS (25/26)</h3>
+              <p class="page-block-sub">Web-Based System, Smart Study Timer, Sustainable Water Prototype, and Sekretariat Gerakan Pengguna Siswa (GPS) 25/26.</p>
+            </div>
+          </div>
+          <p class="page-body-copy">
+            Showcasing practical software prototypes alongside university club participation focused on collaboration and leadership.
+          </p>
+        </div>
       </section>
 
-      <!-- 5. EVIDENCE -->
-      <section class="glass-card flow-section-card pop-motion-box" id="sec-evidence">
-        <div class="section-head flow-head">
-          <div>
-            <span class="sec-badge">EVIDENCE</span>
-            <h2>Work &amp; Artifacts</h2>
-          </div>
-          <a href="evidence.html" class="flow-page-link">Full Evidence Page →</a>
+      <!-- 5. EVIDENCE PAGE SECTION -->
+      <section class="glass-card page-flow-card" id="sec-evidence">
+        <div class="section-head">
+          <span class="sec-badge">EVIDENCE</span>
+          <h2>Work &amp; Artifacts</h2>
         </div>
 
-        <p class="flow-lead">
-          Supporting documentation, project screenshots, and artifacts representing practical work and learning progress.
-        </p>
+        <div class="sub-glass page-detail-block">
+          <div class="page-block-head">
+            <span class="page-num-badge">01</span>
+            <div>
+              <h3 class="pink-cap-heading">PORTFOLIO ARTIFACTS &amp; DOCUMENTATION</h3>
+              <p class="page-block-sub">Interfaces, system previews, and learning milestones.</p>
+            </div>
+          </div>
+          <p class="page-body-copy">
+            Visual artifacts and project records documenting development progress across coursework and personal builds.
+          </p>
+        </div>
       </section>
 
-      <!-- 6. CONTACT -->
-      <section class="glass-card flow-section-card pop-motion-box" id="sec-contact">
-        <div class="section-head flow-head">
-          <div>
-            <span class="sec-badge">CONTACT</span>
-            <h2>Get in Touch</h2>
-          </div>
-          <a href="contact.html" class="flow-page-link">Full Contact Page →</a>
+      <!-- 6. CONTACT PAGE SECTION -->
+      <section class="glass-card page-flow-card" id="sec-contact">
+        <div class="section-head">
+          <span class="sec-badge">CONTACT</span>
+          <h2>Get in Touch</h2>
         </div>
 
-        <p class="flow-lead">
-          Feel free to reach out for software development, web/app projects, or cybersecurity opportunities.
-        </p>
+        <div class="sub-glass page-detail-block">
+          <div class="page-block-head">
+            <span class="page-num-badge">01</span>
+            <div>
+              <h3 class="pink-cap-heading">CONNECT WITH ALFATIHAH AMID</h3>
+              <p class="page-block-sub">Universiti Sultan Zainal Abidin (UniSZA) · Malaysia</p>
+            </div>
+          </div>
+          <p class="page-body-copy">
+            Reach out for software development, web &amp; mobile applications, UI/UX prototyping, or cybersecurity collaboration.
+          </p>
+        </div>
       </section>
     </main>
 
@@ -422,32 +498,9 @@
 
   <script src="script.js"></script>
   <script>
+    // Tab Section A
     const focusBtns = document.querySelectorAll(".focus-pill-btn");
     const focusPanels = document.querySelectorAll(".focus-panel");
-
-    function replayPanelMotion(panel) {
-      const bars = panel.querySelectorAll(".skill-ribbon-bar");
-      bars.forEach((bar) => {
-        bar.style.transition = "none";
-        bar.style.width = "0%";
-      });
-
-      const workBoxes = panel.querySelectorAll(".work-content-box");
-      workBoxes.forEach((box) => {
-        box.style.animation = "none";
-      });
-
-      void panel.offsetWidth;
-
-      bars.forEach((bar) => {
-        bar.style.transition = "";
-        bar.style.width = "";
-      });
-
-      workBoxes.forEach((box) => {
-        box.style.animation = "";
-      });
-    }
 
     focusBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -455,14 +508,74 @@
         focusBtns.forEach((b) => b.classList.remove("is-active"));
         btn.classList.add("is-active");
         focusPanels.forEach((panel) => {
-          const isMatch = panel.id === targetId;
-          panel.classList.toggle("is-visible", isMatch);
-          if (isMatch) {
-            replayPanelMotion(panel);
-          }
+          panel.classList.toggle("is-visible", panel.id === targetId);
         });
       });
     });
+
+    // Tab Career Pathway
+    const careerBtns = document.querySelectorAll(".career-pill-btn");
+    const careerPanels = document.querySelectorAll(".career-panel");
+
+    careerBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const targetId = btn.getAttribute("data-target");
+        careerBtns.forEach((b) => b.classList.remove("is-active"));
+        btn.classList.add("is-active");
+        careerPanels.forEach((panel) => {
+          panel.classList.toggle("is-visible", panel.id === targetId);
+        });
+      });
+    });
+
+    // Scroll Reveal: hanya nampak bila di-scroll masuk skrin
+    const revealEls = document.querySelectorAll(".page-flow-card, .next-focus-card");
+    revealEls.forEach((el) => el.classList.add("scroll-reveal-item"));
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-revealed");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+      revealEls.forEach((el) => observer.observe(el));
+    } else {
+      revealEls.forEach((el) => el.classList.add("is-revealed"));
+    }
+
+    // Nav bergerak/aktif mengikut seksyen yang sedang di-scroll
+    const navLinks = Array.from(document.querySelectorAll(".topbar .nav-btn"));
+    const trackedSections = navLinks
+      .map((link) => {
+        const id = (link.getAttribute("href") || "").replace("#", "");
+        const el = document.getElementById(id);
+        return el ? { link, el } : null;
+      })
+      .filter(Boolean);
+
+    function syncNavWithScroll() {
+      if (!trackedSections.length) return;
+      const pos = window.scrollY + 150;
+      let activeItem = trackedSections[0];
+
+      for (const item of trackedSections) {
+        if (item.el.offsetTop <= pos) {
+          activeItem = item;
+        }
+      }
+
+      navLinks.forEach((l) => l.classList.remove("active"));
+      if (activeItem) activeItem.link.classList.add("active");
+    }
+
+    window.addEventListener("scroll", syncNavWithScroll, { passive: true });
+    syncNavWithScroll();
   </script>
 </body>
 </html>

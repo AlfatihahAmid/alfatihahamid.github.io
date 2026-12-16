@@ -55,7 +55,7 @@ html {
 }
 
 /* ==========================================================================
-   SUSUNAN PROFIL IKUT RUJUKAN
+   SUSUNAN PROFIL
    ========================================================================== */
 .profile-layout-sec {
   padding-top: 24px;
@@ -275,7 +275,7 @@ html {
 }
 
 /* ==========================================================================
-   BAHAGIAN BAWAH & ALIRAN SCROLL BERTERUSAN KE CONTACT
+   ALIRAN SCROLL BERTERUSAN GAYA PAGE PENUH
    ========================================================================== */
 .next-focus-sec {
   padding-top: 14px;
@@ -288,45 +288,21 @@ html {
 }
 
 .next-focus-card,
-.flow-section-card {
+.page-flow-card {
   padding: clamp(24px, 4vw, 38px);
   scroll-margin-top: 84px;
 }
 
-.flow-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 12px;
+/* Scroll reveal: nampak bila di-scroll masuk skrin */
+.scroll-reveal-item {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
 }
 
-.flow-page-link {
-  display: inline-flex;
-  align-items: center;
-  padding: 7px 14px;
-  border-radius: 999px;
-  font-size: 0.82rem;
-  font-weight: 700;
-  color: #fbcfe8;
-  text-decoration: none;
-  background: rgba(244, 114, 182, 0.16);
-  border: 1px solid rgba(249, 168, 212, 0.42);
-  transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
-}
-
-.flow-page-link:hover {
-  transform: translateY(-2px);
-  background: rgba(244, 114, 182, 0.28);
-  color: #ffffff;
-}
-
-.flow-lead {
-  margin: 14px 0 0;
-  max-width: 68ch;
-  font-size: 0.95rem;
-  line-height: 1.65;
-  color: var(--text);
+.scroll-reveal-item.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 .pink-cap-heading {
@@ -341,10 +317,11 @@ html {
   justify-content: space-between;
   gap: 16px;
   margin-top: 24px;
-  margin-bottom: 32px;
+  margin-bottom: 28px;
 }
 
-.focus-pill-btn {
+.focus-pill-btn,
+.career-pill-btn {
   flex: 1 1 200px;
   padding: 12px 22px;
   border-radius: 14px;
@@ -357,18 +334,21 @@ html {
   transition: transform 0.22s ease, background 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
 }
 
-.focus-pill-btn:hover {
+.focus-pill-btn:hover,
+.career-pill-btn:hover {
   transform: translateY(-4px);
   background: rgba(244, 114, 182, 0.24);
   border-color: rgba(251, 207, 232, 0.65);
   color: #ffffff;
 }
 
-.focus-pill-btn:active {
+.focus-pill-btn:active,
+.career-pill-btn:active {
   transform: translateY(-6px);
 }
 
-.focus-pill-btn.is-active {
+.focus-pill-btn.is-active,
+.career-pill-btn.is-active {
   transform: translateY(-2px);
   background: rgba(236, 72, 153, 0.28);
   border-color: #fbcfe8;
@@ -376,11 +356,13 @@ html {
   box-shadow: 0 0 18px rgba(244, 114, 182, 0.32);
 }
 
-.focus-panel {
+.focus-panel,
+.career-panel {
   display: none;
 }
 
-.focus-panel.is-visible {
+.focus-panel.is-visible,
+.career-panel.is-visible {
   display: block;
 }
 
@@ -414,6 +396,84 @@ html {
   color: var(--text);
 }
 
+.page-detail-block {
+  padding: 22px;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.page-block-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.page-num-badge {
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: #fbcfe8;
+  background: rgba(244, 114, 182, 0.18);
+  border: 1px solid rgba(249, 168, 212, 0.45);
+}
+
+.page-block-head h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.page-block-sub {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.page-body-copy {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--text);
+}
+
+.page-info-table {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(249, 168, 212, 0.24);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.page-info-row {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 12px;
+  padding: 14px 16px;
+  border-top: 1px solid rgba(249, 168, 212, 0.16);
+}
+
+.page-info-row:first-child {
+  border-top: none;
+}
+
+.page-info-cat {
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.page-info-desc {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text);
+}
+
 @media (max-width: 960px) {
   .ref-profile-top {
     grid-template-columns: 1fr;
@@ -428,5 +488,10 @@ html {
   .ref-stats-grid,
   .four-cards-grid {
     grid-template-columns: 1fr;
+  }
+
+  .page-info-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
   }
 }
