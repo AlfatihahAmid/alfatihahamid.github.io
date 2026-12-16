@@ -1,5 +1,5 @@
 /* ==========================================================================
-   EVIDENCE.CSS — TEMA GELAP & PINK PORTFOLIO (TAB + SUB-TAB + KOTAK BESAR)
+   EVIDENCE.CSS — TEMA GELAP & PINK PORTFOLIO (TAB + SUB-TAB CERTIFICATES)
    ========================================================================== */
 
 .evidence-main {
@@ -49,13 +49,17 @@
   box-shadow: 0 0 18px rgba(244, 114, 182, 0.28);
 }
 
-/* BARIS SUB-TAB CERTIFICATES */
+/* BARIS SUB-TAB CERTIFICATES (HANYA KELUAR BILA CERTIFICATES AKTIF) */
 .ev-subtabs-wrap {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 12px;
   margin-top: 18px;
+}
+
+.ev-subtabs-wrap[hidden] {
+  display: none;
 }
 
 .ev-sub-tab {
