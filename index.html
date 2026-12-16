@@ -684,7 +684,6 @@
       }
     }
   </style>
-
   <style id="two-photos-motion-and-references-fix">
     @keyframes profilePhotoDrift {
       0%, 100% {
@@ -760,6 +759,53 @@
       #sec-contact .portrait-photo-card,
       #sec-contact .portrait-back-shape {
         animation: none !important;
+      }
+    }
+  </style>
+  <style id="section-inline-header-fix">
+    #sec-a .section-head-inline,
+    #sec-career .section-head-inline {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-bottom: 1.35rem;
+    }
+    #sec-a .sec-badge-inline,
+    #sec-career .sec-badge-inline {
+      font-size: 1.08rem !important;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    #sec-a .sec-divider-inline,
+    #sec-career .sec-divider-inline {
+      font-size: 1.35rem;
+      opacity: 0.55;
+      line-height: 1;
+      user-select: none;
+    }
+    #sec-a .sec-title-inline,
+    #sec-career .sec-title-inline {
+      margin: 0;
+      font-size: clamp(1.85rem, 3.2vw, 2.45rem) !important;
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    @media (max-width: 600px) {
+      #sec-a .section-head-inline,
+      #sec-career .section-head-inline {
+        gap: 0.45rem 0.65rem;
+      }
+      #sec-a .sec-badge-inline,
+      #sec-career .sec-badge-inline {
+        font-size: 0.96rem !important;
+      }
+      #sec-a .sec-title-inline,
+      #sec-career .sec-title-inline {
+        font-size: 1.55rem !important;
       }
     }
   </style>
@@ -885,9 +931,10 @@
     <main class="container main-content scroll-flow-main" id="next-focus-sec">
       <!-- 3. SECTION A: INTERESTS AND CAREER DIRECTION -->
       <section class="glass-card next-focus-card" id="sec-a">
-        <div class="section-head">
-          <span class="sec-badge">SECTION A</span>
-          <h2>Interests and Career Direction</h2>
+        <div class="section-head section-head-inline">
+          <span class="sec-badge sec-badge-inline">SECTION A</span>
+          <span class="sec-divider-inline" aria-hidden="true">·</span>
+          <h2 class="sec-title-inline">Interests and Career Direction</h2>
         </div>
         <div class="focus-tabs-row" role="tablist" aria-label="Section A focus tabs">
           <button type="button" class="focus-pill-btn is-active" data-target="panel-computing">
@@ -1042,9 +1089,10 @@
       </section>
       <!-- 4. CAREER -->
       <section class="glass-card career-shell-card" id="sec-career">
-        <div class="section-head">
-          <span class="sec-badge">CAREER PATHWAY</span>
-          <h2>Career Direction &amp; Pathways</h2>
+        <div class="section-head section-head-inline">
+          <span class="sec-badge sec-badge-inline">CAREER PATHWAY</span>
+          <span class="sec-divider-inline" aria-hidden="true">·</span>
+          <h2 class="sec-title-inline">Career Direction &amp; Pathways</h2>
         </div>
         <div class="focus-tabs-row career-top-tabs" role="tablist" aria-label="Career sections">
           <button type="button" class="focus-pill-btn is-active" data-target="panel-exploration">
@@ -2282,11 +2330,6 @@
                     <span class="ev-cert-year">Year: 27 Nov 2026</span>
                   </div>
                 </article>
-                
-                
-                
-                
-                
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2308,12 +2351,11 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">AI in the Real World</h4>
+                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Generative AI in Action – Badge</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
                     <span class="ev-cert-year">Year: 27 Nov 2026</span>
                   </div>
                 </article>
-                
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2335,7 +2377,7 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Natural and Artificial Language Processing</h4>
+                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Artificial Intelligence Fundamentals – Badge</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
                     <span class="ev-cert-year">Year: 27 Nov 2026</span>
                   </div>
@@ -2361,12 +2403,11 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Your Future in AI</h4>
+                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Data Fundamentals – Badge</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: 27 Nov 2026</span>
+                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
-                
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2388,9 +2429,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Bringing Websites to Life with JavaScript</h4>
+                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Customer Engagement: Communications and Personality Types – Badge</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
+                    <span class="ev-cert-year">Year: 29 Nov 2026</span>
                   </div>
                 </article>
                 <article class="ev-cert-card">
@@ -2414,9 +2455,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Develop an Interactive Task List Web Page</h4>
+                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Project Management Fundamentals – Badge</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
+                    <span class="ev-cert-year">Year: 29 Nov 2026</span>
                   </div>
                 </article>
                 <article class="ev-cert-card">
@@ -2440,9 +2481,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Developing Sites for the Web</h4>
+                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Agile Explorer – Badge</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
+                    <span class="ev-cert-year">Year: 29 Nov 2026</span>
                   </div>
                 </article>
                 <article class="ev-cert-card">
@@ -2466,9 +2507,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Introduction to HTML and CSS</h4>
+                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Enterprise Design Thinking Practitioner – Badge</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
+                    <span class="ev-cert-year">Year: 29 Nov 2026</span>
                   </div>
                 </article>
                 <article class="ev-cert-card">
@@ -2492,12 +2533,11 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Web Development Basics</h4>
+                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Enterprise Design Thinking Co-Creator – Badge</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
+                    <span class="ev-cert-year">Year: 29 Nov 2026</span>
                   </div>
                 </article>
-                
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2519,9 +2559,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Website Testing and Deployment</h4>
+                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">AI Ethics – Badge</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
+                    <span class="ev-cert-year">Year: 29 Nov 2026</span>
                   </div>
                 </article>
                 <article class="ev-cert-card">
@@ -2545,12 +2585,11 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Your Future in Web Development The Job Landscape</h4>
+                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Customer Engagement: Problem Solving and Process – Badge</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: 28 Nov 2026</span>
+                    <span class="ev-cert-year">Year: 29 Nov 2026</span>
                   </div>
                 </article>
-                
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2572,9 +2611,9 @@
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Enhancing Professional Readiness with Ai</h4>
+                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Working in a Digital World: Professional Skills – Badge</h4>
                     <p class="ev-cert-sub">Issued by: IBM</p>
-                    <span class="ev-cert-year">Year: 27 - 28 nov 2026</span>
+                    <span class="ev-cert-year">Year: 29 Nov 2026</span>
                   </div>
                 </article>
               </div>
@@ -2589,312 +2628,104 @@
                   <button
                     type="button"
                     class="ev-cert-img-btn"
-                    data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
+                    data-gallery="images/DR1.png,images/DR2.png,images/DR3.png,images/DR4.png"
                     data-start="0"
                     data-caption="DIGITAL RAKYAT Certificate 01"
                     aria-label="Open DIGITAL RAKYAT Certificate 01 in large view"
                   >
                     <img
-                      src="images/DG1.png"
+                      src="images/DR1.png"
                       alt="DIGITAL RAKYAT Certificate 01"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
                     <div class="ev-placeholder-note" style="display: none;">
-                      <strong>DG 01</strong>
-                      <span><code>images/DG1.png</code></span>
+                      <strong>DIGITAL RAKYAT 01</strong>
+                      <span><code>images/DR1.png</code></span>
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Cybersafe</h4>
+                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Intro to Artificial Intelligence</h4>
                     <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: 23 Oktober 2026</span>
+                    <span class="ev-cert-year">Year: 13 Nov 2026</span>
                   </div>
                 </article>
                 <article class="ev-cert-card">
                   <button
                     type="button"
                     class="ev-cert-img-btn"
-                    data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
+                    data-gallery="images/DR1.png,images/DR2.png,images/DR3.png,images/DR4.png"
                     data-start="1"
                     data-caption="DIGITAL RAKYAT Certificate 02"
                     aria-label="Open DIGITAL RAKYAT Certificate 02 in large view"
                   >
                     <img
-                      src="images/DG2.png"
+                      src="images/DR2.png"
                       alt="DIGITAL RAKYAT Certificate 02"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
                     <div class="ev-placeholder-note" style="display: none;">
-                      <strong>DG 02</strong>
-                      <span><code>images/DG2.png</code></span>
+                      <strong>DIGITAL RAKYAT 02</strong>
+                      <span><code>images/DR2.png</code></span>
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Introduction to AI</h4>
+                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Intro to Data &amp; Analytics</h4>
                     <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: 23 Oktober 2026</span>
+                    <span class="ev-cert-year">Year: 13 Nov 2026</span>
                   </div>
                 </article>
                 <article class="ev-cert-card">
                   <button
                     type="button"
                     class="ev-cert-img-btn"
-                    data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
+                    data-gallery="images/DR1.png,images/DR2.png,images/DR3.png,images/DR4.png"
                     data-start="2"
                     data-caption="DIGITAL RAKYAT Certificate 03"
                     aria-label="Open DIGITAL RAKYAT Certificate 03 in large view"
                   >
                     <img
-                      src="images/DG3.png"
+                      src="images/DR3.png"
                       alt="DIGITAL RAKYAT Certificate 03"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
                     <div class="ev-placeholder-note" style="display: none;">
-                      <strong>DG 03</strong>
-                      <span><code>images/DG3.png</code></span>
+                      <strong>DIGITAL RAKYAT 03</strong>
+                      <span><code>images/DR3.png</code></span>
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Introduction to Generative AI</h4>
+                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Intro to Cloud Computing</h4>
                     <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: 20 Oktober 2026</span>
+                    <span class="ev-cert-year">Year: 13 Nov 2026</span>
                   </div>
                 </article>
                 <article class="ev-cert-card">
                   <button
                     type="button"
                     class="ev-cert-img-btn"
-                    data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
+                    data-gallery="images/DR1.png,images/DR2.png,images/DR3.png,images/DR4.png"
                     data-start="3"
                     data-caption="DIGITAL RAKYAT Certificate 04"
                     aria-label="Open DIGITAL RAKYAT Certificate 04 in large view"
                   >
                     <img
-                      src="images/DG4.png"
+                      src="images/DR4.png"
                       alt="DIGITAL RAKYAT Certificate 04"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
                     <div class="ev-placeholder-note" style="display: none;">
-                      <strong>DG 04</strong>
-                      <span><code>images/DG4.png</code></span>
+                      <strong>DIGITAL RAKYAT 04</strong>
+                      <span><code>images/DR4.png</code></span>
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Personal Data Protection Right of Data Subjects</h4>
+                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Intro to Cybersecurity</h4>
                     <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: 28 November 2026</span>
-                  </div>
-                </article>
-                <article class="ev-cert-card">
-                  <button
-                    type="button"
-                    class="ev-cert-img-btn"
-                    data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
-                    data-start="4"
-                    data-caption="DIGITAL RAKYAT Certificate 05"
-                    aria-label="Open DIGITAL RAKYAT Certificate 05 in large view"
-                  >
-                    <img
-                      src="images/DG5.png"
-                      alt="DIGITAL RAKYAT Certificate 05"
-                      class="ev-cert-img"
-                      onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                    />
-                    <div class="ev-placeholder-note" style="display: none;">
-                      <strong>DG 05</strong>
-                      <span><code>images/DG5.png</code></span>
-                    </div>
-                  </button>
-                  <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Personal Data Protection Right of Data Subjects</h4>
-                    <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: 23 Oktober 2026</span>
-                  </div>
-                </article>
-                <article class="ev-cert-card">
-                  <button
-                    type="button"
-                    class="ev-cert-img-btn"
-                    data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
-                    data-start="5"
-                    data-caption="DIGITAL RAKYAT Certificate 06"
-                    aria-label="Open DIGITAL RAKYAT Certificate 06 in large view"
-                  >
-                    <img
-                      src="images/DG6.png"
-                      alt="DIGITAL RAKYAT Certificate 06"
-                      class="ev-cert-img"
-                      onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                    />
-                    <div class="ev-placeholder-note" style="display: none;">
-                      <strong>DG 06</strong>
-                      <span><code>images/DG6.png</code></span>
-                    </div>
-                  </button>
-                  <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Cloud</h4>
-                    <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: 23 Okt 2026</span>
-                  </div>
-                </article>
-                <article class="ev-cert-card">
-                  <button
-                    type="button"
-                    class="ev-cert-img-btn"
-                    data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
-                    data-start="6"
-                    data-caption="DIGITAL RAKYAT Certificate 07"
-                    aria-label="Open DIGITAL RAKYAT Certificate 07 in large view"
-                  >
-                    <img
-                      src="images/DG7.png"
-                      alt="DIGITAL RAKYAT Certificate 07"
-                      class="ev-cert-img"
-                      onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                    />
-                    <div class="ev-placeholder-note" style="display: none;">
-                      <strong>DG 07</strong>
-                      <span><code>images/DG7.png</code></span>
-                    </div>
-                  </button>
-                  <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Blockchain</h4>
-                    <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: 23 Okt 2026</span>
-                  </div>
-                </article>
-                <article class="ev-cert-card">
-                  <button
-                    type="button"
-                    class="ev-cert-img-btn"
-                    data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
-                    data-start="7"
-                    data-caption="DIGITAL RAKYAT Certificate 08"
-                    aria-label="Open DIGITAL RAKYAT Certificate 08 in large view"
-                  >
-                    <img
-                      src="images/DG8.png"
-                      alt="DIGITAL RAKYAT Certificate 08"
-                      class="ev-cert-img"
-                      onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                    />
-                    <div class="ev-placeholder-note" style="display: none;">
-                      <strong>DG 08</strong>
-                      <span><code>images/DG8.png</code></span>
-                    </div>
-                  </button>
-                  <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Penilaian Garis Panduan Pengadaptasian Kecerdasan Buatan (AI) Sektor Awam (GPAISA)</h4>
-                    <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: 23 Okt 2026</span>
-                  </div>
-                </article>
-                <article class="ev-cert-card">
-                  <button
-                    type="button"
-                    class="ev-cert-img-btn"
-                    data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
-                    data-start="8"
-                    data-caption="DIGITAL RAKYAT Certificate 09"
-                    aria-label="Open DIGITAL RAKYAT Certificate 09 in large view"
-                  >
-                    <img
-                      src="images/DG9.png"
-                      alt="DIGITAL RAKYAT Certificate 09"
-                      class="ev-cert-img"
-                      onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                    />
-                    <div class="ev-placeholder-note" style="display: none;">
-                      <strong>DG 09</strong>
-                      <span><code>images/DG9.png</code></span>
-                    </div>
-                  </button>
-                  <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">AI Safety</h4>
-                    <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: 23 Okt 2026</span>
-                  </div>
-                </article>
-                <article class="ev-cert-card">
-                  <button
-                    type="button"
-                    class="ev-cert-img-btn"
-                    data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
-                    data-start="9"
-                    data-caption="DIGITAL RAKYAT Certificate 10"
-                    aria-label="Open DIGITAL RAKYAT Certificate 10 in large view"
-                  >
-                    <img
-                      src="images/DG10.png"
-                      alt="DIGITAL RAKYAT Certificate 10"
-                      class="ev-cert-img"
-                      onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                    />
-                    <div class="ev-placeholder-note" style="display: none;">
-                      <strong>DG 10</strong>
-                      <span><code>images/DG10.png</code></span>
-                    </div>
-                  </button>
-                  <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">AI Nation: 2030 The MADANI Approach</h4>
-                    <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: 20 Okt 2026</span>
-                  </div>
-                </article>
-                <article class="ev-cert-card">
-                  <button
-                    type="button"
-                    class="ev-cert-img-btn"
-                    data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
-                    data-start="10"
-                    data-caption="DIGITAL RAKYAT Certificate 11"
-                    aria-label="Open DIGITAL RAKYAT Certificate 11 in large view"
-                  >
-                    <img
-                      src="images/DG11.png"
-                      alt="DIGITAL RAKYAT Certificate 11"
-                      class="ev-cert-img"
-                      onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                    />
-                    <div class="ev-placeholder-note" style="display: none;">
-                      <strong>DG 11</strong>
-                      <span><code>images/DG11.png</code></span>
-                    </div>
-                  </button>
-                  <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">AI Fluency</h4>
-                    <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: 23 Okt 2026</span>
-                  </div>
-                </article>
-                <article class="ev-cert-card">
-                  <button
-                    type="button"
-                    class="ev-cert-img-btn"
-                    data-gallery="images/DG1.png,images/DG2.png,images/DG3.png,images/DG4.png,images/DG5.png,images/DG6.png,images/DG7.png,images/DG8.png,images/DG9.png,images/DG10.png,images/DG11.png,images/DG12.png"
-                    data-start="11"
-                    data-caption="DIGITAL RAKYAT Certificate 12"
-                    aria-label="Open DIGITAL RAKYAT Certificate 12 in large view"
-                  >
-                    <img
-                      src="images/DG12.png"
-                      alt="DIGITAL RAKYAT Certificate 12"
-                      class="ev-cert-img"
-                      onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                    />
-                    <div class="ev-placeholder-note" style="display: none;">
-                      <strong>DG 12</strong>
-                      <span><code>images/DG12.png</code></span>
-                    </div>
-                  </button>
-                  <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Agentic AI</h4>
-                    <p class="ev-cert-sub">Issued by: Digital Rakyat</p>
-                    <span class="ev-cert-year">Year: 20 Okt 2026</span>
+                    <span class="ev-cert-year">Year: 13 Nov 2026</span>
                   </div>
                 </article>
               </div>
@@ -2902,163 +2733,59 @@
             <div class="ev-cert-view" id="cert-view-universiti">
               <div class="ev-card-header">
                 <span class="ev-pill-tag">CERTIFICATES · UNIVERSITI</span>
-                <h3>UNIVERSITI Certificates &amp; Workshops</h3>
+                <h3>UNIVERSITI Certificates</h3>
               </div>
               <div class="ev-cert-grid">
                 <article class="ev-cert-card">
                   <button
                     type="button"
                     class="ev-cert-img-btn"
-                    data-gallery="images/UNI1.jpg,images/UNI2.jpg,images/UNI3.jpg,images/UNI4.jpg,images/UNI5.png,images/UNI6.png"
+                    data-gallery="images/Uni1.png,images/Uni2.png"
                     data-start="0"
                     data-caption="UNIVERSITI Certificate 01"
                     aria-label="Open UNIVERSITI Certificate 01 in large view"
                   >
                     <img
-                      src="images/UNI1.jpg"
+                      src="images/Uni1.png"
                       alt="UNIVERSITI Certificate 01"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
                     <div class="ev-placeholder-note" style="display: none;">
-                      <strong>UNI 01</strong>
-                      <span><code>images/UNI1.jpg</code></span>
+                      <strong>UNIVERSITI 01</strong>
+                      <span><code>images/Uni1.png</code></span>
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Sijil Penghargaan Anugerah Dekan</h4>
-                    <p class="ev-cert-sub">Issued by: UNIVERSITI</p>
-                    <span class="ev-cert-year">Year: 18 nov 2025</span>
+                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Program Hari Pengguna Bijak Cilik</h4>
+                    <p class="ev-cert-sub">Issued by: Sekretariat Gerakan Pengguna Siswa (GPS)</p>
+                    <span class="ev-cert-year">Year: 2026</span>
                   </div>
                 </article>
                 <article class="ev-cert-card">
                   <button
                     type="button"
                     class="ev-cert-img-btn"
-                    data-gallery="images/UNI1.jpg,images/UNI2.jpg,images/UNI3.jpg,images/UNI4.jpg,images/UNI5.png,images/UNI6.png"
+                    data-gallery="images/Uni1.png,images/Uni2.png"
                     data-start="1"
                     data-caption="UNIVERSITI Certificate 02"
                     aria-label="Open UNIVERSITI Certificate 02 in large view"
                   >
                     <img
-                      src="images/UNI2.jpg"
+                      src="images/Uni2.png"
                       alt="UNIVERSITI Certificate 02"
                       class="ev-cert-img"
                       onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                     />
                     <div class="ev-placeholder-note" style="display: none;">
-                      <strong>UNI 02</strong>
-                      <span><code>images/UNI2.jpg</code></span>
+                      <strong>UNIVERSITI 02</strong>
+                      <span><code>images/Uni2.png</code></span>
                     </div>
                   </button>
                   <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Sijil Penghargaan Anugerah Dekan</h4>
-                    <p class="ev-cert-sub">Issued by: UNIVERSITI</p>
-                    <span class="ev-cert-year">Year: 2 Disember 2026</span>
-                  </div>
-                </article>
-                <article class="ev-cert-card">
-                  <button
-                    type="button"
-                    class="ev-cert-img-btn"
-                    data-gallery="images/UNI1.jpg,images/UNI2.jpg,images/UNI3.jpg,images/UNI4.jpg,images/UNI5.png,images/UNI6.png"
-                    data-start="2"
-                    data-caption="UNIVERSITI Certificate 03"
-                    aria-label="Open UNIVERSITI Certificate 03 in large view"
-                  >
-                    <img
-                      src="images/UNI3.jpg"
-                      alt="UNIVERSITI Certificate 03"
-                      class="ev-cert-img"
-                      onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                    />
-                    <div class="ev-placeholder-note" style="display: none;">
-                      <strong>UNI 03</strong>
-                      <span><code>images/UNI3.jpg</code></span>
-                    </div>
-                  </button>
-                  <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Sijil Penghargaan Exco Komunikasi (COMMEX)</h4>
-                    <p class="ev-cert-sub">Issued by: UNIVERSITI</p>
-                    <span class="ev-cert-year">Year: 2025/2026</span>
-                  </div>
-                </article>
-                <article class="ev-cert-card">
-                  <button
-                    type="button"
-                    class="ev-cert-img-btn"
-                    data-gallery="images/UNI1.jpg,images/UNI2.jpg,images/UNI3.jpg,images/UNI4.jpg,images/UNI5.png,images/UNI6.png"
-                    data-start="3"
-                    data-caption="UNIVERSITI Certificate 04"
-                    aria-label="Open UNIVERSITI Certificate 04 in large view"
-                  >
-                    <img
-                      src="images/UNI4.jpg"
-                      alt="UNIVERSITI Certificate 04"
-                      class="ev-cert-img"
-                      onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                    />
-                    <div class="ev-placeholder-note" style="display: none;">
-                      <strong>UNI 04</strong>
-                      <span><code>images/UNI4.jpg</code></span>
-                    </div>
-                  </button>
-                  <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Sijil Penyertaan program</h4>
-                    <p class="ev-cert-sub">Issued by: UNIVERSITI</p>
-                    <span class="ev-cert-year">Year: 18 april 2025</span>
-                  </div>
-                </article>
-                <article class="ev-cert-card">
-                  <button
-                    type="button"
-                    class="ev-cert-img-btn"
-                    data-gallery="images/UNI1.jpg,images/UNI2.jpg,images/UNI3.jpg,images/UNI4.jpg,images/UNI5.png,images/UNI6.png"
-                    data-start="4"
-                    data-caption="UNIVERSITI Certificate 05"
-                    aria-label="Open UNIVERSITI Certificate 05 in large view"
-                  >
-                    <img
-                      src="images/UNI5.png"
-                      alt="UNIVERSITI Certificate 05"
-                      class="ev-cert-img"
-                      onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                    />
-                    <div class="ev-placeholder-note" style="display: none;">
-                      <strong>UNI 05</strong>
-                      <span><code>images/UNI5.png</code></span>
-                    </div>
-                  </button>
-                  <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Sijil Penghargaan AJK Media & Teknikal</h4>
-                    <p class="ev-cert-sub">Issued by: UNIVERSITI</p>
-                    <span class="ev-cert-year">Year: 15-17 okt 2026</span>
-                  </div>
-                </article>
-                <article class="ev-cert-card">
-                  <button
-                    type="button"
-                    class="ev-cert-img-btn"
-                    data-gallery="images/UNI1.jpg,images/UNI2.jpg,images/UNI3.jpg,images/UNI4.jpg,images/UNI5.png,images/UNI6.png"
-                    data-start="5"
-                    data-caption="UNIVERSITI Certificate 06"
-                    aria-label="Open UNIVERSITI Certificate 06 in large view"
-                  >
-                    <img
-                      src="images/UNI6.png"
-                      alt="UNIVERSITI Certificate 06"
-                      class="ev-cert-img"
-                      onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                    />
-                    <div class="ev-placeholder-note" style="display: none;">
-                      <strong>UNI 06</strong>
-                      <span><code>images/UNI6.png</code></span>
-                    </div>
-                  </button>
-                  <div class="ev-cert-meta">
-                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Sijil Penyertaan Plogging</h4>
-                    <p class="ev-cert-sub">Issued by: UNIVERSITI</p>
-                    <span class="ev-cert-year">Year: 12 Okt 2024</span>
+                    <h4 class="ev-cert-title" style="font-size: 1.15rem; font-weight: 700; line-height: 1.35;">Bicara Kepenggunaan Siri 1/2026</h4>
+                    <p class="ev-cert-sub">Issued by: Sekretariat Gerakan Pengguna Siswa (GPS)</p>
+                    <span class="ev-cert-year">Year: 2026</span>
                   </div>
                 </article>
               </div>
@@ -3068,109 +2795,106 @@
           <div class="ev-panel" id="ev-panel-job-ad">
             <div class="ev-card-header">
               <span class="ev-pill-tag">JOB ADVERTISEMENT</span>
-              <h3>Actual Job Advertisements</h3>
+              <h3>Job Advertisement</h3>
             </div>
-            <div class="ev-cert-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); align-items: start;">
-              <!-- JOB 1 -->
-              <article class="sub-glass career-role-card">
-                <div class="role-header">
-                  <span class="role-num">01</span>
-                  <div>
-                    <h4 class="pink-cap-heading">JUNIOR PROGRAMMER – RYZEN ESOLUTIONS</h4>
+            <div class="ev-cert-grid">
+              <article class="ev-cert-card">
+                <button
+                  type="button"
+                  class="ev-cert-img-btn"
+                  data-gallery="images/job1.png,images/job2.png,images/job3.png"
+                  data-start="0"
+                  data-caption="Job Advertisement 01"
+                  aria-label="Open Job Advertisement 01 in large view"
+                >
+                  <img
+                    src="images/job1.png"
+                    alt="Job Advertisement 01"
+                    class="ev-cert-img"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div class="ev-placeholder-note" style="display: none;">
+                    <strong>JOB AD 01</strong>
+                    <span><code>images/job1.png</code></span>
                   </div>
-                </div>
-                <div class="ev-cert-grid" style="grid-template-columns: minmax(220px, 1fr); margin-top: 1rem;">
-                  <article class="ev-cert-card">
-                    <button
-                      type="button"
-                      class="ev-cert-img-btn"
-                      data-gallery="images/Job1.png,images/Job2.png"
-                      data-start="0"
-                      data-caption="Junior Programmer – Ryzen eSolutions"
-                      aria-label="Open Ryzen eSolutions Job Advertisement in large view"
-                    >
-                      <img
-                        src="images/Job1.png"
-                        alt="Junior Programmer Ryzen eSolutions"
-                        class="ev-cert-img"
-                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                      />
-                      <div class="ev-placeholder-note" style="display: none;">
-                        <strong>JOB 01 · RYZEN ESOLUTIONS</strong>
-                        <span><code>images/Job1.png</code></span>
-                      </div>
-                    </button>
-                  </article>
-                </div>
-                <div class="sub-glass work-content-box" style="margin-top: 1rem; gap: 1.05rem;">
-                  <p class="work-paragraph">
-                    <strong class="pink-highlight">Description:</strong> This job advertisement offers a Junior Programmer position at Ryzen eSolutions. The role involves developing web applications using PHP, Laravel, MySQL, HTML, CSS and JavaScript. It is suitable for fresh graduates with a Computer Science background. This opportunity matches my interest in Software Development and allows me to apply my programming skills.
-                  </p>
-                  <p class="work-paragraph">
-                    <strong class="pink-highlight">Company:</strong> Ryzen eSolutions (M) Sdn. Bhd.
-                  </p>
-                  <p class="work-paragraph" style="margin-bottom: 0;">
-                    <strong class="pink-highlight">Job Advertisement Link:</strong>
-                    <a
-                      href="https://www.ryzen.my/careers/junior-programmer"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="hl-card-link"
-                    >
-                      link →
-                    </a>
-                  </p>
+                </button>
+                <div class="ev-cert-meta">
+                  <h4 class="ev-cert-title">Software Engineer, Application Security</h4>
+                  <p class="ev-cert-sub">Issued by: AirAsia</p>
+                  <a
+                    class="ev-link-btn"
+                    href="https://www.linkedin.com/jobs/view/4318873549/?alternateChannel=search&amp;eBP=NOT_ELIGIBLE_FOR_JOB_RECOMMENDATION&amp;refId=c918e3b0-042c-41a6-a257-be447c87e99f&amp;trackingId=e6m5G8y5R1a4rG%2B48nR87A%3D%3D"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Open Source Link →
+                  </a>
                 </div>
               </article>
-              <!-- JOB 2 -->
-              <article class="sub-glass career-role-card">
-                <div class="role-header">
-                  <span class="role-num">02</span>
-                  <div>
-                    <h4 class="pink-cap-heading">JUNIOR SOFTWARE DEVELOPER – AEON CO. (M) BHD.</h4>
+              <article class="ev-cert-card">
+                <button
+                  type="button"
+                  class="ev-cert-img-btn"
+                  data-gallery="images/job1.png,images/job2.png,images/job3.png"
+                  data-start="1"
+                  data-caption="Job Advertisement 02"
+                  aria-label="Open Job Advertisement 02 in large view"
+                >
+                  <img
+                    src="images/job2.png"
+                    alt="Job Advertisement 02"
+                    class="ev-cert-img"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div class="ev-placeholder-note" style="display: none;">
+                    <strong>JOB AD 02</strong>
+                    <span><code>images/job2.png</code></span>
                   </div>
+                </button>
+                <div class="ev-cert-meta">
+                  <h4 class="ev-cert-title">Application Security Engineer</h4>
+                  <p class="ev-cert-sub">Issued by: Shopee</p>
+                  <a
+                    class="ev-link-btn"
+                    href="https://www.linkedin.com/jobs/view/4308335578/?alternateChannel=search&amp;eBP=NOT_ELIGIBLE_FOR_JOB_RECOMMENDATION&amp;refId=c918e3b0-042c-41a6-a257-be447c87e99f&amp;trackingId=67L35r%2BvQ0q284H9%2F9P9%2FA%3D%3D"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Open Source Link →
+                  </a>
                 </div>
-                <div class="ev-cert-grid" style="grid-template-columns: minmax(220px, 1fr); margin-top: 1rem;">
-                  <article class="ev-cert-card">
-                    <button
-                      type="button"
-                      class="ev-cert-img-btn"
-                      data-gallery="images/Job3.png,images/Job4.png"
-                      data-start="0"
-                      data-caption="Junior Software Developer – AEON Co. (M) Bhd."
-                      aria-label="Open AEON Job Advertisement in large view"
-                    >
-                      <img
-                        src="images/Job3.png"
-                        alt="Junior Software Developer — AEON Co. (M) Bhd."
-                        class="ev-cert-img"
-                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                      />
-                      <div class="ev-placeholder-note" style="display: none;">
-                        <strong>JOB 02 · AEON CO. (M) BHD.</strong>
-                        <span><code>images/Job3.png</code></span>
-                      </div>
-                    </button>
-                  </article>
-                </div>
-                <div class="sub-glass work-content-box" style="margin-top: 1rem; gap: 1.05rem;">
-                  <p class="work-paragraph">
-                    <strong class="pink-highlight">Description:</strong> This job involves developing, testing and improving software systems. It requires programming, database and problem-solving skills. This position matches my interest and academic background in Software Development.
-                  </p>
-                  <p class="work-paragraph">
-                    <strong class="pink-highlight">Company:</strong> AEON Co. (M) Bhd.
-                  </p>
-                  <p class="work-paragraph" style="margin-bottom: 0;">
-                    <strong class="pink-highlight">Job Advertisement Link:</strong>
-                    <a
-                      href="https://my.jobstreet.com/job/96512213?ref=search-standalone&type=standard&origin=showNewTab#sol=09bb111180e44f3add8d333717834d872322e1eb"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="hl-card-link"
-                    >
-                      link →
-                    </a>
-                  </p>
+              </article>
+              <article class="ev-cert-card">
+                <button
+                  type="button"
+                  class="ev-cert-img-btn"
+                  data-gallery="images/job1.png,images/job2.png,images/job3.png"
+                  data-start="2"
+                  data-caption="Job Advertisement 03"
+                  aria-label="Open Job Advertisement 03 in large view"
+                >
+                  <img
+                    src="images/job3.png"
+                    alt="Job Advertisement 03"
+                    class="ev-cert-img"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div class="ev-placeholder-note" style="display: none;">
+                    <strong>JOB AD 03</strong>
+                    <span><code>images/job3.png</code></span>
+                  </div>
+                </button>
+                <div class="ev-cert-meta">
+                  <h4 class="ev-cert-title">Information Security Engineer</h4>
+                  <p class="ev-cert-sub">Issued by: Maybank</p>
+                  <a
+                    class="ev-link-btn"
+                    href="https://www.linkedin.com/jobs/view/4233642623/?alternateChannel=search&amp;eBP=NOT_ELIGIBLE_FOR_JOB_RECOMMENDATION&amp;refId=c918e3b0-042c-41a6-a257-be447c87e99f&amp;trackingId=g%2F4%2Fj%2Fj6Q0e42r%2B2%2F%2B%2B%2B%2Bw%3D%3D"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Open Source Link →
+                  </a>
                 </div>
               </article>
             </div>
@@ -3179,477 +2903,239 @@
           <div class="ev-panel" id="ev-panel-training">
             <div class="ev-card-header">
               <span class="ev-pill-tag">TRAINING OPPORTUNITIES</span>
-              <h3>Training &amp; Skill Development Opportunities</h3>
-            </div>
-            <div class="sub-glass work-content-box" style="margin-bottom: 1.35rem;">
-              <h4 class="pink-cap-heading" style="margin: 0 0 0.35rem; font-size: 1.05rem;">AI Security Webinar – How Hackers Break Into AI</h4>
-              <p class="work-paragraph" style="margin: 0 0 0.65rem;">
-                An online webinar opportunity to explore AI security, understand how hackers exploit AI applications, learn about AI testing methods and gain awareness of emerging cybersecurity threats.
-              </p>
-              <p class="work-paragraph" style="margin: 0 0 0.35rem;">
-                <strong>Training Details:</strong>
-              </p>
-              <ul class="clean-list" style="margin: 0; padding-left: 1.2rem;">
-                <li><strong>Date:</strong> 27 November 2026</li>
-                <li><strong>Time:</strong> 8.00 PM – 9.00 PM</li>
-                <li><strong>Platform:</strong> Zoom</li>
-              </ul>
+              <h3>Training Opportunities</h3>
             </div>
             <div class="ev-cert-grid">
               <article class="ev-cert-card">
                 <button
                   type="button"
                   class="ev-cert-img-btn"
-                  data-gallery="images/Webinar1.jpg,images/Webinar2.jpg,images/Webinar3.jpg,images/Webinar4.jpg,images/Webinar5.jpg"
+                  data-gallery="images/train1.png,images/train2.png"
                   data-start="0"
-                  data-caption="AI Security Webinar – How Hackers Break Into AI"
-                  aria-label="Open Webinar Image 01 in large view"
+                  data-caption="Training Opportunity 01"
+                  aria-label="Open Training Opportunity 01 in large view"
                 >
                   <img
-                    src="images/Webinar1.jpg"
-                    alt="AI Security Webinar 01"
+                    src="images/train1.png"
+                    alt="Training Opportunity 01"
                     class="ev-cert-img"
                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                   />
                   <div class="ev-placeholder-note" style="display: none;">
-                    <strong>WEBINAR 01</strong>
-                    <span><code>images/Webinar1.jpg</code></span>
+                    <strong>TRAINING 01</strong>
+                    <span><code>images/train1.png</code></span>
                   </div>
                 </button>
+                <div class="ev-cert-meta">
+                  <h4 class="ev-cert-title">Cybersecurity Training &amp; Certification Programme</h4>
+                  <p class="ev-cert-sub">Issued by: Malaysia Digital Economy Corporation (MDEC)</p>
+                  <a
+                    class="ev-link-btn"
+                    href="https://mdec.my/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Open Source Link →
+                  </a>
+                </div>
               </article>
               <article class="ev-cert-card">
                 <button
                   type="button"
                   class="ev-cert-img-btn"
-                  data-gallery="images/Webinar1.jpg,images/Webinar2.jpg,images/Webinar3.jpg,images/Webinar4.jpg,images/Webinar5.jpg"
+                  data-gallery="images/train1.png,images/train2.png"
                   data-start="1"
-                  data-caption="AI Security Webinar – How Hackers Break Into AI"
-                  aria-label="Open Webinar Image 02 in large view"
+                  data-caption="Training Opportunity 02"
+                  aria-label="Open Training Opportunity 02 in large view"
                 >
                   <img
-                    src="images/Webinar2.jpg"
-                    alt="AI Security Webinar 02"
+                    src="images/train2.png"
+                    alt="Training Opportunity 02"
                     class="ev-cert-img"
                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                   />
                   <div class="ev-placeholder-note" style="display: none;">
-                    <strong>WEBINAR 02</strong>
-                    <span><code>images/Webinar2.jpg</code></span>
+                    <strong>TRAINING 02</strong>
+                    <span><code>images/train2.png</code></span>
                   </div>
                 </button>
-              </article>
-              <article class="ev-cert-card">
-                <button
-                  type="button"
-                  class="ev-cert-img-btn"
-                  data-gallery="images/Webinar1.jpg,images/Webinar2.jpg,images/Webinar3.jpg,images/Webinar4.jpg,images/Webinar5.jpg"
-                  data-start="2"
-                  data-caption="AI Security Webinar – How Hackers Break Into AI"
-                  aria-label="Open Webinar Image 03 in large view"
-                >
-                  <img
-                    src="images/Webinar3.jpg"
-                    alt="AI Security Webinar 03"
-                    class="ev-cert-img"
-                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                  />
-                  <div class="ev-placeholder-note" style="display: none;">
-                    <strong>WEBINAR 03</strong>
-                    <span><code>images/Webinar3.jpg</code></span>
-                  </div>
-                </button>
-              </article>
-              <article class="ev-cert-card">
-                <button
-                  type="button"
-                  class="ev-cert-img-btn"
-                  data-gallery="images/Webinar1.jpg,images/Webinar2.jpg,images/Webinar3.jpg,images/Webinar4.jpg,images/Webinar5.jpg"
-                  data-start="3"
-                  data-caption="AI Security Webinar – How Hackers Break Into AI"
-                  aria-label="Open Webinar Image 04 in large view"
-                >
-                  <img
-                    src="images/Webinar4.jpg"
-                    alt="AI Security Webinar 04"
-                    class="ev-cert-img"
-                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                  />
-                  <div class="ev-placeholder-note" style="display: none;">
-                    <strong>WEBINAR 04</strong>
-                    <span><code>images/Webinar4.jpg</code></span>
-                  </div>
-                </button>
-              </article>
-              <article class="ev-cert-card">
-                <button
-                  type="button"
-                  class="ev-cert-img-btn"
-                  data-gallery="images/Webinar1.jpg,images/Webinar2.jpg,images/Webinar3.jpg,images/Webinar4.jpg,images/Webinar5.jpg"
-                  data-start="4"
-                  data-caption="AI Security Webinar – How Hackers Break Into AI"
-                  aria-label="Open Webinar Image 05 in large view"
-                >
-                  <img
-                    src="images/Webinar5.jpg"
-                    alt="AI Security Webinar 05"
-                    class="ev-cert-img"
-                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                  />
-                  <div class="ev-placeholder-note" style="display: none;">
-                    <strong>WEBINAR 05</strong>
-                    <span><code>images/Webinar5.jpg</code></span>
-                  </div>
-                </button>
+                <div class="ev-cert-meta">
+                  <h4 class="ev-cert-title">Cybersecurity Courses &amp; Skills Training</h4>
+                  <p class="ev-cert-sub">Issued by: Coursera</p>
+                  <a
+                    class="ev-link-btn"
+                    href="https://www.coursera.org/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Open Source Link →
+                  </a>
+                </div>
               </article>
             </div>
           </div>
         </div>
       </section>
-      <!-- 7B. REFERENCES -->
-      <section class="glass-card references-box-card" id="sec-references">
-        <div class="section-head">
-          <span class="sec-badge">REFERENCES</span>
-          <h2>References</h2>
-        </div>
-        <ul class="references-list">
-          <li class="reference-item-box">
-            <strong>1.</strong> OWASP Foundation. (n.d.). <em>OWASP Top Ten</em>. https://owasp.org/www-project-top-ten/
-          </li>
-          <li class="reference-item-box">
-            <strong>2.</strong> ISC2. (n.d.). <em>Certified Secure Software Lifecycle Professional (CSSLP)</em>. https://www.isc2.org/certifications/csslp
-          </li>
-          <li class="reference-item-box">
-            <strong>3.</strong> CompTIA. (n.d.). <em>CompTIA Security+ Certification</em>. https://www.comptia.org/certifications/security
-          </li>
-          <li class="reference-item-box">
-            <strong>4.</strong> Ryzen eSolutions (M) Sdn. Bhd. (n.d.). <em>Junior Programmer Career Listing</em>. https://www.ryzen.my/careers/junior-programmer
-          </li>
-          <li class="reference-item-box">
-            <strong>5.</strong> AEON Co. (M) Bhd. (n.d.). <em>Junior Software Developer Job Listing</em> (via JobStreet). https://my.jobstreet.com/job/96512213
-          </li>
-        </ul>
-      </section>
-      <!-- 8. CONTACT -->
+      <!-- 8. CONTACT ME -->
       <section class="glass-card contact-me-card" id="sec-contact">
         <div class="contact-me-header">
-          <h2 class="pink-cap-heading contact-me-title">CONTACT ME</h2>
+          <h2 class="contact-me-title">Contact Me</h2>
           <p class="contact-me-intro">
-            I am always willing to learn new things, work with others, and gain experience to improve my skills in web development, cybersecurity, and digital technology.
+            Thank you for exploring my e-portfolio. Please feel free to reach out if you would like to connect, collaborate, or learn more about my work.
           </p>
         </div>
         <div class="contact-me-grid">
           <div class="contact-channels-col">
+            <a class="contact-channel-item" href="mailto:alfatihahamid@gmail.com">
+              <span class="contact-channel-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M4.5 7L12 12.5L19.5 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="contact-channel-text">alfatihahamid@gmail.com</span>
+            </a>
+            <a class="contact-channel-item" href="https://alfatihahamid.github.io/" target="_blank" rel="noopener noreferrer">
+              <span class="contact-channel-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+                  <ellipse cx="12" cy="12" rx="4.2" ry="9" stroke="currentColor" stroke-width="1.6" />
+                  <path d="M3.5 12H20.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="contact-channel-text">https://alfatihahamid.github.io/</span>
+            </a>
+            <a class="contact-channel-item" href="https://www.linkedin.com/in/alfatihah-amid-096a16327/" target="_blank" rel="noopener noreferrer">
+              <span class="contact-channel-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="3.5" y="3.5" width="17" height="17" rx="3" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M8 10.5V16.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+                  <circle cx="8" cy="7.6" r="1.15" fill="currentColor" />
+                  <path d="M12 16.5V12.8C12 11.5 12.9 10.6 14.1 10.6C15.2 10.6 16 11.4 16 12.7V16.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="contact-channel-text">LinkedIn Profile</span>
+            </a>
             <a class="contact-channel-item" href="https://github.com/AlfatihahAmid" target="_blank" rel="noopener noreferrer">
-              <span class="channel-badge channel-github" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.2-3.1-.12-.29-.52-1.47.11-3.06 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.82 0c2.22-1.5 3.2-1.18 3.2-1.18.63 1.59.23 2.77.11 3.06.75.81 1.2 1.84 1.2 3.1 0 4.43-2.7 5.4-5.27 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z" />
+              <span class="contact-channel-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3.2C7.1 3.2 3.2 7.1 3.2 12C3.2 15.9 5.7 19.2 9.2 20.4C9.6 20.5 9.8 20.2 9.8 19.9V18.2C7.3 18.7 6.8 17.2 6.8 17.2C6.4 16.2 5.8 15.9 5.8 15.9C5 15.4 5.9 15.4 5.9 15.4C6.8 15.5 7.2 16.3 7.2 16.3C7.9 17.6 9.2 17.2 9.8 16.9C9.9 16.4 10.1 16 10.4 15.8C8.4 15.6 6.3 14.8 6.3 11.4C6.3 10.4 6.7 9.6 7.3 9C7.2 8.8 6.9 7.8 7.4 6.5C7.4 6.5 8.2 6.2 9.9 7.4C10.6 7.2 11.3 7.1 12 7.1C12.7 7.1 13.4 7.2 14.1 7.4C15.8 6.2 16.6 6.5 16.6 6.5C17.1 7.8 16.8 8.8 16.7 9C17.3 9.6 17.7 10.4 17.7 11.4C17.7 14.8 15.6 15.6 13.6 15.8C13.9 16.1 14.2 16.7 14.2 17.5V19.9C14.2 20.2 14.4 20.5 14.8 20.4C18.3 19.2 20.8 15.9 20.8 12C20.8 7.1 16.9 3.2 12 3.2Z" fill="currentColor" />
                 </svg>
               </span>
-              <span class="channel-text">GitHub</span>
-            </a>
-            <a class="contact-channel-item" href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
-              <span class="channel-badge channel-linkedin" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M6.94 8.5H3.56V19.5H6.94V8.5zM5.25 3.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM20.44 13.02c0-2.83-1.51-4.15-3.52-4.15-1.62 0-2.35.89-2.76 1.52V8.5h-3.38c.04.96 0 11 0 11h3.38v-6.14c0-.33.02-.66.12-.9.27-.66.87-1.35 1.89-1.35 1.33 0 1.87 1.02 1.87 2.51V19.5h3.38v-6.48z" />
-                </svg>
-              </span>
-              <span class="channel-text">LinkedIn</span>
-            </a>
-            <a class="contact-channel-item" href="mailto:nralfatihah00@gmail.com">
-              <span class="channel-badge channel-email" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" />
-                  <path d="M3 6.5l9 6.5 9-6.5" />
-                </svg>
-              </span>
-              <span class="channel-text">nralfatihah00@gmail.com</span>
+              <span class="contact-channel-text">GitHub Profile</span>
             </a>
           </div>
           <div class="contact-portrait-col">
             <div class="portrait-stage">
-              <span class="portrait-back-shape" aria-hidden="true"></span>
-              <span class="phone-float-icon phone-top-right" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-                  <path d="M15 3a6 6 0 0 1 6 6" />
-                  <path d="M15 7a2 2 0 0 1 2 2" />
-                </svg>
-              </span>
+              <div class="portrait-back-shape"></div>
               <div class="portrait-photo-card">
                 <img
-                  src="images/contact.jpg"
+                  src="images/profile2.jpg"
                   alt="Siti Noor Alfatihah binti Che Amid"
                   class="portrait-photo-img"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                 />
+                <div class="portrait-photo-fallback" style="display: none;">
+                  <span>AA</span>
+                  <small>images/profile2.jpg</small>
+                </div>
               </div>
-              <span class="phone-float-icon phone-bottom-left" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-                  <path d="M15 3a6 6 0 0 1 6 6" />
-                  <path d="M15 7a2 2 0 0 1 2 2" />
+              <div class="phone-float-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M18 14C18 11.8 19.8 10 22 10H26.5C28.4 10 30.1 11.3 30.5 13.2L32 20.2C32.3 21.8 31.6 23.4 30.2 24.3L26.8 26.5C29.1 31.2 32.8 34.9 37.5 37.2L39.7 33.8C40.6 32.4 42.2 31.7 43.8 32L50.8 33.5C52.7 33.9 54 35.6 54 37.5V42C54 44.2 52.2 46 50 46H47C29.3 46 15 31.7 15 14V14Z" fill="url(#phoneGrad)" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" />
+                  <path d="M39 14C44.5 14 49 18.5 49 24" stroke="#fbcfe8" stroke-width="2.6" stroke-linecap="round" />
+                  <path d="M39 20C41.2 20 43 21.8 43 24" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" />
+                  <defs>
+                    <linearGradient id="phoneGrad" x1="15" y1="10" x2="54" y2="46" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#f472b6" />
+                      <stop offset="1" stop-color="#a855f7" />
+                    </linearGradient>
+                  </defs>
                 </svg>
-              </span>
+              </div>
             </div>
           </div>
         </div>
       </section>
+      <!-- 9. REFERENCES -->
+      <section class="glass-card references-box-card" id="sec-references">
+        <div class="section-head">
+          <span class="sec-badge">SOURCES &amp; REFERENCES</span>
+          <h2>References</h2>
+        </div>
+        <ul class="references-list">
+          <li class="reference-item-box">
+            <strong>AirAsia (n.d.).</strong> <em>Software Engineer, Application Security</em> [Job advertisement]. LinkedIn. Retrieved from https://www.linkedin.com/jobs/view/4318873549/
+          </li>
+          <li class="reference-item-box">
+            <strong>Shopee (n.d.).</strong> <em>Application Security Engineer</em> [Job advertisement]. LinkedIn. Retrieved from https://www.linkedin.com/jobs/view/4308335578/
+          </li>
+          <li class="reference-item-box">
+            <strong>Maybank (n.d.).</strong> <em>Information Security Engineer</em> [Job advertisement]. LinkedIn. Retrieved from https://www.linkedin.com/jobs/view/4233642623/
+          </li>
+          <li class="reference-item-box">
+            <strong>Malaysia Digital Economy Corporation (MDEC) (n.d.).</strong> <em>Cybersecurity Training &amp; Certification Programme</em>. Retrieved from https://mdec.my/
+          </li>
+          <li class="reference-item-box">
+            <strong>Coursera (n.d.).</strong> <em>Cybersecurity Courses &amp; Skills Training</em>. Retrieved from https://www.coursera.org/
+          </li>
+        </ul>
+      </section>
     </main>
-    <!-- LIGHTBOX UNTUK GAMBAR HIGHLIGHTS & EVIDENCE -->
-    <div class="image-lightbox" id="imageLightbox" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
+    <!-- LIGHTBOX MODAL -->
+    <div class="lightbox" id="imageLightbox" aria-hidden="true">
       <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
       <div class="lightbox-dialog">
         <div class="lightbox-top-bar">
-          <div class="lightbox-title-group">
-            <p class="lightbox-caption" id="lightboxCaption"></p>
-            <span class="lightbox-counter" id="lightboxCounter"></span>
-          </div>
-          <button type="button" class="lightbox-close-btn" id="lightboxClose" aria-label="Close preview">× Close</button>
+          <span class="lightbox-counter" id="lightboxCounter">1 / 1</span>
+          <button type="button" class="lightbox-close-btn" id="lightboxCloseBtn" aria-label="Close preview">
+            ← Back to Portfolio
+          </button>
         </div>
         <div class="lightbox-img-wrap">
-          <button type="button" class="lightbox-nav-btn lightbox-prev-btn" id="lightboxPrev" aria-label="Previous image">‹</button>
-          <img src="" alt="" id="lightboxImg" class="lightbox-full-img" />
-          <button type="button" class="lightbox-nav-btn lightbox-next-btn" id="lightboxNext" aria-label="Next image">›</button>
+          <button type="button" class="lightbox-nav-btn prev" id="lightboxPrevBtn" aria-label="Previous image">‹</button>
+          <img src="" alt="" class="lightbox-full-img" id="lightboxFullImg" />
+          <button type="button" class="lightbox-nav-btn next" id="lightboxNextBtn" aria-label="Next image">›</button>
         </div>
+        <p class="lightbox-caption" id="lightboxCaption"></p>
       </div>
     </div>
-    <footer class="footer no-print">
-      <div class="container footer-inner">
-        <span>Alfatihah Amid • Security E-Portfolio</span>
-        <a href="#top" style="color:inherit;text-decoration:none;">Back to Top ↑</a>
-      </div>
+    <!-- FOOTER -->
+    <footer class="site-footer no-print">
+      <p>© 2026 Siti Noor Alfatihah binti Che Amid · UniSZA Security E-Portfolio</p>
     </footer>
   </div>
   <script src="script.js"></script>
-  <script>
-    // Tab Section A
-    const focusBtns = document.querySelectorAll("#sec-a .focus-pill-btn");
-    const focusPanels = document.querySelectorAll("#sec-a .focus-panel");
-    focusBtns.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const targetId = btn.getAttribute("data-target");
-        focusBtns.forEach((b) => b.classList.remove("is-active"));
-        btn.classList.add("is-active");
-        focusPanels.forEach((panel) => {
-          panel.classList.toggle("is-visible", panel.id === targetId);
-        });
-      });
-    });
-    // Tab Career
-    const careerBtns = document.querySelectorAll(".career-top-tabs .focus-pill-btn");
-    const careerPanels = document.querySelectorAll("#sec-career .focus-panel");
-    careerBtns.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const targetId = btn.getAttribute("data-target");
-        careerBtns.forEach((b) => b.classList.remove("is-active"));
-        btn.classList.add("is-active");
-        careerPanels.forEach((panel) => {
-          panel.classList.toggle("is-visible", panel.id === targetId);
-        });
-      });
-    });
-    // Tab Growth
-    const growthBtns = document.querySelectorAll(".growth-top-tabs .focus-pill-btn");
-    const growthPanels = document.querySelectorAll("#sec-growth .focus-panel");
-    growthBtns.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const targetId = btn.getAttribute("data-target");
-        growthBtns.forEach((b) => b.classList.remove("is-active"));
-        btn.classList.add("is-active");
-        growthPanels.forEach((panel) => {
-          panel.classList.toggle("is-visible", panel.id === targetId);
-        });
-      });
-    });
-    // Tab Highlights (Project & Community)
-    const hlTabBtns = document.querySelectorAll("#sec-highlights .hl-tab-btn");
-    const hlPanels = document.querySelectorAll("#sec-highlights .hl-panel");
-    hlTabBtns.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const targetId = btn.getAttribute("data-target");
-        hlTabBtns.forEach((b) => {
-          b.classList.remove("is-active");
-          b.setAttribute("aria-selected", "false");
-        });
-        hlPanels.forEach((p) => p.classList.remove("is-active"));
-        btn.classList.add("is-active");
-        btn.setAttribute("aria-selected", "true");
-        const panel = document.getElementById(targetId);
-        if (panel) panel.classList.add("is-active");
-      });
-    });
-    // Tab Evidence & Sub-Tab Certificates
-    const evMainTabs = document.querySelectorAll("#sec-evidence .ev-main-tab");
-    const evPanels = document.querySelectorAll("#sec-evidence .ev-panel");
-    const evCertSubtabs = document.getElementById("evCertSubtabs");
-    const evSubTabs = document.querySelectorAll("#sec-evidence .ev-sub-tab");
-    const evCertViews = document.querySelectorAll("#sec-evidence .ev-cert-view");
-    evMainTabs.forEach((tab) => {
-      tab.addEventListener("click", () => {
-        const selectedTab = tab.getAttribute("data-ev-tab");
-        evMainTabs.forEach((t) => {
-          const isMatch = t === tab;
-          t.classList.toggle("is-active", isMatch);
-          t.setAttribute("aria-selected", isMatch ? "true" : "false");
-        });
-        evPanels.forEach((panel) => {
-          panel.classList.toggle("is-active", panel.id === `ev-panel-${selectedTab}`);
-        });
-        if (evCertSubtabs) {
-          evCertSubtabs.hidden = selectedTab !== "certificates";
+  <script src="highlights.js"></script>
+  <script id="resume-single-fullscreen-script">
+    (function () {
+      const lightbox = document.getElementById("imageLightbox");
+      const closeBtn = document.getElementById("lightboxCloseBtn");
+      const backdrop = document.getElementById("lightboxBackdrop");
+      if (!lightbox) return;
+      function clearSingleFullscreen() {
+        lightbox.classList.remove("is-single-fullscreen");
+      }
+      document.addEventListener("click", function (e) {
+        const trigger = e.target.closest("[data-single-fullscreen='true']");
+        if (trigger) {
+          setTimeout(function () {
+            lightbox.classList.add("is-single-fullscreen");
+          }, 10);
+        }
+      }, true);
+      if (closeBtn) {
+        closeBtn.addEventListener("click", clearSingleFullscreen);
+      }
+      if (backdrop) {
+        backdrop.addEventListener("click", clearSingleFullscreen);
+      }
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          clearSingleFullscreen();
         }
       });
-    });
-    evSubTabs.forEach((subTab) => {
-      subTab.addEventListener("click", () => {
-        const source = subTab.getAttribute("data-cert-source");
-        evSubTabs.forEach((s) => {
-          const isMatch = s === subTab;
-          s.classList.toggle("is-active", isMatch);
-          s.setAttribute("aria-selected", isMatch ? "true" : "false");
-        });
-        evCertViews.forEach((view) => {
-          view.classList.toggle("is-active", view.id === `cert-view-${source}`);
-        });
-      });
-    });
-    // Lightbox Highlights & Evidence Certificates
-    const lightbox = document.getElementById("imageLightbox");
-    const lightboxImg = document.getElementById("lightboxImg");
-    const lightboxCaption = document.getElementById("lightboxCaption");
-    const lightboxCounter = document.getElementById("lightboxCounter");
-    const lightboxClose = document.getElementById("lightboxClose");
-    const lightboxBackdrop = document.getElementById("lightboxBackdrop");
-    const lightboxPrev = document.getElementById("lightboxPrev");
-    const lightboxNext = document.getElementById("lightboxNext");
-    let currentGallery = [];
-    let currentIndex = 0;
-    let currentCaption = "";
-    function renderGallerySlide() {
-      if (!lightboxImg || currentGallery.length === 0) return;
-      lightboxImg.src = currentGallery[currentIndex];
-      lightboxImg.alt = `${currentCaption} (${currentIndex + 1} of ${currentGallery.length})`;
-      if (lightboxCaption) lightboxCaption.textContent = currentCaption;
-      if (lightboxCounter) {
-        lightboxCounter.textContent = currentGallery.length > 1
-          ? `${currentIndex + 1} / ${currentGallery.length}`
-          : "";
-      }
-      const showNav = currentGallery.length > 1;
-      if (lightboxPrev) lightboxPrev.style.display = showNav ? "inline-flex" : "none";
-      if (lightboxNext) lightboxNext.style.display = showNav ? "inline-flex" : "none";
-    }
-    function openLightbox(imagesList, captionText, startIndex = 0, isSingleFullscreen = false) {
-      if (!lightbox || !imagesList || imagesList.length === 0) return;
-      currentGallery = imagesList;
-      currentIndex = Math.max(0, Math.min(startIndex, imagesList.length - 1));
-      currentCaption = captionText || "Preview";
-      lightbox.classList.toggle("is-single-fullscreen", Boolean(isSingleFullscreen));
-      if (lightboxClose) {
-        lightboxClose.textContent = isSingleFullscreen ? "← Back" : "× Close";
-      }
-      renderGallerySlide();
-      lightbox.classList.add("is-open");
-      lightbox.setAttribute("aria-hidden", "false");
-      document.body.style.overflow = "hidden";
-      const imgWrap = lightbox.querySelector(".lightbox-img-wrap");
-      if (imgWrap) imgWrap.scrollTop = 0;
-    }
-    function closeLightbox() {
-      if (!lightbox || !lightboxImg) return;
-      lightbox.classList.remove("is-open", "is-single-fullscreen");
-      lightbox.setAttribute("aria-hidden", "true");
-      if (lightboxClose) lightboxClose.textContent = "× Close";
-      lightboxImg.src = "";
-      currentGallery = [];
-      currentIndex = 0;
-      document.body.style.overflow = "";
-    }
-    function stepSlide(delta) {
-      if (currentGallery.length <= 1) return;
-      currentIndex = (currentIndex + delta + currentGallery.length) % currentGallery.length;
-      renderGallerySlide();
-    }
-    document.querySelectorAll("#sec-highlights .hl-img-btn, #sec-highlights .hl-gps-photo-btn, #sec-evidence .ev-cert-img-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const galleryAttr = btn.getAttribute("data-gallery");
-        const startAttr = parseInt(btn.getAttribute("data-start") || "0", 10);
-        const list = galleryAttr ? galleryAttr.split(",").map((s) => s.trim()).filter(Boolean) : [];
-        const caption = btn.getAttribute("data-caption") || "";
-        const isSingleFullscreen = btn.getAttribute("data-single-fullscreen") === "true";
-        openLightbox(list, caption, Number.isNaN(startAttr) ? 0 : startAttr, isSingleFullscreen);
-      });
-    });
-    if (lightboxPrev) lightboxPrev.addEventListener("click", () => stepSlide(-1));
-    if (lightboxNext) lightboxNext.addEventListener("click", () => stepSlide(1));
-    if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
-    if (lightboxBackdrop) lightboxBackdrop.addEventListener("click", closeLightbox);
-    document.addEventListener("keydown", (event) => {
-      if (!lightbox || !lightbox.classList.contains("is-open")) return;
-      if (event.key === "Escape") closeLightbox();
-      if (event.key === "ArrowLeft") stepSlide(-1);
-      if (event.key === "ArrowRight") stepSlide(1);
-    });
-    // Scroll Reveal: hanya nampak bila di-scroll masuk skrin
-    const revealEls = document.querySelectorAll(
-      ".next-focus-card, .career-shell-card, .growth-shell-card, .hl-wrap, .evidence-shell-card, .references-box-card, .contact-me-card"
-    );
-    revealEls.forEach((el) => el.classList.add("scroll-reveal-item"));
-    if ("IntersectionObserver" in window) {
-      const observer = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("is-revealed");
-              observer.unobserve(entry.target);
-            }
-          });
-        },
-        { threshold: 0.1 }
-      );
-      revealEls.forEach((el) => observer.observe(el));
-    } else {
-      revealEls.forEach((el) => el.classList.add("is-revealed"));
-    }
-    // Bila klik Contact di nav, skrol supaya kotak Contact duduk kemas dalam 1 paparan
-    const contactNavLink = document.querySelector('.topbar .nav-btn[href="#sec-contact"]');
-    const contactSectionEl = document.getElementById("sec-contact");
-    if (contactNavLink && contactSectionEl) {
-      contactNavLink.addEventListener("click", (e) => {
-        e.preventDefault();
-        contactSectionEl.classList.add("is-revealed");
-        const topbarEl = document.querySelector(".topbar");
-        const navHeight = topbarEl ? topbarEl.getBoundingClientRect().height : 72;
-        const secRect = contactSectionEl.getBoundingClientRect();
-        const secAbsoluteTop = window.scrollY + secRect.top;
-        const availableH = window.innerHeight - navHeight;
-        const extraCenterOffset = Math.max(12, (availableH - secRect.height) / 2);
-        const targetScrollY = Math.max(0, secAbsoluteTop - navHeight - extraCenterOffset);
-        window.scrollTo({ top: targetScrollY, behavior: "smooth" });
-      });
-    }
-    // Nav bergerak/aktif mengikut seksyen yang sedang di-scroll
-    const navLinks = Array.from(document.querySelectorAll(".topbar .nav-btn"));
-    const trackedSections = navLinks
-      .map((link) => {
-        const id = (link.getAttribute("href") || "").replace("#", "");
-        const el = document.getElementById(id);
-        return el ? { link, el } : null;
-      })
-      .filter(Boolean);
-    function syncNavWithScroll() {
-      if (!trackedSections.length) return;
-      const pos = window.scrollY + 150;
-      let activeItem = trackedSections[0];
-      for (const item of trackedSections) {
-        if (item.el.offsetTop <= pos) {
-          activeItem = item;
-        }
-      }
-      navLinks.forEach((l) => l.classList.remove("active"));
-      if (activeItem) activeItem.link.classList.add("active");
-    }
-    window.addEventListener("scroll", syncNavWithScroll, { passive: true });
-    syncNavWithScroll();
+    })();
   </script>
 </body>
 </html>
