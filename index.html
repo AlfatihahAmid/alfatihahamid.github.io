@@ -3801,28 +3801,41 @@
       ];
 
       const placements = [
-        { top: "6%",  left: "4%",   size: 32, anim: "bgIconDriftA",    dur: "9s",  delay: "0s",   op: 0.34 },
-        { top: "11%", left: "22%",  size: 24, anim: "bgIconDriftB",    dur: "11s", delay: "-2s",  op: 0.28 },
-        { top: "8%",  left: "48%",  size: 28, anim: "bgIconSpinSlow",  dur: "18s", delay: "-4s",  op: 0.25 },
-        { top: "13%", left: "74%",  size: 34, anim: "bgIconDriftA",    dur: "10s", delay: "-1s",  op: 0.32 },
-        { top: "7%",  left: "92%",  size: 26, anim: "bgIconDriftB",    dur: "12s", delay: "-5s",  op: 0.30 },
-        { top: "26%", left: "8%",   size: 26, anim: "bgIconDriftB",    dur: "10.5s",delay:"-3s",  op: 0.28 },
-        { top: "24%", left: "35%",  size: 30, anim: "bgIconDriftA",    dur: "12.5s",delay:"-6s",  op: 0.24 },
-        { top: "28%", left: "63%",  size: 25, anim: "bgIconDriftB",    dur: "9.5s", delay:"-1.5s",op: 0.27 },
-        { top: "25%", left: "86%",  size: 32, anim: "bgIconSpinSlow",  dur: "20s", delay: "-7s",  op: 0.26 },
-        { top: "46%", left: "5%",   size: 34, anim: "bgIconDriftA",    dur: "11.5s",delay:"-2.5s",op: 0.30 },
-        { top: "49%", left: "27%",  size: 24, anim: "bgIconDriftB",    dur: "10s", delay: "-4.5s",op: 0.25 },
-        { top: "45%", left: "54%",  size: 30, anim: "bgIconDriftA",    dur: "13s", delay: "-1.2s",op: 0.26 },
-        { top: "51%", left: "79%",  size: 27, anim: "bgIconDriftB",    dur: "11s", delay: "-3.8s",op: 0.29 },
-        { top: "47%", left: "94%",  size: 25, anim: "bgIconSpinSlow",  dur: "17s", delay: "-6.5s",op: 0.27 },
-        { top: "68%", left: "7%",   size: 28, anim: "bgIconDriftB",    dur: "10.8s",delay:"-2.2s",op: 0.29 },
-        { top: "71%", left: "31%",  size: 32, anim: "bgIconDriftA",    dur: "12s", delay: "-5.2s",op: 0.25 },
-        { top: "67%", left: "58%",  size: 26, anim: "bgIconDriftB",    dur: "9.8s", delay: "-3.1s",op: 0.27 },
-        { top: "72%", left: "84%",  size: 30, anim: "bgIconDriftA",    dur: "11.2s",delay:"-0.8s",op: 0.30 },
-        { top: "86%", left: "14%",  size: 26, anim: "bgIconDriftA",    dur: "10.4s",delay:"-4.1s",op: 0.28 },
-        { top: "88%", left: "43%",  size: 28, anim: "bgIconDriftB",    dur: "12.2s",delay:"-2.7s",op: 0.25 },
-        { top: "85%", left: "71%",  size: 32, anim: "bgIconSpinSlow",  dur: "19s", delay: "-5.8s",op: 0.26 },
-        { top: "89%", left: "91%",  size: 25, anim: "bgIconDriftA",    dur: "9.6s", delay: "-1.9s",op: 0.31 }
+        // Tepi kiri (rapat & jelas di ruang tepi kiri)
+        { top: "4%",  left: "1.5%", size: 32, anim: "bgIconDriftA",   dur: "9s",   delay: "0s",    op: 0.56 },
+        { top: "10%", left: "4.2%", size: 26, anim: "bgIconDriftB",   dur: "11s",  delay: "-2s",   op: 0.50 },
+        { top: "16%", left: "1.2%", size: 30, anim: "bgIconSpinSlow", dur: "18s",  delay: "-4s",   op: 0.48 },
+        { top: "22%", left: "4.8%", size: 28, anim: "bgIconDriftA",   dur: "10s",  delay: "-1s",   op: 0.54 },
+        { top: "29%", left: "1.6%", size: 34, anim: "bgIconDriftB",   dur: "12s",  delay: "-5s",   op: 0.52 },
+        { top: "35%", left: "4.5%", size: 25, anim: "bgIconDriftA",   dur: "10.5s",delay: "-3s",   op: 0.48 },
+        { top: "41%", left: "1.3%", size: 32, anim: "bgIconSpinSlow", dur: "19s",  delay: "-6s",   op: 0.55 },
+        { top: "47%", left: "5.0%", size: 27, anim: "bgIconDriftB",   dur: "9.5s", delay: "-1.5s", op: 0.50 },
+        { top: "53%", left: "1.5%", size: 34, anim: "bgIconDriftA",   dur: "12.5s",delay: "-7s",   op: 0.56 },
+        { top: "59%", left: "4.3%", size: 26, anim: "bgIconDriftB",   dur: "11.5s",delay: "-2.5s", op: 0.49 },
+        { top: "65%", left: "1.2%", size: 30, anim: "bgIconDriftA",   dur: "10s",  delay: "-4.5s", op: 0.53 },
+        { top: "71%", left: "4.7%", size: 32, anim: "bgIconSpinSlow", dur: "17s",  delay: "-1.2s", op: 0.50 },
+        { top: "77%", left: "1.6%", size: 28, anim: "bgIconDriftB",   dur: "11s",  delay: "-3.8s", op: 0.55 },
+        { top: "83%", left: "4.4%", size: 34, anim: "bgIconDriftA",   dur: "10.8s",delay: "-6.5s", op: 0.52 },
+        { top: "89%", left: "1.4%", size: 26, anim: "bgIconDriftB",   dur: "12s",  delay: "-2.2s", op: 0.56 },
+        { top: "94%", left: "4.9%", size: 30, anim: "bgIconDriftA",   dur: "9.8s", delay: "-5.2s", op: 0.51 },
+
+        // Tepi kanan (rapat & jelas di ruang tepi kanan)
+        { top: "5%",  left: "94.5%",size: 32, anim: "bgIconDriftB",   dur: "9.4s", delay: "-0.5s", op: 0.56 },
+        { top: "11%", left: "92.2%",size: 26, anim: "bgIconDriftA",   dur: "11.2s",delay: "-2.4s", op: 0.50 },
+        { top: "17%", left: "95.0%",size: 30, anim: "bgIconSpinSlow", dur: "18s",  delay: "-4.2s", op: 0.49 },
+        { top: "23%", left: "91.8%",size: 28, anim: "bgIconDriftB",   dur: "10.3s",delay: "-1.3s", op: 0.54 },
+        { top: "29%", left: "94.6%",size: 34, anim: "bgIconDriftA",   dur: "12.1s",delay: "-5.1s", op: 0.52 },
+        { top: "35%", left: "92.0%",size: 25, anim: "bgIconDriftB",   dur: "10.7s",delay: "-3.2s", op: 0.48 },
+        { top: "41%", left: "95.1%",size: 32, anim: "bgIconSpinSlow", dur: "20s",  delay: "-6.1s", op: 0.55 },
+        { top: "47%", left: "91.6%",size: 27, anim: "bgIconDriftA",   dur: "9.7s", delay: "-1.8s", op: 0.50 },
+        { top: "53%", left: "94.7%",size: 34, anim: "bgIconDriftB",   dur: "12.4s",delay: "-7.2s", op: 0.56 },
+        { top: "59%", left: "92.1%",size: 26, anim: "bgIconDriftA",   dur: "11.4s",delay: "-2.7s", op: 0.49 },
+        { top: "65%", left: "95.0%",size: 30, anim: "bgIconDriftB",   dur: "10.2s",delay: "-4.6s", op: 0.53 },
+        { top: "71%", left: "91.7%",size: 32, anim: "bgIconSpinSlow", dur: "17.5s",delay: "-1.4s", op: 0.50 },
+        { top: "77%", left: "94.6%",size: 28, anim: "bgIconDriftA",   dur: "11.1s",delay: "-3.9s", op: 0.55 },
+        { top: "83%", left: "92.2%",size: 34, anim: "bgIconDriftB",   dur: "10.9s",delay: "-6.4s", op: 0.52 },
+        { top: "89%", left: "94.9%",size: 26, anim: "bgIconDriftA",   dur: "12.2s",delay: "-2.1s", op: 0.56 },
+        { top: "94%", left: "91.9%",size: 30, anim: "bgIconDriftB",   dur: "9.9s", delay: "-5.4s", op: 0.51 }
       ];
 
       container.innerHTML = "";
