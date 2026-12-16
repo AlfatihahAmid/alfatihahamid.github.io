@@ -25,7 +25,6 @@
       backdrop-filter: none !important;
       -webkit-backdrop-filter: none !important;
     }
-
     .topbar .nav-btn,
     .topbar .nav-btn:hover,
     .topbar .nav-btn:focus {
@@ -40,7 +39,6 @@
       font-weight: 500;
       padding: 0.42rem 1.05rem !important;
     }
-
     .topbar .nav-btn::after,
     .topbar .nav-btn::before,
     .topbar .nav-btn.active::after,
@@ -48,7 +46,6 @@
       content: none !important;
       display: none !important;
     }
-
     .topbar .nav-btn.active {
       background: rgba(92, 22, 56, 0.55) !important;
       background-color: rgba(92, 22, 56, 0.55) !important;
@@ -68,11 +65,9 @@
       gap: 1.75rem;
       align-items: start;
     }
-
     #panel-skills .skills-column {
       min-width: 0;
     }
-
     #panel-skills .skills-cols-caption {
       display: flex;
       justify-content: space-between;
@@ -82,20 +77,17 @@
       margin: 0.5rem 0 0.85rem;
       gap: 0.75rem;
     }
-
     #panel-skills .skill-ribbon-list {
       display: flex;
       flex-direction: column;
       gap: 0.85rem;
     }
-
     #panel-skills .skill-ribbon-row {
       display: grid;
       grid-template-columns: 135px minmax(90px, 1fr) 48px;
       align-items: center;
       gap: 0.75rem;
     }
-
     #panel-skills .skill-left-name {
       font-weight: 600;
       font-size: 0.95rem;
@@ -103,7 +95,6 @@
       overflow: hidden;
       text-overflow: ellipsis;
     }
-
     #panel-skills .skill-ribbon-track {
       position: relative;
       height: 12px;
@@ -113,7 +104,6 @@
       overflow: hidden;
       box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.28);
     }
-
     #panel-skills .skill-ribbon-bar {
       height: 100%;
       width: var(--fill-w, 70%);
@@ -134,14 +124,12 @@
         skillRibbonPulse 2.4s ease-in-out infinite alternate;
       box-shadow: 0 0 12px rgba(244, 114, 182, 0.55);
     }
-
     #panel-skills .skill-right-pct {
       text-align: right;
       font-weight: 700;
       font-size: 0.9rem;
       font-variant-numeric: tabular-nums;
     }
-
     #panel-skills .skills-center-divider {
       display: flex;
       justify-content: center;
@@ -149,7 +137,6 @@
       min-height: 220px;
       padding: 0.25rem 0;
     }
-
     #panel-skills .divider-pulse-line {
       display: block;
       width: 2px;
@@ -164,7 +151,6 @@
         transparent
       );
     }
-
     @keyframes skillRibbonFlow {
       0% {
         background-position: 0% 50%;
@@ -173,7 +159,6 @@
         background-position: 260% 50%;
       }
     }
-
     @keyframes skillRibbonPulse {
       0% {
         filter: brightness(0.95) saturate(1.05);
@@ -182,18 +167,15 @@
         filter: brightness(1.15) saturate(1.25);
       }
     }
-
     @media (max-width: 820px) {
       #panel-skills .skills-split-wrap {
         grid-template-columns: 1fr;
         gap: 1.25rem;
       }
-
       #panel-skills .skills-center-divider {
         display: none;
       }
     }
-
     @media (max-width: 480px) {
       #panel-skills .skill-ribbon-row {
         grid-template-columns: 105px minmax(60px, 1fr) 42px;
@@ -207,7 +189,6 @@
       grid-template-rows: 3.1rem 1fr;
       align-items: start;
     }
-
     #panel-computing .four-cards-grid .focus-card-title {
       margin: 0;
       display: flex;
@@ -218,37 +199,31 @@
       line-height: 1.25;
       font-size: 0.96rem;
     }
-
     #panel-computing .four-cards-grid .focus-card-desc {
       margin: 0.5rem 0 0;
       text-align: center;
     }
-
     #panel-work .work-split-wrap {
       display: grid;
       grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
       gap: 1.75rem;
       align-items: stretch;
     }
-
     #panel-work .work-col {
       display: flex;
       flex-direction: column;
       min-width: 0;
     }
-
     #panel-work .work-col-heading {
       min-height: 3.1rem;
       display: flex;
       align-items: flex-end;
       margin: 0 0 0.9rem;
     }
-
     #panel-work .work-col-right .work-col-heading {
       white-space: nowrap;
       font-size: 0.98rem;
     }
-
     #panel-work .work-content-box {
       flex: 1 1 auto;
       display: flex;
@@ -257,18 +232,15 @@
       gap: 0.9rem;
       padding: 1.25rem 1.35rem;
     }
-
     #panel-work .work-role-title {
       margin: 0;
       text-align: center;
       width: 100%;
     }
-
     #panel-work .work-paragraph {
       margin: 0;
       line-height: 1.65;
     }
-
     #panel-work .work-center-divider {
       position: relative;
       display: flex;
@@ -278,7 +250,6 @@
       width: 18px;
       min-height: 100%;
     }
-
     #panel-work .work-center-divider .divider-pulse-line {
       position: relative;
       display: block;
@@ -301,7 +272,6 @@
       animation: workDividerFlowY 3.4s linear infinite;
       box-shadow: 0 0 14px rgba(244, 114, 182, 0.55);
     }
-
     #panel-work .work-center-divider .divider-pulse-line::after {
       content: "";
       position: absolute;
@@ -319,7 +289,6 @@
       );
       animation: workDividerTravelY 2.3s ease-in-out infinite;
     }
-
     @keyframes workDividerFlowY {
       0% {
         background-position: 50% 0%;
@@ -328,7 +297,6 @@
         background-position: 50% 280%;
       }
     }
-
     @keyframes workDividerTravelY {
       0% {
         top: -22%;
@@ -342,22 +310,18 @@
         opacity: 0.25;
       }
     }
-
     @media (max-width: 820px) {
       #panel-work .work-split-wrap {
         grid-template-columns: 1fr;
         gap: 1.25rem;
       }
-
       #panel-work .work-col-heading {
         min-height: 0;
         align-items: flex-start;
       }
-
       #panel-work .work-col-right .work-col-heading {
         white-space: normal;
       }
-
       #panel-work .work-center-divider {
         display: none;
       }
@@ -367,42 +331,34 @@
     #sec-contact.contact-me-card {
       padding: 1.75rem 2.15rem !important;
     }
-
     #sec-contact .contact-me-header {
       margin-bottom: 1.35rem !important;
     }
-
     #sec-contact .contact-me-title {
       font-size: 1.85rem !important;
       margin-bottom: 0.45rem !important;
     }
-
     #sec-contact .contact-me-intro {
       font-size: 1.02rem !important;
       line-height: 1.55 !important;
       max-width: 72ch;
       margin: 0 auto !important;
     }
-
     #sec-contact .contact-me-grid {
       gap: 1.65rem !important;
       align-items: center !important;
     }
-
     #sec-contact .contact-channels-col {
       gap: 0.85rem !important;
     }
-
     #sec-contact .contact-channel-item {
       padding: 0.9rem 1.2rem !important;
       font-size: 1.04rem !important;
     }
-
     #sec-contact .portrait-stage {
       max-width: 270px !important;
       margin: 0 auto !important;
     }
-
     #sec-contact .portrait-photo-card,
     #sec-contact .portrait-photo-img {
       max-height: 300px !important;
@@ -410,11 +366,9 @@
       object-fit: cover !important;
       object-position: center top !important;
     }
-
     #sec-contact .portrait-back-shape {
       transform: rotate(-4deg) scale(0.98) !important;
     }
-
     #sec-contact .phone-float-icon {
       transform: scale(0.92) !important;
     }
@@ -425,7 +379,6 @@
       max-width: 100% !important;
       width: 100% !important;
     }
-
     #sec-highlights #hlPanelProjectIndex .hl-three-grid {
       display: flex !important;
       flex-wrap: wrap !important;
@@ -435,7 +388,6 @@
       width: 100% !important;
       margin: 0 auto !important;
     }
-
     #sec-highlights #hlPanelProjectIndex .hl-theme-box {
       flex: 1 1 360px !important;
       max-width: 470px !important;
@@ -446,12 +398,10 @@
       justify-content: space-between !important;
       text-align: center !important;
     }
-
     #sec-highlights #hlPanelProjectIndex .hl-img-btn {
       width: 100% !important;
       margin: 0 auto 1rem !important;
     }
-
     #sec-highlights #hlPanelProjectIndex .hl-img-thumb {
       width: 100% !important;
       height: 195px !important;
@@ -459,12 +409,10 @@
       border-radius: 12px !important;
       display: block !important;
     }
-
     @media (max-width: 640px) {
       #sec-highlights.hl-wrap {
         padding: 1.35rem 1rem !important;
       }
-
       #sec-highlights #hlPanelProjectIndex .hl-theme-box {
         flex: 1 1 100% !important;
         max-width: 100% !important;
@@ -482,7 +430,6 @@
     p, a, span, div, li, td, th, label, strong, em {
       font-family: 'Poppins', sans-serif !important;
     }
-
     .opening-script-name,
     .opening-script-name * {
       font-family: 'Great Vibes', cursive !important;
@@ -495,7 +442,6 @@
       border-radius: 22px;
       box-sizing: border-box;
     }
-
     #panel-prospects .sec-d-topic-header {
       display: flex;
       align-items: center;
@@ -504,7 +450,6 @@
       margin-bottom: 1.35rem;
       text-align: center;
     }
-
     #panel-prospects .sec-d-split {
       display: grid;
       grid-template-columns: minmax(0, 1fr) 24px minmax(0, 1fr);
@@ -512,7 +457,6 @@
       align-items: stretch;
       width: 100%;
     }
-
     #panel-prospects .sec-d-col {
       display: flex;
       flex-direction: column;
@@ -520,7 +464,6 @@
       min-width: 0;
       width: 100%;
     }
-
     #panel-prospects .sec-d-heading-box {
       width: 100%;
       min-height: 3.1rem;
@@ -535,7 +478,6 @@
       margin: 0 0 0.95rem;
       box-sizing: border-box;
     }
-
     #panel-prospects .sec-d-impact-box {
       flex: 1 1 auto;
       width: 100%;
@@ -549,20 +491,17 @@
       border: 1px solid rgba(255, 255, 255, 0.14);
       box-sizing: border-box;
     }
-
     #panel-prospects .sec-d-impact-box p {
       margin: 0;
       line-height: 1.65;
       text-align: center;
     }
-
     #panel-prospects .sec-d-single-list {
       display: flex;
       flex-direction: column;
       gap: 0.65rem;
       width: 100%;
     }
-
     #panel-prospects .sec-d-single-box {
       width: 100%;
       padding: 0.78rem 1.05rem;
@@ -575,13 +514,11 @@
       box-sizing: border-box;
       transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
     }
-
     #panel-prospects .sec-d-single-box:hover {
       transform: translateY(-2px);
       border-color: rgba(244, 114, 182, 0.52);
       background: rgba(244, 114, 182, 0.08);
     }
-
     #panel-prospects .sec-d-center-divider {
       position: relative;
       display: flex;
@@ -591,7 +528,6 @@
       width: 24px;
       min-height: 100%;
     }
-
     #panel-prospects .sec-d-center-divider .divider-pulse-line {
       position: relative;
       display: block;
@@ -614,7 +550,6 @@
       animation: workDividerFlowY 3.4s linear infinite;
       box-shadow: 0 0 14px rgba(244, 114, 182, 0.55);
     }
-
     #panel-prospects .sec-d-center-divider .divider-pulse-line::after {
       content: "";
       position: absolute;
@@ -632,13 +567,11 @@
       );
       animation: workDividerTravelY 2.3s ease-in-out infinite;
     }
-
     @media (max-width: 820px) {
       #panel-prospects .sec-d-split {
         grid-template-columns: 1fr;
         gap: 1.15rem;
       }
-
       #panel-prospects .sec-d-center-divider {
         display: none;
       }
@@ -649,12 +582,10 @@
       z-index: 99999 !important;
       padding: 0 !important;
     }
-
     #imageLightbox.is-single-fullscreen .lightbox-backdrop {
       background: rgba(12, 4, 14, 0.96) !important;
       backdrop-filter: blur(10px) !important;
     }
-
     #imageLightbox.is-single-fullscreen .lightbox-dialog {
       width: 100vw !important;
       height: 100vh !important;
@@ -668,7 +599,6 @@
       display: flex !important;
       flex-direction: column !important;
     }
-
     #imageLightbox.is-single-fullscreen .lightbox-top-bar {
       display: flex !important;
       align-items: center !important;
@@ -678,7 +608,6 @@
       margin: 0 auto 0.75rem !important;
       padding: 0 !important;
     }
-
     #imageLightbox.is-single-fullscreen .lightbox-close-btn {
       background: rgba(244, 114, 182, 0.22) !important;
       border: 1px solid rgba(244, 114, 182, 0.65) !important;
@@ -690,12 +619,10 @@
       cursor: pointer !important;
       transition: transform 0.18s ease, background 0.18s ease !important;
     }
-
     #imageLightbox.is-single-fullscreen .lightbox-close-btn:hover {
       background: rgba(244, 114, 182, 0.42) !important;
       transform: translateX(-2px) !important;
     }
-
     #imageLightbox.is-single-fullscreen .lightbox-img-wrap {
       flex: 1 1 auto !important;
       width: 100% !important;
@@ -706,7 +633,6 @@
       justify-content: center !important;
       padding: 0.25rem 0 1.5rem !important;
     }
-
     #imageLightbox.is-single-fullscreen .lightbox-full-img {
       width: auto !important;
       max-width: min(94vw, 920px) !important;
@@ -723,7 +649,6 @@
       align-items: center;
       gap: 0.6rem;
     }
-
     #panel-exploration .prog-arrow {
       display: inline-flex;
       align-items: center;
@@ -732,26 +657,22 @@
       height: 22px;
       flex: 0 0 auto;
     }
-
     #panel-exploration .prog-arrow svg {
       width: 96px;
       height: 22px;
       overflow: visible;
     }
-
     #panel-exploration .prog-arrow .chev-poly {
       transform-box: fill-box;
       transform-origin: center;
       animation: refChevronWave 1.5s ease-in-out infinite;
     }
-
     #panel-exploration .prog-arrow .c1 { fill: #5c1638; animation-delay: 0s; }
     #panel-exploration .prog-arrow .c2 { fill: #731c47; animation-delay: 0.14s; }
     #panel-exploration .prog-arrow .c3 { fill: #8e2459; animation-delay: 0.28s; }
     #panel-exploration .prog-arrow .c4 { fill: #d896b0; animation-delay: 0.42s; }
     #panel-exploration .prog-arrow .c5 { fill: #e5adc3; animation-delay: 0.56s; }
     #panel-exploration .prog-arrow .c6 { fill: #f2c4d6; animation-delay: 0.70s; }
-
     @keyframes refChevronWave {
       0%, 100% {
         opacity: 0.42;
@@ -760,6 +681,85 @@
       50% {
         opacity: 1;
         transform: translateX(2.5px);
+      }
+    }
+  </style>
+
+  <style id="two-photos-motion-and-references-fix">
+    @keyframes profilePhotoDrift {
+      0%, 100% {
+        transform: translate3d(0px, 0px, 0px) rotate(0deg);
+      }
+      50% {
+        transform: translate3d(0px, -9px, 0px) rotate(1.1deg);
+      }
+    }
+    @keyframes profileBackShapeDrift {
+      0%, 100% {
+        transform: rotate(-4deg) translate3d(0px, 0px, 0px);
+      }
+      50% {
+        transform: rotate(-1.5deg) translate3d(6px, -6px, 0px);
+      }
+    }
+    @keyframes contactPhotoDrift {
+      0%, 100% {
+        transform: translate3d(0px, 0px, 0px) rotate(0deg);
+      }
+      50% {
+        transform: translate3d(0px, -8px, 0px) rotate(-1.1deg);
+      }
+    }
+    @keyframes contactBackShapeDrift {
+      0%, 100% {
+        transform: rotate(-4deg) scale(0.98) translate3d(0px, 0px, 0px);
+      }
+      50% {
+        transform: rotate(-1.5deg) scale(1.01) translate3d(-6px, -6px, 0px);
+      }
+    }
+    #profile-layout-sec .ref-photo-frame.photo-float-anim {
+      animation: profilePhotoDrift 4.4s ease-in-out infinite !important;
+      will-change: transform;
+    }
+    #profile-layout-sec .ref-tilted-back {
+      animation: profileBackShapeDrift 5.2s ease-in-out infinite !important;
+      will-change: transform;
+    }
+    #sec-contact .portrait-photo-card {
+      animation: contactPhotoDrift 4.6s ease-in-out infinite !important;
+      will-change: transform;
+    }
+    #sec-contact .portrait-back-shape {
+      animation: contactBackShapeDrift 5.4s ease-in-out infinite !important;
+      will-change: transform;
+    }
+    #sec-references.references-box-card {
+      padding: 1.75rem 2.15rem;
+      border-radius: 24px;
+    }
+    #sec-references .references-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      margin: 0.5rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    #sec-references .reference-item-box {
+      padding: 0.95rem 1.2rem;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(244, 114, 182, 0.25);
+      line-height: 1.6;
+      font-size: 0.96rem;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #profile-layout-sec .ref-photo-frame.photo-float-anim,
+      #profile-layout-sec .ref-tilted-back,
+      #sec-contact .portrait-photo-card,
+      #sec-contact .portrait-back-shape {
+        animation: none !important;
       }
     }
   </style>
@@ -788,13 +788,11 @@
             <span class="brand-title">ALFATIHAH AMID</span>
           </span>
         </a>
-
         <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
           <span></span>
           <span></span>
           <span></span>
         </button>
-
         <div class="nav-wrap" id="navWrap">
           <ul class="nav-list">
             <li><a class="nav-btn active" href="#profile-layout-sec">Home</a></li>
@@ -807,27 +805,23 @@
         </div>
       </div>
     </header>
-
     <!-- 1. HOME: PORTFOLIO BANNER -->
     <section class="opening-banner" id="top">
       <div class="opening-bg-pattern"></div>
       <div class="opening-glow"></div>
       <div class="bg-sec-icons" id="bgSecIcons" aria-hidden="true"></div>
-
       <div class="container opening-inner">
         <div class="opening-glass-card pop-motion-box">
           <div class="opening-lockup">
             <span class="opening-big-word">Portfolio</span>
             <span class="opening-script-name">Alfatihah Amid</span>
           </div>
-
           <a href="#profile-layout-sec" class="scroll-mouse-btn no-print" aria-label="Scroll down to explore">
             <span class="mouse-wheel"></span>
           </a>
         </div>
       </div>
     </section>
-
     <!-- 2. HOME: PROFIL -->
     <section class="profile-layout-sec" id="profile-layout-sec">
       <div class="container">
@@ -848,9 +842,7 @@
                 <path d="M28 17V35" stroke="#fbcfe8" stroke-width="1.6" stroke-linecap="round" />
                 <path d="M28 17C25.5 11.5 22.5 9.5 21 10.5M28 17C30.5 11.5 33.5 9.5 35 10.5" stroke="#fbcfe8" stroke-width="1.3" stroke-linecap="round" />
               </svg>
-
               <div class="ref-tilted-back"></div>
-
               <div class="ref-photo-frame photo-float-anim">
                 <img
                   src="images/profile.jpg"
@@ -862,7 +854,6 @@
                   <small>images/profile.jpg</small>
                 </div>
               </div>
-
               <svg class="ref-butterfly ref-bf-fly-2" viewBox="0 0 56 50" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                 <g class="bf-wing-left">
                   <path d="M28 26C21 12 7 7 5 15C3 22 14 26 25 26.5C15 28 7 35 12 41C17 46 25 37 28 28.5" fill="rgba(244, 114, 182, 0.32)" stroke="#f9a8d4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
@@ -878,23 +869,19 @@
                 <path d="M28 17C25.5 11.5 22.5 9.5 21 10.5M28 17C30.5 11.5 33.5 9.5 35 10.5" stroke="#fbcfe8" stroke-width="1.3" stroke-linecap="round" />
               </svg>
             </div>
-
             <div class="ref-bio-col">
               <h1 class="ref-title-plain">
                 Building <span class="ref-italic">secure systems</span><br />
                 for a connected future.
               </h1>
-
               <p class="ref-bio-text">
                 My name is <strong class="pink-highlight">Siti Noor Alfatihah binti Che Amid</strong>. I am currently a <strong class="pink-highlight">Semester 5</strong> student at <strong class="pink-highlight">Universiti Sultan Zainal Abidin (UniSZA)</strong>, pursuing a <strong class="pink-highlight">Bachelor of Computer Science (Software Development) with Honours</strong>. I am interested in programming, software development, and cybersecurity. I am passionate about improving my technical knowledge and exploring new technologies.
               </p>
             </div>
           </div>
-
         </div>
       </div>
     </section>
-
     <main class="container main-content scroll-flow-main" id="next-focus-sec">
       <!-- 3. SECTION A: INTERESTS AND CAREER DIRECTION -->
       <section class="glass-card next-focus-card" id="sec-a">
@@ -902,7 +889,6 @@
           <span class="sec-badge">SECTION A</span>
           <h2>Interests and Career Direction</h2>
         </div>
-
         <div class="focus-tabs-row" role="tablist" aria-label="Section A focus tabs">
           <button type="button" class="focus-pill-btn is-active" data-target="panel-computing">
             Computing Interests
@@ -914,7 +900,6 @@
             Work Interests &amp; Career Goals
           </button>
         </div>
-
         <div class="focus-panel is-visible" id="panel-computing">
           <div class="four-cards-grid">
             <article class="sub-glass focus-item-card">
@@ -923,21 +908,18 @@
                 I enjoy learning how to develop software and systems that can solve problems and help users.
               </p>
             </article>
-
             <article class="sub-glass focus-item-card">
               <h4 class="focus-card-title pink-cap-heading">WEB DEVELOPMENT</h4>
               <p class="focus-card-desc">
                 I am interested in creating websites and web-based systems, especially designing interfaces and developing system functions.
               </p>
             </article>
-
             <article class="sub-glass focus-item-card">
               <h4 class="focus-card-title pink-cap-heading">APPLICATION DEVELOPMENT</h4>
               <p class="focus-card-desc">
                 I enjoy exploring how to develop applications that are useful and make daily tasks easier.
               </p>
             </article>
-
             <article class="sub-glass focus-item-card">
               <h4 class="focus-card-title pink-cap-heading">CYBERSECURITY</h4>
               <p class="focus-card-desc">
@@ -946,7 +928,6 @@
             </article>
           </div>
         </div>
-
         <div class="focus-panel" id="panel-skills">
           <div class="skills-split-wrap">
             <div class="skills-column">
@@ -983,11 +964,9 @@
                 </div>
               </div>
             </div>
-
             <div class="skills-center-divider" aria-hidden="true">
               <span class="divider-pulse-line"></span>
             </div>
-
             <div class="skills-column">
               <h4 class="skills-col-heading pink-cap-heading">PERSONAL SKILLS</h4>
               <div class="skills-cols-caption">
@@ -1024,7 +1003,6 @@
             </div>
           </div>
         </div>
-
         <div class="focus-panel" id="panel-work">
           <div class="work-split-wrap">
             <div class="work-col work-col-left">
@@ -1041,11 +1019,9 @@
                 </p>
               </div>
             </div>
-
             <div class="skills-center-divider work-center-divider" aria-hidden="true">
               <span class="divider-pulse-line"></span>
             </div>
-
             <div class="work-col work-col-right">
               <h4 class="work-col-heading pink-cap-heading">INITIAL CAREER ASPIRATION</h4>
               <div class="sub-glass work-content-box work-balanced-box">
@@ -1064,14 +1040,12 @@
           </div>
         </div>
       </section>
-
       <!-- 4. CAREER -->
       <section class="glass-card career-shell-card" id="sec-career">
         <div class="section-head">
           <span class="sec-badge">CAREER PATHWAY</span>
           <h2>Career Direction &amp; Pathways</h2>
         </div>
-
         <div class="focus-tabs-row career-top-tabs" role="tablist" aria-label="Career sections">
           <button type="button" class="focus-pill-btn is-active" data-target="panel-exploration">
             Career
@@ -1083,7 +1057,6 @@
             Future Prospects
           </button>
         </div>
-
         <div class="focus-panel is-visible" id="panel-exploration">
           <div class="career-panel-stack">
             <article class="sub-glass career-role-card">
@@ -1094,7 +1067,6 @@
                   <p class="role-subtitle">Building resilient applications from the ground up with security embedded in every stage.</p>
                 </div>
               </div>
-
               <div class="career-table-wrap">
                 <table class="career-spec-table">
                   <thead>
@@ -1131,7 +1103,6 @@
                   </tbody>
                 </table>
               </div>
-
               <div class="progression-box">
                 <h4 class="progression-title pink-cap-heading">CAREER PROGRESSION</h4>
                 <div class="progression-track">
@@ -1183,7 +1154,6 @@
                 </div>
               </div>
             </article>
-
             <article class="sub-glass career-role-card">
               <div class="role-header">
                 <span class="role-num">02</span>
@@ -1192,7 +1162,6 @@
                   <p class="role-subtitle">Identifying web weaknesses, mitigating attacks, and safeguarding sensitive user data.</p>
                 </div>
               </div>
-
               <div class="career-table-wrap">
                 <table class="career-spec-table">
                   <thead>
@@ -1229,7 +1198,6 @@
                   </tbody>
                 </table>
               </div>
-
               <div class="progression-box">
                 <h4 class="progression-title pink-cap-heading">CAREER PROGRESSION</h4>
                 <div class="progression-track">
@@ -1270,7 +1238,6 @@
                 </div>
               </div>
             </article>
-
             <article class="sub-glass career-role-card">
               <div class="role-header">
                 <span class="role-num">03</span>
@@ -1279,7 +1246,6 @@
                   <p class="role-subtitle">Integrating security controls, threat modeling, and automated checks into software delivery pipelines.</p>
                 </div>
               </div>
-
               <div class="career-table-wrap">
                 <table class="career-spec-table">
                   <thead>
@@ -1316,7 +1282,6 @@
                   </tbody>
                 </table>
               </div>
-
               <div class="progression-box">
                 <h4 class="progression-title pink-cap-heading">CAREER PROGRESSION</h4>
                 <div class="progression-track">
@@ -1359,14 +1324,12 @@
             </article>
           </div>
         </div>
-
         <div class="focus-panel" id="panel-selected">
           <div class="career-panel-stack">
             <div class="selected-banner-note sub-glass">
               <strong class="pink-cap-heading">SELECTED CAREER:</strong>
               <span>Secure Software Developer</span>
             </div>
-
             <div class="sec-c-top-grid">
               <article class="sub-glass sec-c-card">
                 <div class="sec-c-card-head">
@@ -1377,7 +1340,6 @@
                   I selected Secure Software Developer because I am interested in programming and developing software applications. I want to create useful, reliable and secure systems while learning how to protect applications from cybersecurity threats.
                 </p>
               </article>
-
               <article class="sub-glass sec-c-card">
                 <div class="sec-c-card-head">
                   <span class="step-num">02</span>
@@ -1387,7 +1349,6 @@
                   This career relates to my interests in software development, web development and cybersecurity. I enjoy developing systems, solving technical problems and exploring new technologies. I am also interested in learning how to improve application security.
                 </p>
               </article>
-
               <article class="sub-glass sec-c-card">
                 <div class="sec-c-card-head">
                   <span class="step-num">03</span>
@@ -1398,7 +1359,6 @@
                 </p>
               </article>
             </div>
-
             <div class="sec-c-bottom-grid">
               <article class="sub-glass sec-c-card">
                 <div class="sec-c-card-head">
@@ -1409,7 +1369,6 @@
                   Network security is important in software development because applications communicate with users, servers and databases through networks. Secure Software Developers need to apply security practices to protect information, secure communication and prevent unauthorised access.
                 </p>
                 <p class="sec-c-sublabel">Some examples of network and application security include:</p>
-
                 <div class="sec-pillar-list">
                   <div class="sec-pillar-item">
                     <div>
@@ -1449,7 +1408,6 @@
                   </div>
                 </div>
               </article>
-
               <article class="sub-glass sec-c-card">
                 <div class="sec-c-card-head">
                   <span class="step-num">05</span>
@@ -1470,21 +1428,18 @@
             </div>
           </div>
         </div>
-
         <div class="focus-panel" id="panel-prospects">
           <div class="career-panel-stack">
             <div class="selected-banner-note sub-glass">
               <strong class="pink-cap-heading">SELECTED CAREER:</strong>
               <span>Secure Software Developer</span>
             </div>
-
             <!-- 01. ARTIFICIAL INTELLIGENCE (AI) -->
             <article class="sub-glass sec-d-block">
               <div class="sec-d-topic-header">
                 <span class="step-num">01</span>
                 <h3 class="pink-cap-heading">ARTIFICIAL INTELLIGENCE (AI)</h3>
               </div>
-
               <div class="sec-d-split">
                 <div class="sec-d-col">
                   <div class="sec-d-heading-box pink-cap-heading">(A) HOW IT MAY CHANGE MY CAREER IN THE FUTURE</div>
@@ -1494,11 +1449,9 @@
                     </p>
                   </div>
                 </div>
-
                 <div class="sec-d-center-divider" aria-hidden="true">
                   <span class="divider-pulse-line"></span>
                 </div>
-
                 <div class="sec-d-col">
                   <div class="sec-d-heading-box pink-cap-heading">(B) NEW SECURITY KNOWLEDGE &amp; SKILLS</div>
                   <div class="sec-d-single-list">
@@ -1510,14 +1463,12 @@
                 </div>
               </div>
             </article>
-
             <!-- 02. CLOUD COMPUTING & DEVSECOPS -->
             <article class="sub-glass sec-d-block">
               <div class="sec-d-topic-header">
                 <span class="step-num">02</span>
                 <h3 class="pink-cap-heading">CLOUD COMPUTING &amp; DEVSECOPS</h3>
               </div>
-
               <div class="sec-d-split">
                 <div class="sec-d-col">
                   <div class="sec-d-heading-box pink-cap-heading">(A) HOW IT MAY CHANGE MY CAREER IN THE FUTURE</div>
@@ -1527,11 +1478,9 @@
                     </p>
                   </div>
                 </div>
-
                 <div class="sec-d-center-divider" aria-hidden="true">
                   <span class="divider-pulse-line"></span>
                 </div>
-
                 <div class="sec-d-col">
                   <div class="sec-d-heading-box pink-cap-heading">(B) NEW SECURITY KNOWLEDGE &amp; SKILLS</div>
                   <div class="sec-d-single-list">
@@ -1544,14 +1493,12 @@
                 </div>
               </div>
             </article>
-
             <!-- 03. SECURE SOFTWARE DEVELOPMENT & SECURITY TESTING -->
             <article class="sub-glass sec-d-block">
               <div class="sec-d-topic-header">
                 <span class="step-num">03</span>
                 <h3 class="pink-cap-heading">SECURE SOFTWARE DEVELOPMENT &amp; SECURITY TESTING</h3>
               </div>
-
               <div class="sec-d-split">
                 <div class="sec-d-col">
                   <div class="sec-d-heading-box pink-cap-heading">(A) HOW IT MAY CHANGE MY CAREER IN THE FUTURE</div>
@@ -1561,11 +1508,9 @@
                     </p>
                   </div>
                 </div>
-
                 <div class="sec-d-center-divider" aria-hidden="true">
                   <span class="divider-pulse-line"></span>
                 </div>
-
                 <div class="sec-d-col">
                   <div class="sec-d-heading-box pink-cap-heading">(B) NEW SECURITY KNOWLEDGE &amp; SKILLS</div>
                   <div class="sec-d-single-list">
@@ -1581,14 +1526,12 @@
           </div>
         </div>
       </section>
-
       <!-- 5. GROWTH -->
       <section class="glass-card growth-shell-card" id="sec-growth">
         <div class="section-head">
           <span class="sec-badge">GROWTH ROADMAP</span>
           <h2>Skills, Career Plan &amp; Reflection</h2>
         </div>
-
         <div class="focus-tabs-row growth-top-tabs" role="tablist" aria-label="Growth sections">
           <button type="button" class="focus-pill-btn is-active" data-target="panel-skills-gaps">
             Skills &amp; Gaps
@@ -1600,20 +1543,17 @@
             Reflection
           </button>
         </div>
-
         <div class="focus-panel is-visible" id="panel-skills-gaps">
           <div class="career-panel-stack">
             <div class="selected-banner-note sub-glass">
               <strong class="pink-cap-heading">SELECTED CAREER:</strong>
               <span>Secure Software Developer</span>
             </div>
-
             <article class="sub-glass growth-table-card">
               <div class="sec-c-card-head">
                 <span class="step-num">01</span>
                 <h3 class="pink-cap-heading">E) MY TRANSFERABLE SKILLS AND COMPETENCY GAPS</h3>
               </div>
-
               <div class="career-table-wrap">
                 <table class="career-spec-table growth-matrix-table">
                   <thead>
@@ -1674,20 +1614,17 @@
             </article>
           </div>
         </div>
-
         <div class="focus-panel" id="panel-career-plan">
           <div class="career-panel-stack">
             <div class="selected-banner-note sub-glass">
               <strong class="pink-cap-heading">SELECTED CAREER:</strong>
               <span>Secure Software Developer</span>
             </div>
-
             <article class="sub-glass growth-table-card">
               <div class="sec-c-card-head">
                 <span class="step-num">02</span>
                 <h3 class="pink-cap-heading">F) MY PERSONAL CAREER DEVELOPMENT PLAN — ACTION PLAN, EVIDENCE &amp; TIMELINE</h3>
               </div>
-
               <div class="career-table-wrap">
                 <table class="career-spec-table growth-matrix-table">
                   <thead>
@@ -1741,7 +1678,6 @@
             </article>
           </div>
         </div>
-
         <div class="focus-panel" id="panel-reflection">
           <div class="career-panel-stack">
             <div class="sec-c-top-grid">
@@ -1754,7 +1690,6 @@
                   Through this career exploration, I realised that my interest in software development is closely related to application and network security. I learned that developing a system is not only about making its features work but also about protecting user data and ensuring the system is secure.
                 </p>
               </article>
-
               <article class="sub-glass sec-c-card">
                 <div class="sec-c-card-head">
                   <span class="step-num">02</span>
@@ -1764,7 +1699,6 @@
                   Previously, I thought network security was a separate area from software development. However, I now understand that web applications, databases and APIs communicate through networks. Therefore, security must be considered during software development to protect applications from potential threats.
                 </p>
               </article>
-
               <article class="sub-glass sec-c-card">
                 <div class="sec-c-card-head">
                   <span class="step-num">03</span>
@@ -1775,7 +1709,6 @@
                 </p>
               </article>
             </div>
-
             <article class="sub-glass sec-c-conclusion">
               <div class="sec-c-card-head">
                 <h3 class="pink-cap-heading">OVERALL REFLECTION</h3>
@@ -1787,7 +1720,6 @@
           </div>
         </div>
       </section>
-
       <!-- 6. HIGHLIGHTS -->
       <section class="glass-card hl-wrap" id="sec-highlights">
         <div class="hl-tabs-bar" role="tablist" aria-label="Highlights tabs">
@@ -1798,7 +1730,6 @@
             Community
           </button>
         </div>
-
         <div class="hl-panel is-active" id="hlPanelProjectIndex" role="tabpanel" aria-labelledby="hlTabProjectIndex">
           <div class="hl-three-grid">
             <article class="sub-glass hl-theme-box">
@@ -1812,7 +1743,6 @@
               >
                 <img src="images/web1.png" alt="Web-Based System preview" class="hl-img-thumb" />
               </button>
-
               <h3 class="hl-card-title">DesignVisual</h3>
               <p class="hl-card-stack">HTML · CSS · PHP · MySQL</p>
               <p class="hl-card-desc">
@@ -1827,7 +1757,6 @@
                 Open System →
               </a>
             </article>
-
             <article class="sub-glass hl-theme-box">
               <button
                 type="button"
@@ -1839,7 +1768,6 @@
               >
                 <img src="images/app1.png" alt="Smart Study Timer preview" class="hl-img-thumb" />
               </button>
-
               <h3 class="hl-card-title">Smart Study Timer</h3>
               <p class="hl-card-stack">Flutter · Mobile Application</p>
               <p class="hl-card-desc">
@@ -1854,10 +1782,8 @@
                 Open App →
               </a>
             </article>
-
           </div>
         </div>
-
         <div class="hl-panel" id="hlPanelCommunityIndex" role="tabpanel" aria-labelledby="hlTabCommunityIndex">
           <div class="sub-glass hl-gps-section">
             <h3 class="hl-gps-heading">Sekretariat Gerakan Pengguna Siswa (GPS)</h3>
@@ -1865,7 +1791,6 @@
             <p class="hl-gps-desc">
               Joined this university club to step up, collaborate with teammates, and build my leadership skills.
             </p>
-
             <div class="hl-gps-grid">
               <button
                 type="button"
@@ -1877,7 +1802,6 @@
               >
                 <img src="images/gps1.jpg" alt="GPS photo 1" class="hl-gps-photo" />
               </button>
-
               <button
                 type="button"
                 class="hl-gps-photo-btn"
@@ -1888,7 +1812,6 @@
               >
                 <img src="images/gps2.jpg" alt="GPS photo 2" class="hl-gps-photo" />
               </button>
-
               <button
                 type="button"
                 class="hl-gps-photo-btn"
@@ -1899,7 +1822,6 @@
               >
                 <img src="images/gps3.jpg" alt="GPS photo 3" class="hl-gps-photo" />
               </button>
-
               <button
                 type="button"
                 class="hl-gps-photo-btn"
@@ -1914,14 +1836,12 @@
           </div>
         </div>
       </section>
-
       <!-- 7. EVIDENCE -->
       <section class="glass-card evidence-shell-card" id="sec-evidence">
         <div class="section-head">
           <span class="sec-badge">SUPPORTING PROOF &amp; SOURCES</span>
           <h2>Evidence</h2>
         </div>
-
         <div class="ev-main-tabs" role="tablist" aria-label="Evidence categories">
           <button type="button" class="ev-main-tab is-active" data-ev-tab="cv" role="tab" aria-selected="true">
             CV/Resume
@@ -1936,7 +1856,6 @@
             Training Opportunities
           </button>
         </div>
-
         <!-- HANYA KELUAR BILA TAB CERTIFICATES DIPILIH -->
         <div class="ev-subtabs-wrap" id="evCertSubtabs" role="tablist" aria-label="Certificate sources" hidden>
           <button type="button" class="ev-sub-tab is-active" data-cert-source="coursera" role="tab" aria-selected="true">
@@ -1952,7 +1871,6 @@
             UNIVERSITI
           </button>
         </div>
-
         <div class="ev-showcase-box" id="evShowcaseBox">
           <!-- 01. CV / RESUME -->
           <div class="ev-panel is-active" id="ev-panel-cv">
@@ -1984,7 +1902,6 @@
               </article>
             </div>
           </div>
-
           <!-- 02. CERTIFICATES -->
           <div class="ev-panel" id="ev-panel-certificates">
             <div class="ev-cert-view is-active" id="cert-view-coursera">
@@ -1992,7 +1909,6 @@
                 <span class="ev-pill-tag">CERTIFICATES · COURSERA</span>
                 <h3>COURSERA Certificates</h3>
               </div>
-
               <div class="ev-cert-grid">
                 <article class="ev-cert-card">
                   <button
@@ -2020,7 +1936,6 @@
                     <span class="ev-cert-year">Year: 13 Nov 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2047,7 +1962,6 @@
                     <span class="ev-cert-year">Year: 12 Nov 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2074,7 +1988,6 @@
                     <span class="ev-cert-year">Year: 13 Nov 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2101,7 +2014,6 @@
                     <span class="ev-cert-year">Year: 12 Nov 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2128,7 +2040,6 @@
                     <span class="ev-cert-year">Year: 13 Nov 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2155,7 +2066,6 @@
                     <span class="ev-cert-year">Year: 12 Nov 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2182,7 +2092,6 @@
                     <span class="ev-cert-year">Year: 12 Nov 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2209,7 +2118,6 @@
                     <span class="ev-cert-year">Year: 12 Nov 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2236,7 +2144,6 @@
                     <span class="ev-cert-year">Year: 13 Nov 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2263,7 +2170,6 @@
                     <span class="ev-cert-year">Year: 12 Nov 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2292,13 +2198,11 @@
                 </article>
               </div>
             </div>
-
             <div class="ev-cert-view" id="cert-view-ibm">
               <div class="ev-card-header">
                 <span class="ev-pill-tag">CERTIFICATES · IBM</span>
                 <h3>IBM Certificates</h3>
               </div>
-
               <div class="ev-cert-grid">
                 <article class="ev-cert-card">
                   <button
@@ -2326,7 +2230,6 @@
                     <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2353,7 +2256,6 @@
                     <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2380,17 +2282,11 @@
                     <span class="ev-cert-year">Year: 27 Nov 2026</span>
                   </div>
                 </article>
-
                 
-
                 
-
                 
-
                 
-
                 
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2417,9 +2313,7 @@
                     <span class="ev-cert-year">Year: 27 Nov 2026</span>
                   </div>
                 </article>
-
                 
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2446,7 +2340,6 @@
                     <span class="ev-cert-year">Year: 27 Nov 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2473,9 +2366,7 @@
                     <span class="ev-cert-year">Year: 27 Nov 2026</span>
                   </div>
                 </article>
-
                 
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2502,7 +2393,6 @@
                     <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2529,7 +2419,6 @@
                     <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2556,7 +2445,6 @@
                     <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2583,7 +2471,6 @@
                     <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2610,9 +2497,7 @@
                     <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
-
                 
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2639,7 +2524,6 @@
                     <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2666,9 +2550,7 @@
                     <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
-
                 
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2697,13 +2579,11 @@
                 </article>
               </div>
             </div>
-
             <div class="ev-cert-view" id="cert-view-digital-rakyat">
               <div class="ev-card-header">
                 <span class="ev-pill-tag">CERTIFICATES · DIGITAL RAKYAT</span>
                 <h3>DIGITAL RAKYAT Certificates</h3>
               </div>
-
               <div class="ev-cert-grid">
                 <article class="ev-cert-card">
                   <button
@@ -2731,7 +2611,6 @@
                     <span class="ev-cert-year">Year: 23 Oktober 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2758,7 +2637,6 @@
                     <span class="ev-cert-year">Year: 23 Oktober 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2785,7 +2663,6 @@
                     <span class="ev-cert-year">Year: 20 Oktober 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2812,7 +2689,6 @@
                     <span class="ev-cert-year">Year: 28 November 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2839,7 +2715,6 @@
                     <span class="ev-cert-year">Year: 23 Oktober 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2866,7 +2741,6 @@
                     <span class="ev-cert-year">Year: 23 Okt 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2893,7 +2767,6 @@
                     <span class="ev-cert-year">Year: 23 Okt 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2920,7 +2793,6 @@
                     <span class="ev-cert-year">Year: 23 Okt 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2947,7 +2819,6 @@
                     <span class="ev-cert-year">Year: 23 Okt 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2974,7 +2845,6 @@
                     <span class="ev-cert-year">Year: 20 Okt 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -3001,7 +2871,6 @@
                     <span class="ev-cert-year">Year: 23 Okt 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -3030,13 +2899,11 @@
                 </article>
               </div>
             </div>
-
             <div class="ev-cert-view" id="cert-view-universiti">
               <div class="ev-card-header">
                 <span class="ev-pill-tag">CERTIFICATES · UNIVERSITI</span>
                 <h3>UNIVERSITI Certificates &amp; Workshops</h3>
               </div>
-
               <div class="ev-cert-grid">
                 <article class="ev-cert-card">
                   <button
@@ -3064,7 +2931,6 @@
                     <span class="ev-cert-year">Year: 18 nov 2025</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -3091,7 +2957,6 @@
                     <span class="ev-cert-year">Year: 2 Disember 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -3118,7 +2983,6 @@
                     <span class="ev-cert-year">Year: 2025/2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -3145,7 +3009,6 @@
                     <span class="ev-cert-year">Year: 18 april 2025</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -3172,7 +3035,6 @@
                     <span class="ev-cert-year">Year: 15-17 okt 2026</span>
                   </div>
                 </article>
-
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -3202,14 +3064,12 @@
               </div>
             </div>
           </div>
-
           <!-- 03. JOB ADVERTISEMENT -->
           <div class="ev-panel" id="ev-panel-job-ad">
             <div class="ev-card-header">
               <span class="ev-pill-tag">JOB ADVERTISEMENT</span>
               <h3>Actual Job Advertisements</h3>
             </div>
-
             <div class="ev-cert-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); align-items: start;">
               <!-- JOB 1 -->
               <article class="sub-glass career-role-card">
@@ -3219,7 +3079,6 @@
                     <h4 class="pink-cap-heading">JUNIOR PROGRAMMER – RYZEN ESOLUTIONS</h4>
                   </div>
                 </div>
-
                 <div class="ev-cert-grid" style="grid-template-columns: minmax(220px, 1fr); margin-top: 1rem;">
                   <article class="ev-cert-card">
                     <button
@@ -3243,7 +3102,6 @@
                     </button>
                   </article>
                 </div>
-
                 <div class="sub-glass work-content-box" style="margin-top: 1rem; gap: 1.05rem;">
                   <p class="work-paragraph">
                     <strong class="pink-highlight">Description:</strong> This job advertisement offers a Junior Programmer position at Ryzen eSolutions. The role involves developing web applications using PHP, Laravel, MySQL, HTML, CSS and JavaScript. It is suitable for fresh graduates with a Computer Science background. This opportunity matches my interest in Software Development and allows me to apply my programming skills.
@@ -3264,7 +3122,6 @@
                   </p>
                 </div>
               </article>
-
               <!-- JOB 2 -->
               <article class="sub-glass career-role-card">
                 <div class="role-header">
@@ -3273,7 +3130,6 @@
                     <h4 class="pink-cap-heading">JUNIOR SOFTWARE DEVELOPER – AEON CO. (M) BHD.</h4>
                   </div>
                 </div>
-
                 <div class="ev-cert-grid" style="grid-template-columns: minmax(220px, 1fr); margin-top: 1rem;">
                   <article class="ev-cert-card">
                     <button
@@ -3297,7 +3153,6 @@
                     </button>
                   </article>
                 </div>
-
                 <div class="sub-glass work-content-box" style="margin-top: 1rem; gap: 1.05rem;">
                   <p class="work-paragraph">
                     <strong class="pink-highlight">Description:</strong> This job involves developing, testing and improving software systems. It requires programming, database and problem-solving skills. This position matches my interest and academic background in Software Development.
@@ -3320,7 +3175,6 @@
               </article>
             </div>
           </div>
-
           <!-- 04. TRAINING OPPORTUNITIES -->
           <div class="ev-panel" id="ev-panel-training">
             <div class="ev-card-header">
@@ -3341,7 +3195,6 @@
                 <li><strong>Platform:</strong> Zoom</li>
               </ul>
             </div>
-
             <div class="ev-cert-grid">
               <article class="ev-cert-card">
                 <button
@@ -3364,7 +3217,6 @@
                   </div>
                 </button>
               </article>
-
               <article class="ev-cert-card">
                 <button
                   type="button"
@@ -3386,7 +3238,6 @@
                   </div>
                 </button>
               </article>
-
               <article class="ev-cert-card">
                 <button
                   type="button"
@@ -3408,7 +3259,6 @@
                   </div>
                 </button>
               </article>
-
               <article class="ev-cert-card">
                 <button
                   type="button"
@@ -3430,7 +3280,6 @@
                   </div>
                 </button>
               </article>
-
               <article class="ev-cert-card">
                 <button
                   type="button"
@@ -3456,7 +3305,30 @@
           </div>
         </div>
       </section>
-
+      <!-- 7B. REFERENCES -->
+      <section class="glass-card references-box-card" id="sec-references">
+        <div class="section-head">
+          <span class="sec-badge">REFERENCES</span>
+          <h2>References</h2>
+        </div>
+        <ul class="references-list">
+          <li class="reference-item-box">
+            <strong>1.</strong> OWASP Foundation. (n.d.). <em>OWASP Top Ten</em>. https://owasp.org/www-project-top-ten/
+          </li>
+          <li class="reference-item-box">
+            <strong>2.</strong> ISC2. (n.d.). <em>Certified Secure Software Lifecycle Professional (CSSLP)</em>. https://www.isc2.org/certifications/csslp
+          </li>
+          <li class="reference-item-box">
+            <strong>3.</strong> CompTIA. (n.d.). <em>CompTIA Security+ Certification</em>. https://www.comptia.org/certifications/security
+          </li>
+          <li class="reference-item-box">
+            <strong>4.</strong> Ryzen eSolutions (M) Sdn. Bhd. (n.d.). <em>Junior Programmer Career Listing</em>. https://www.ryzen.my/careers/junior-programmer
+          </li>
+          <li class="reference-item-box">
+            <strong>5.</strong> AEON Co. (M) Bhd. (n.d.). <em>Junior Software Developer Job Listing</em> (via JobStreet). https://my.jobstreet.com/job/96512213
+          </li>
+        </ul>
+      </section>
       <!-- 8. CONTACT -->
       <section class="glass-card contact-me-card" id="sec-contact">
         <div class="contact-me-header">
@@ -3465,7 +3337,6 @@
             I am always willing to learn new things, work with others, and gain experience to improve my skills in web development, cybersecurity, and digital technology.
           </p>
         </div>
-
         <div class="contact-me-grid">
           <div class="contact-channels-col">
             <a class="contact-channel-item" href="https://github.com/AlfatihahAmid" target="_blank" rel="noopener noreferrer">
@@ -3476,7 +3347,6 @@
               </span>
               <span class="channel-text">GitHub</span>
             </a>
-
             <a class="contact-channel-item" href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
               <span class="channel-badge channel-linkedin" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="currentColor">
@@ -3485,7 +3355,6 @@
               </span>
               <span class="channel-text">LinkedIn</span>
             </a>
-
             <a class="contact-channel-item" href="mailto:nralfatihah00@gmail.com">
               <span class="channel-badge channel-email" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -3496,11 +3365,9 @@
               <span class="channel-text">nralfatihah00@gmail.com</span>
             </a>
           </div>
-
           <div class="contact-portrait-col">
             <div class="portrait-stage">
               <span class="portrait-back-shape" aria-hidden="true"></span>
-
               <span class="phone-float-icon phone-top-right" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
@@ -3508,7 +3375,6 @@
                   <path d="M15 7a2 2 0 0 1 2 2" />
                 </svg>
               </span>
-
               <div class="portrait-photo-card">
                 <img
                   src="images/contact.jpg"
@@ -3516,7 +3382,6 @@
                   class="portrait-photo-img"
                 />
               </div>
-
               <span class="phone-float-icon phone-bottom-left" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
@@ -3529,7 +3394,6 @@
         </div>
       </section>
     </main>
-
     <!-- LIGHTBOX UNTUK GAMBAR HIGHLIGHTS & EVIDENCE -->
     <div class="image-lightbox" id="imageLightbox" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
       <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
@@ -3541,7 +3405,6 @@
           </div>
           <button type="button" class="lightbox-close-btn" id="lightboxClose" aria-label="Close preview">× Close</button>
         </div>
-
         <div class="lightbox-img-wrap">
           <button type="button" class="lightbox-nav-btn lightbox-prev-btn" id="lightboxPrev" aria-label="Previous image">‹</button>
           <img src="" alt="" id="lightboxImg" class="lightbox-full-img" />
@@ -3549,7 +3412,6 @@
         </div>
       </div>
     </div>
-
     <footer class="footer no-print">
       <div class="container footer-inner">
         <span>Alfatihah Amid • Security E-Portfolio</span>
@@ -3557,7 +3419,6 @@
       </div>
     </footer>
   </div>
-
   <script src="script.js"></script>
   <script>
     // Tab Section A
@@ -3573,7 +3434,6 @@
         });
       });
     });
-
     // Tab Career
     const careerBtns = document.querySelectorAll(".career-top-tabs .focus-pill-btn");
     const careerPanels = document.querySelectorAll("#sec-career .focus-panel");
@@ -3587,7 +3447,6 @@
         });
       });
     });
-
     // Tab Growth
     const growthBtns = document.querySelectorAll(".growth-top-tabs .focus-pill-btn");
     const growthPanels = document.querySelectorAll("#sec-growth .focus-panel");
@@ -3601,7 +3460,6 @@
         });
       });
     });
-
     // Tab Highlights (Project & Community)
     const hlTabBtns = document.querySelectorAll("#sec-highlights .hl-tab-btn");
     const hlPanels = document.querySelectorAll("#sec-highlights .hl-panel");
@@ -3619,14 +3477,12 @@
         if (panel) panel.classList.add("is-active");
       });
     });
-
     // Tab Evidence & Sub-Tab Certificates
     const evMainTabs = document.querySelectorAll("#sec-evidence .ev-main-tab");
     const evPanels = document.querySelectorAll("#sec-evidence .ev-panel");
     const evCertSubtabs = document.getElementById("evCertSubtabs");
     const evSubTabs = document.querySelectorAll("#sec-evidence .ev-sub-tab");
     const evCertViews = document.querySelectorAll("#sec-evidence .ev-cert-view");
-
     evMainTabs.forEach((tab) => {
       tab.addEventListener("click", () => {
         const selectedTab = tab.getAttribute("data-ev-tab");
@@ -3643,7 +3499,6 @@
         }
       });
     });
-
     evSubTabs.forEach((subTab) => {
       subTab.addEventListener("click", () => {
         const source = subTab.getAttribute("data-cert-source");
@@ -3657,7 +3512,6 @@
         });
       });
     });
-
     // Lightbox Highlights & Evidence Certificates
     const lightbox = document.getElementById("imageLightbox");
     const lightboxImg = document.getElementById("lightboxImg");
@@ -3667,11 +3521,9 @@
     const lightboxBackdrop = document.getElementById("lightboxBackdrop");
     const lightboxPrev = document.getElementById("lightboxPrev");
     const lightboxNext = document.getElementById("lightboxNext");
-
     let currentGallery = [];
     let currentIndex = 0;
     let currentCaption = "";
-
     function renderGallerySlide() {
       if (!lightboxImg || currentGallery.length === 0) return;
       lightboxImg.src = currentGallery[currentIndex];
@@ -3686,7 +3538,6 @@
       if (lightboxPrev) lightboxPrev.style.display = showNav ? "inline-flex" : "none";
       if (lightboxNext) lightboxNext.style.display = showNav ? "inline-flex" : "none";
     }
-
     function openLightbox(imagesList, captionText, startIndex = 0, isSingleFullscreen = false) {
       if (!lightbox || !imagesList || imagesList.length === 0) return;
       currentGallery = imagesList;
@@ -3703,7 +3554,6 @@
       const imgWrap = lightbox.querySelector(".lightbox-img-wrap");
       if (imgWrap) imgWrap.scrollTop = 0;
     }
-
     function closeLightbox() {
       if (!lightbox || !lightboxImg) return;
       lightbox.classList.remove("is-open", "is-single-fullscreen");
@@ -3714,13 +3564,11 @@
       currentIndex = 0;
       document.body.style.overflow = "";
     }
-
     function stepSlide(delta) {
       if (currentGallery.length <= 1) return;
       currentIndex = (currentIndex + delta + currentGallery.length) % currentGallery.length;
       renderGallerySlide();
     }
-
     document.querySelectorAll("#sec-highlights .hl-img-btn, #sec-highlights .hl-gps-photo-btn, #sec-evidence .ev-cert-img-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         const galleryAttr = btn.getAttribute("data-gallery");
@@ -3731,25 +3579,21 @@
         openLightbox(list, caption, Number.isNaN(startAttr) ? 0 : startAttr, isSingleFullscreen);
       });
     });
-
     if (lightboxPrev) lightboxPrev.addEventListener("click", () => stepSlide(-1));
     if (lightboxNext) lightboxNext.addEventListener("click", () => stepSlide(1));
     if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
     if (lightboxBackdrop) lightboxBackdrop.addEventListener("click", closeLightbox);
-
     document.addEventListener("keydown", (event) => {
       if (!lightbox || !lightbox.classList.contains("is-open")) return;
       if (event.key === "Escape") closeLightbox();
       if (event.key === "ArrowLeft") stepSlide(-1);
       if (event.key === "ArrowRight") stepSlide(1);
     });
-
     // Scroll Reveal: hanya nampak bila di-scroll masuk skrin
     const revealEls = document.querySelectorAll(
-      ".next-focus-card, .career-shell-card, .growth-shell-card, .hl-wrap, .evidence-shell-card, .contact-me-card"
+      ".next-focus-card, .career-shell-card, .growth-shell-card, .hl-wrap, .evidence-shell-card, .references-box-card, .contact-me-card"
     );
     revealEls.forEach((el) => el.classList.add("scroll-reveal-item"));
-
     if ("IntersectionObserver" in window) {
       const observer = new IntersectionObserver(
         (entries) => {
@@ -3766,7 +3610,6 @@
     } else {
       revealEls.forEach((el) => el.classList.add("is-revealed"));
     }
-
     // Bila klik Contact di nav, skrol supaya kotak Contact duduk kemas dalam 1 paparan
     const contactNavLink = document.querySelector('.topbar .nav-btn[href="#sec-contact"]');
     const contactSectionEl = document.getElementById("sec-contact");
@@ -3784,7 +3627,6 @@
         window.scrollTo({ top: targetScrollY, behavior: "smooth" });
       });
     }
-
     // Nav bergerak/aktif mengikut seksyen yang sedang di-scroll
     const navLinks = Array.from(document.querySelectorAll(".topbar .nav-btn"));
     const trackedSections = navLinks
@@ -3794,22 +3636,18 @@
         return el ? { link, el } : null;
       })
       .filter(Boolean);
-
     function syncNavWithScroll() {
       if (!trackedSections.length) return;
       const pos = window.scrollY + 150;
       let activeItem = trackedSections[0];
-
       for (const item of trackedSections) {
         if (item.el.offsetTop <= pos) {
           activeItem = item;
         }
       }
-
       navLinks.forEach((l) => l.classList.remove("active"));
       if (activeItem) activeItem.link.classList.add("active");
     }
-
     window.addEventListener("scroll", syncNavWithScroll, { passive: true });
     syncNavWithScroll();
   </script>
