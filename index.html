@@ -1,3 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home — Alfatihah Amid | Security E-Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="career.css" />
+  <link rel="stylesheet" href="growth.css" />
+  <link rel="stylesheet" href="highlights.css" />
+  <link rel="stylesheet" href="evidence.css" />
+  <link rel="stylesheet" href="contact.css" />
+  <style id="topbar-clean-nav-fix">
+    .topbar .nav-wrap,
+    .topbar .nav-list {
+      background: transparent !important;
+      background-color: transparent !important;
+      border: none !important;
+      border-color: transparent !important;
+      box-shadow: none !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+    }
+
+    .topbar .nav-btn,
+    .topbar .nav-btn:hover,
+    .topbar .nav-btn:focus {
+      background: transparent !important;
+      background-color: transparent !important;
+      border: 1px solid transparent !important;
+      border-radius: 999px !important;
+      box-shadow: none !important;
+      text-decoration: none !important;
+      border-bottom: none !important;
+      font-size: 1.04rem !important;
+      font-weight: 500;
+      padding: 0.42rem 1.05rem !important;
+    }
+
+    .topbar .nav-btn::after,
+    .topbar .nav-btn::before,
+    .topbar .nav-btn.active::after,
+    .topbar .nav-btn.active::before {
+      content: none !important;
+      display: none !important;
+    }
+
+    .topbar .nav-btn.active {
+      background: rgba(92, 22, 56, 0.55) !important;
+      background-color: rgba(92, 22, 56, 0.55) !important;
+      border: 1px solid rgba(244, 114, 182, 0.72) !important;
+      border-bottom: 1px solid rgba(244, 114, 182, 0.72) !important;
+      border-radius: 999px !important;
+      box-shadow: 0 0 0 2px rgba(244, 114, 182, 0.14) !important;
+      font-size: 1.04rem !important;
+      font-weight: 600;
+      text-decoration: none !important;
+    }
+  </style>
+  <style id="skills-ribbon-fix">
+    #panel-skills .skills-split-wrap {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      gap: 1.75rem;
+      align-items: start;
+    }
+
+    #panel-skills .skills-column {
+      min-width: 0;
+    }
+
+    #panel-skills .skills-cols-caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      opacity: 0.8;
+      margin: 0.5rem 0 0.85rem;
+      gap: 0.75rem;
+    }
+
+    #panel-skills .skill-ribbon-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    #panel-skills .skill-ribbon-row {
+      display: grid;
+      grid-template-columns: 135px minmax(90px, 1fr) 48px;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    #panel-skills .skill-left-name {
+      font-weight: 600;
+      font-size: 0.95rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    #panel-skills .skill-ribbon-track {
+      position: relative;
+      height: 12px;
+      width: 100%;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      overflow: hidden;
+      box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.28);
+    }
+
+    #panel-skills .skill-ribbon-bar {
+      height: 100%;
+      width: var(--fill-w, 70%);
+      border-radius: 999px;
+      background: linear-gradient(
+        90deg,
+        #f472b6,
+        #fb7185,
+        #f59e0b,
+        #34d399,
+        #38bdf8,
+        #a855f7,
+        #f472b6
+      );
+      background-size: 260% 100%;
+      animation:
+        skillRibbonFlow 3.6s linear infinite,
+        skillRibbonPulse 2.4s ease-in-out infinite alternate;
+      box-shadow: 0 0 12px rgba(244, 114, 182, 0.55);
+    }
+
+    #panel-skills .skill-right-pct {
+      text-align: right;
+      font-weight: 700;
+      font-size: 0.9rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    #panel-skills .skills-center-divider {
+      display: flex;
+      justify-content: center;
+      align-self: stretch;
+      min-height: 220px;
+      padding: 0.25rem 0;
+    }
+
+    #panel-skills .divider-pulse-line {
+      display: block;
+      width: 2px;
+      height: 100%;
+      min-height: 220px;
+      border-radius: 999px;
+      background: linear-gradient(
+        180deg,
+        transparent,
+        rgba(244, 114, 182, 0.75),
+        rgba(56, 189, 248, 0.75),
+        transparent
+      );
+    }
+
+    @keyframes skillRibbonFlow {
+      0% {
+        background-position: 0% 50%;
+      }
+      100% {
+        background-position: 260% 50%;
+      }
+    }
+
+    @keyframes skillRibbonPulse {
+      0% {
+        filter: brightness(0.95) saturate(1.05);
+      }
+      100% {
+        filter: brightness(1.15) saturate(1.25);
+      }
+    }
+
+    @media (max-width: 820px) {
+      #panel-skills .skills-split-wrap {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+      }
+
+      #panel-skills .skills-center-divider {
+        display: none;
+      }
+    }
+
+    @media (max-width: 480px) {
+      #panel-skills .skill-ribbon-row {
+        grid-template-columns: 105px minmax(60px, 1fr) 42px;
+        gap: 0.5rem;
+      }
+    }
+  </style>
+  <style id="work-side-by-side-fix">
+    #panel-computing .four-cards-grid .focus-item-card {
+      display: grid;
+      grid-template-rows: 3.1rem 1fr;
+      align-items: start;
+    }
+
+    #panel-computing .four-cards-grid .focus-card-title {
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: 3.1rem;
+      line-height: 1.25;
+      font-size: 0.96rem;
+    }
+
+    #panel-computing .four-cards-grid .focus-card-desc {
+      margin: 0.5rem 0 0;
+      text-align: center;
+    }
+
+    #panel-work .work-split-wrap {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      gap: 1.75rem;
+      align-items: stretch;
+    }
+
+    #panel-work .work-col {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    #panel-work .work-col-heading {
+      min-height: 3.1rem;
+      display: flex;
+      align-items: flex-end;
+      margin: 0 0 0.9rem;
+    }
+
+    #panel-work .work-col-right .work-col-heading {
+      white-space: nowrap;
+      font-size: 0.98rem;
+    }
+
+    #panel-work .work-content-box {
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 0.9rem;
+      padding: 1.25rem 1.35rem;
+    }
+
+    #panel-work .work-role-title {
+      margin: 0;
+      text-align: center;
+      width: 100%;
+    }
+
+    #panel-work .work-paragraph {
+      margin: 0;
+      line-height: 1.65;
+    }
+
+    #panel-work .work-center-divider {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      align-self: stretch;
+      width: 18px;
+      min-height: 100%;
+    }
+
+    #panel-work .work-center-divider .divider-pulse-line {
+      position: relative;
+      display: block;
+      width: 3px;
+      height: 100%;
+      min-height: 260px;
+      border-radius: 999px;
+      overflow: hidden;
+      background: linear-gradient(
+        180deg,
+        #f472b6,
+        #a855f7,
+        #38bdf8,
+        #34d399,
+        #f59e0b,
+        #fb7185,
+        #f472b6
+      );
+      background-size: 100% 280%;
+      animation: workDividerFlowY 3.4s linear infinite;
+      box-shadow: 0 0 14px rgba(244, 114, 182, 0.55);
+    }
+
+    #panel-work .work-center-divider .divider-pulse-line::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: -22%;
+      transform: translateX(-50%);
+      width: 7px;
+      height: 24%;
+      border-radius: 999px;
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0),
+        rgba(255, 255, 255, 0.95),
+        rgba(244, 114, 182, 0)
+      );
+      animation: workDividerTravelY 2.3s ease-in-out infinite;
+    }
+
+    @keyframes workDividerFlowY {
+      0% {
+        background-position: 50% 0%;
+      }
+      100% {
+        background-position: 50% 280%;
+      }
+    }
+
+    @keyframes workDividerTravelY {
+      0% {
+        top: -22%;
+        opacity: 0.25;
+      }
+      50% {
+        opacity: 1;
+      }
+      100% {
+        top: 104%;
+        opacity: 0.25;
+      }
+    }
+
+    @media (max-width: 820px) {
+      #panel-work .work-split-wrap {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+      }
+
+      #panel-work .work-col-heading {
+        min-height: 0;
+        align-items: flex-start;
+      }
+
+      #panel-work .work-col-right .work-col-heading {
+        white-space: normal;
+      }
+
+      #panel-work .work-center-divider {
+        display: none;
+      }
+    }
+  </style>
+  <style id="contact-compact-box-fix">
+    #sec-contact.contact-me-card {
+      padding: 1.75rem 2.15rem !important;
+    }
+
+    #sec-contact .contact-me-header {
+      margin-bottom: 1.35rem !important;
+    }
+
+    #sec-contact .contact-me-title {
+      font-size: 1.85rem !important;
+      margin-bottom: 0.45rem !important;
+    }
+
+    #sec-contact .contact-me-intro {
+      font-size: 1.02rem !important;
+      line-height: 1.55 !important;
+      max-width: 72ch;
+      margin: 0 auto !important;
+    }
+
+    #sec-contact .contact-me-grid {
+      gap: 1.65rem !important;
+      align-items: center !important;
+    }
+
+    #sec-contact .contact-channels-col {
+      gap: 0.85rem !important;
+    }
+
+    #sec-contact .contact-channel-item {
+      padding: 0.9rem 1.2rem !important;
+      font-size: 1.04rem !important;
+    }
+
+    #sec-contact .portrait-stage {
+      max-width: 270px !important;
+      margin: 0 auto !important;
+    }
+
+    #sec-contact .portrait-photo-card,
+    #sec-contact .portrait-photo-img {
+      max-height: 300px !important;
+      width: 100% !important;
+      object-fit: cover !important;
+      object-position: center top !important;
+    }
+
+    #sec-contact .portrait-back-shape {
+      transform: rotate(-4deg) scale(0.98) !important;
+    }
+
+    #sec-contact .phone-float-icon {
+      transform: scale(0.92) !important;
+    }
+  </style>
+  <style id="highlights-center-big-fix">
+    #sec-highlights.hl-wrap {
+      padding: 2rem 2.25rem !important;
+      max-width: 100% !important;
+      width: 100% !important;
+    }
+
+    #sec-highlights #hlPanelProjectIndex .hl-three-grid {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      justify-content: center !important;
+      align-items: stretch !important;
+      gap: 1.75rem !important;
+      width: 100% !important;
+      margin: 0 auto !important;
+    }
+
+    #sec-highlights #hlPanelProjectIndex .hl-theme-box {
+      flex: 1 1 360px !important;
+      max-width: 470px !important;
+      width: 100% !important;
+      padding: 1.5rem 1.45rem !important;
+      display: flex !important;
+      flex-direction: column !important;
+      justify-content: space-between !important;
+      text-align: center !important;
+    }
+
+    #sec-highlights #hlPanelProjectIndex .hl-img-btn {
+      width: 100% !important;
+      margin: 0 auto 1rem !important;
+    }
+
+    #sec-highlights #hlPanelProjectIndex .hl-img-thumb {
+      width: 100% !important;
+      height: 195px !important;
+      object-fit: cover !important;
+      border-radius: 12px !important;
+      display: block !important;
+    }
+
+    @media (max-width: 640px) {
+      #sec-highlights.hl-wrap {
+        padding: 1.35rem 1rem !important;
+      }
+
+      #sec-highlights #hlPanelProjectIndex .hl-theme-box {
+        flex: 1 1 100% !important;
+        max-width: 100% !important;
+      }
+    }
+  </style>
+  <style id="poppins-global-font-fix">
+    html,
+    body,
+    button,
+    input,
+    select,
+    textarea,
+    h1, h2, h3, h4, h5, h6,
+    p, a, span, div, li, td, th, label, strong, em {
+      font-family: 'Poppins', sans-serif !important;
+    }
+
+    .opening-script-name,
+    .opening-script-name * {
+      font-family: 'Great Vibes', cursive !important;
+    }
+  </style>
+  <style id="future-prospects-boxed-fix">
+    #panel-prospects .sec-d-block {
+      width: 100%;
+      padding: 1.5rem 1.65rem;
+      border-radius: 22px;
+      box-sizing: border-box;
+    }
+
+    #panel-prospects .sec-d-topic-header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-bottom: 1.35rem;
+      text-align: center;
+    }
+
+    #panel-prospects .sec-d-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 24px minmax(0, 1fr);
+      gap: 1.5rem;
+      align-items: stretch;
+      width: 100%;
+    }
+
+    #panel-prospects .sec-d-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-width: 0;
+      width: 100%;
+    }
+
+    #panel-prospects .sec-d-heading-box {
+      width: 100%;
+      min-height: 3.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0.65rem 1rem;
+      border-radius: 14px;
+      background: rgba(244, 114, 182, 0.12);
+      border: 1px solid rgba(244, 114, 182, 0.32);
+      margin: 0 0 0.95rem;
+      box-sizing: border-box;
+    }
+
+    #panel-prospects .sec-d-impact-box {
+      flex: 1 1 auto;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1.25rem 1.35rem;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-sizing: border-box;
+    }
+
+    #panel-prospects .sec-d-impact-box p {
+      margin: 0;
+      line-height: 1.65;
+      text-align: center;
+    }
+
+    #panel-prospects .sec-d-single-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      width: 100%;
+    }
+
+    #panel-prospects .sec-d-single-box {
+      width: 100%;
+      padding: 0.78rem 1.05rem;
+      border-radius: 13px;
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(244, 114, 182, 0.25);
+      text-align: center;
+      font-weight: 500;
+      line-height: 1.45;
+      box-sizing: border-box;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    #panel-prospects .sec-d-single-box:hover {
+      transform: translateY(-2px);
+      border-color: rgba(244, 114, 182, 0.52);
+      background: rgba(244, 114, 182, 0.08);
+    }
+
+    #panel-prospects .sec-d-center-divider {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      align-self: stretch;
+      width: 24px;
+      min-height: 100%;
+    }
+
+    #panel-prospects .sec-d-center-divider .divider-pulse-line {
+      position: relative;
+      display: block;
+      width: 3px;
+      height: 100%;
+      min-height: 220px;
+      border-radius: 999px;
+      overflow: hidden;
+      background: linear-gradient(
+        180deg,
+        #f472b6,
+        #a855f7,
+        #38bdf8,
+        #34d399,
+        #f59e0b,
+        #fb7185,
+        #f472b6
+      );
+      background-size: 100% 280%;
+      animation: workDividerFlowY 3.4s linear infinite;
+      box-shadow: 0 0 14px rgba(244, 114, 182, 0.55);
+    }
+
+    #panel-prospects .sec-d-center-divider .divider-pulse-line::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: -22%;
+      transform: translateX(-50%);
+      width: 7px;
+      height: 24%;
+      border-radius: 999px;
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0),
+        rgba(255, 255, 255, 0.95),
+        rgba(244, 114, 182, 0)
+      );
+      animation: workDividerTravelY 2.3s ease-in-out infinite;
+    }
+
+    @media (max-width: 820px) {
+      #panel-prospects .sec-d-split {
+        grid-template-columns: 1fr;
+        gap: 1.15rem;
+      }
+
+      #panel-prospects .sec-d-center-divider {
+        display: none;
+      }
+    }
+  </style>
+  <style id="resume-fullscreen-lightbox-fix">
+    #imageLightbox.is-single-fullscreen {
+      z-index: 99999 !important;
+      padding: 0 !important;
+    }
+
+    #imageLightbox.is-single-fullscreen .lightbox-backdrop {
+      background: rgba(12, 4, 14, 0.96) !important;
+      backdrop-filter: blur(10px) !important;
+    }
+
+    #imageLightbox.is-single-fullscreen .lightbox-dialog {
+      width: 100vw !important;
+      height: 100vh !important;
+      max-width: 100vw !important;
+      max-height: 100vh !important;
+      border-radius: 0 !important;
+      border: none !important;
+      background: transparent !important;
+      box-shadow: none !important;
+      padding: 1rem 1.5rem 1.5rem !important;
+      display: flex !important;
+      flex-direction: column !important;
+    }
+
+    #imageLightbox.is-single-fullscreen .lightbox-top-bar {
+      display: flex !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      width: 100% !important;
+      max-width: 1100px !important;
+      margin: 0 auto 0.75rem !important;
+      padding: 0 !important;
+    }
+
+    #imageLightbox.is-single-fullscreen .lightbox-close-btn {
+      background: rgba(244, 114, 182, 0.22) !important;
+      border: 1px solid rgba(244, 114, 182, 0.65) !important;
+      color: #fff !important;
+      font-weight: 600 !important;
+      font-size: 0.98rem !important;
+      padding: 0.5rem 1.15rem !important;
+      border-radius: 999px !important;
+      cursor: pointer !important;
+      transition: transform 0.18s ease, background 0.18s ease !important;
+    }
+
+    #imageLightbox.is-single-fullscreen .lightbox-close-btn:hover {
+      background: rgba(244, 114, 182, 0.42) !important;
+      transform: translateX(-2px) !important;
+    }
+
+    #imageLightbox.is-single-fullscreen .lightbox-img-wrap {
+      flex: 1 1 auto !important;
+      width: 100% !important;
+      max-height: calc(100vh - 84px) !important;
+      overflow-y: auto !important;
+      display: flex !important;
+      align-items: flex-start !important;
+      justify-content: center !important;
+      padding: 0.25rem 0 1.5rem !important;
+    }
+
+    #imageLightbox.is-single-fullscreen .lightbox-full-img {
+      width: auto !important;
+      max-width: min(94vw, 920px) !important;
+      height: auto !important;
+      max-height: none !important;
+      border-radius: 12px !important;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.65) !important;
+    }
+  </style>
+  <style id="career-theme-arrow-fix">
+    #panel-exploration .progression-track {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    #panel-exploration .prog-arrow {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 96px;
+      height: 22px;
+      flex: 0 0 auto;
+    }
+
+    #panel-exploration .prog-arrow svg {
+      width: 96px;
+      height: 22px;
+      overflow: visible;
+    }
+
+    #panel-exploration .prog-arrow .chev-poly {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: refChevronWave 1.5s ease-in-out infinite;
+    }
+
+    #panel-exploration .prog-arrow .c1 { fill: #5c1638; animation-delay: 0s; }
+    #panel-exploration .prog-arrow .c2 { fill: #731c47; animation-delay: 0.14s; }
+    #panel-exploration .prog-arrow .c3 { fill: #8e2459; animation-delay: 0.28s; }
+    #panel-exploration .prog-arrow .c4 { fill: #d896b0; animation-delay: 0.42s; }
+    #panel-exploration .prog-arrow .c5 { fill: #e5adc3; animation-delay: 0.56s; }
+    #panel-exploration .prog-arrow .c6 { fill: #f2c4d6; animation-delay: 0.70s; }
+
+    @keyframes refChevronWave {
+      0%, 100% {
+        opacity: 0.42;
+        transform: translateX(0px);
+      }
+      50% {
+        opacity: 1;
+        transform: translateX(2.5px);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-layout" id="appLayout">
+    <!-- TOP NAVIGATION BAR -->
+    <header class="topbar no-print">
+      <div class="topbar-inner">
+        <a href="#top" class="brand" id="brandHome">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M35 35C29 22 18 11 14 14C10 17 17 29 26 35C18 35 12 39 14 44C16 49 26 46 35 37" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M35 35C41 21 51 12 53 16C55 20 46 29 37 35C45 36 50 40 47 45C44 49 38 45 35 37" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M35 36C34 42 32 47 30 51" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" />
+              <path d="M35 35C38 30 42 27 45 28C47 29 46 32 43 32C41 32 41 30 42 29" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+              <path d="M28 45C20 45 11 49 12 55C13 60 24 60 31 56C37 52 37 46 33 45C29 44 27 48 30 51" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-dasharray="3.2 3.2" />
+              <path d="M12 24L13.3 27.2L16.5 28.5L13.3 29.8L12 33L10.7 29.8L7.5 28.5L10.7 27.2L12 24Z" fill="currentColor" />
+              <path d="M51 22L51.9 24.3L54.2 25.2L51.9 26.1L51 28.4L50.1 26.1L47.8 25.2L50.1 24.3L51 22Z" fill="currentColor" />
+              <path d="M46 49L46.8 51L48.8 51.8L46.8 52.6L46 54.6L45.2 52.6L43.2 51.8L45.2 51L46 49Z" fill="currentColor" />
+              <circle cx="56" cy="30" r="1.6" fill="currentColor" />
+              <circle cx="21" cy="54" r="1.4" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-title">ALFATIHAH AMID</span>
+          </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-wrap" id="navWrap">
+          <ul class="nav-list">
+            <li><a class="nav-btn active" href="#profile-layout-sec">Home</a></li>
+            <li><a class="nav-btn" href="#sec-career">Career</a></li>
+            <li><a class="nav-btn" href="#sec-growth">Growth</a></li>
+            <li><a class="nav-btn" href="#sec-highlights">Highlights</a></li>
+            <li><a class="nav-btn" href="#sec-evidence">Evidence</a></li>
+            <li><a class="nav-btn" href="#sec-contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <!-- 1. HOME: PORTFOLIO BANNER -->
+    <section class="opening-banner" id="top">
+      <div class="opening-bg-pattern"></div>
+      <div class="opening-glow"></div>
+      <div class="bg-sec-icons" id="bgSecIcons" aria-hidden="true"></div>
+
+      <div class="container opening-inner">
+        <div class="opening-glass-card pop-motion-box">
+          <div class="opening-lockup">
+            <span class="opening-big-word">Portfolio</span>
+            <span class="opening-script-name">Alfatihah Amid</span>
+          </div>
+
+          <a href="#profile-layout-sec" class="scroll-mouse-btn no-print" aria-label="Scroll down to explore">
+            <span class="mouse-wheel"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. HOME: PROFIL -->
+    <section class="profile-layout-sec" id="profile-layout-sec">
+      <div class="container">
+        <div class="glass-card ref-profile-card pop-motion-box">
+          <div class="ref-profile-top">
+            <div class="ref-photo-col">
+              <svg class="ref-butterfly ref-bf-fly-1" viewBox="0 0 56 50" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <g class="bf-wing-left">
+                  <path d="M28 26C21 12 7 7 5 15C3 22 14 26 25 26.5C15 28 7 35 12 41C17 46 25 37 28 28.5" fill="rgba(244, 114, 182, 0.32)" stroke="#f9a8d4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M22 20C17 15 11 14 10 17" stroke="#fbcfe8" stroke-width="1.1" stroke-linecap="round" />
+                  <circle cx="15" cy="35" r="1.4" fill="#fbcfe8" />
+                </g>
+                <g class="bf-wing-right">
+                  <path d="M28 26C35 12 49 7 51 15C53 22 42 26 31 26.5C41 28 49 35 44 41C39 46 31 37 28 28.5" fill="rgba(244, 114, 182, 0.32)" stroke="#f9a8d4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M34 20C39 15 45 14 46 17" stroke="#fbcfe8" stroke-width="1.1" stroke-linecap="round" />
+                  <circle cx="41" cy="35" r="1.4" fill="#fbcfe8" />
+                </g>
+                <path d="M28 17V35" stroke="#fbcfe8" stroke-width="1.6" stroke-linecap="round" />
+                <path d="M28 17C25.5 11.5 22.5 9.5 21 10.5M28 17C30.5 11.5 33.5 9.5 35 10.5" stroke="#fbcfe8" stroke-width="1.3" stroke-linecap="round" />
+              </svg>
+
+              <div class="ref-tilted-back"></div>
+
+              <div class="ref-photo-frame photo-float-anim">
+                <img
+                  src="images/profile.jpg"
+                  alt="Siti Noor Alfatihah binti Che Amid"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                />
+                <div class="photo-fallback" style="display: none;">
+                  <span>AA</span>
+                  <small>images/profile.jpg</small>
+                </div>
+              </div>
+
+              <svg class="ref-butterfly ref-bf-fly-2" viewBox="0 0 56 50" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <g class="bf-wing-left">
+                  <path d="M28 26C21 12 7 7 5 15C3 22 14 26 25 26.5C15 28 7 35 12 41C17 46 25 37 28 28.5" fill="rgba(244, 114, 182, 0.32)" stroke="#f9a8d4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M22 20C17 15 11 14 10 17" stroke="#fbcfe8" stroke-width="1.1" stroke-linecap="round" />
+                  <circle cx="15" cy="35" r="1.4" fill="#fbcfe8" />
+                </g>
+                <g class="bf-wing-right">
+                  <path d="M28 26C35 12 49 7 51 15C53 22 42 26 31 26.5C41 28 49 35 44 41C39 46 31 37 28 28.5" fill="rgba(244, 114, 182, 0.32)" stroke="#f9a8d4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M34 20C39 15 45 14 46 17" stroke="#fbcfe8" stroke-width="1.1" stroke-linecap="round" />
+                  <circle cx="41" cy="35" r="1.4" fill="#fbcfe8" />
+                </g>
+                <path d="M28 17V35" stroke="#fbcfe8" stroke-width="1.6" stroke-linecap="round" />
+                <path d="M28 17C25.5 11.5 22.5 9.5 21 10.5M28 17C30.5 11.5 33.5 9.5 35 10.5" stroke="#fbcfe8" stroke-width="1.3" stroke-linecap="round" />
+              </svg>
+            </div>
+
             <div class="ref-bio-col">
               <h1 class="ref-title-plain">
                 Building <span class="ref-italic">secure systems</span><br />
@@ -17,9 +898,9 @@
     <main class="container main-content scroll-flow-main" id="next-focus-sec">
       <!-- 3. SECTION A: INTERESTS AND CAREER DIRECTION -->
       <section class="glass-card next-focus-card" id="sec-a">
-        <div class="section-head" style="display: flex; align-items: center; flex-wrap: wrap; gap: 0.45rem;">
-          <span class="sec-badge" style="margin: 0; display: inline-flex; align-items: center;">SECTION<span style="margin-left: 0.45rem; font-size: 1.15rem; line-height: 1; font-weight: 800;">.</span></span>
-          <h2 style="margin: 0; font-size: 1.05rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;">INTERESTS AND CAREER DIRECTION</h2>
+        <div class="section-head">
+          <span class="sec-badge">SECTION A</span>
+          <h2>Interests and Career Direction</h2>
         </div>
 
         <div class="focus-tabs-row" role="tablist" aria-label="Section A focus tabs">
@@ -186,9 +1067,9 @@
 
       <!-- 4. CAREER -->
       <section class="glass-card career-shell-card" id="sec-career">
-        <div class="section-head" style="display: flex; align-items: center; flex-wrap: wrap; gap: 0.45rem;">
-          <span class="sec-badge" style="margin: 0; display: inline-flex; align-items: center;">SECTION<span style="margin-left: 0.45rem; font-size: 1.15rem; line-height: 1; font-weight: 800;">.</span></span>
-          <h2 style="margin: 0; font-size: 1.05rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;">CAREER DIRECTION AND PATHWAYS</h2>
+        <div class="section-head">
+          <span class="sec-badge">CAREER PATHWAY</span>
+          <h2>Career Direction &amp; Pathways</h2>
         </div>
 
         <div class="focus-tabs-row career-top-tabs" role="tablist" aria-label="Career sections">
@@ -703,9 +1584,9 @@
 
       <!-- 5. GROWTH -->
       <section class="glass-card growth-shell-card" id="sec-growth">
-        <div class="section-head" style="display: flex; align-items: center; flex-wrap: wrap; gap: 0.45rem;">
-          <span class="sec-badge" style="margin: 0; display: inline-flex; align-items: center;">SECTION<span style="margin-left: 0.45rem; font-size: 1.15rem; line-height: 1; font-weight: 800;">.</span></span>
-          <h2 style="margin: 0; font-size: 1.05rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;">SKILLS CAREER PLAN AND REFLECTION</h2>
+        <div class="section-head">
+          <span class="sec-badge">GROWTH ROADMAP</span>
+          <h2>Skills, Career Plan &amp; Reflection</h2>
         </div>
 
         <div class="focus-tabs-row growth-top-tabs" role="tablist" aria-label="Growth sections">
@@ -909,11 +1790,6 @@
 
       <!-- 6. HIGHLIGHTS -->
       <section class="glass-card hl-wrap" id="sec-highlights">
-        <div class="section-head" style="display: flex; align-items: center; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 1.15rem;">
-          <span class="sec-badge" style="margin: 0; display: inline-flex; align-items: center;">SECTION<span style="margin-left: 0.45rem; font-size: 1.15rem; line-height: 1; font-weight: 800;">.</span></span>
-          <h2 style="margin: 0; font-size: 1.05rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;">ACADEMIC PROJECT AND COMMUNITY</h2>
-        </div>
-
         <div class="hl-tabs-bar" role="tablist" aria-label="Highlights tabs">
           <button type="button" class="hl-tab-btn is-active" id="hlTabProjectIndex" data-target="hlPanelProjectIndex" role="tab" aria-selected="true">
             Project
@@ -1041,9 +1917,9 @@
 
       <!-- 7. EVIDENCE -->
       <section class="glass-card evidence-shell-card" id="sec-evidence">
-        <div class="section-head" style="display: flex; align-items: center; flex-wrap: wrap; gap: 0.45rem;">
-          <span class="sec-badge" style="margin: 0; display: inline-flex; align-items: center;">SECTION<span style="margin-left: 0.45rem; font-size: 1.15rem; line-height: 1; font-weight: 800;">.</span></span>
-          <h2 style="margin: 0; font-size: 1.05rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;">SUPPORTING PROOF AND EVIDENCE</h2>
+        <div class="section-head">
+          <span class="sec-badge">SUPPORTING PROOF &amp; SOURCES</span>
+          <h2>Evidence</h2>
         </div>
 
         <div class="ev-main-tabs" role="tablist" aria-label="Evidence categories">
