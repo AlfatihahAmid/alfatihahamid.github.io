@@ -1,5 +1,5 @@
 /* ==========================================================================
-   EVIDENCE.CSS — TEMA GELAP & PINK PORTFOLIO (TAB + SUB-TAB + GRID SIJIL)
+   EVIDENCE.CSS — TEMA GELAP & PINK PORTFOLIO (TAB + SUB-TAB + GRID 4 SEBARIS)
    ========================================================================== */
 
 .evidence-main {
@@ -92,7 +92,7 @@
 .ev-showcase-box {
   margin: 24px auto 0;
   width: 100%;
-  max-width: 860px;
+  max-width: 1080px;
   min-height: 340px;
   border-radius: 28px;
   padding: clamp(20px, 3vw, 28px);
@@ -160,22 +160,22 @@
   color: var(--text);
 }
 
-/* GRID KAD SIJIL (GAYA RUJUKAN: GAMBAR ATAS + MAKLUMAT BAWAH + BOLEH TEKAN BESAR) */
+/* GRID KAD SIJIL: 4 SEBARIS */
 .ev-cert-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
   margin-top: 4px;
 }
 
 .ev-cert-card {
-  border-radius: 20px;
-  padding: 14px;
+  border-radius: 18px;
+  padding: 12px;
   background: rgba(244, 114, 182, 0.08);
   border: 1px solid rgba(249, 168, 212, 0.28);
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
   transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
 }
 
@@ -188,8 +188,8 @@
 
 .ev-cert-img-btn {
   width: 100%;
-  aspect-ratio: 16 / 10;
-  border-radius: 14px;
+  aspect-ratio: 16 / 11;
+  border-radius: 12px;
   overflow: hidden;
   padding: 0;
   border: 1px solid rgba(249, 168, 212, 0.24);
@@ -210,38 +210,40 @@
 }
 
 .ev-cert-img-btn:hover .ev-cert-img {
-  transform: scale(1.02);
+  transform: scale(1.03);
 }
 
 .ev-cert-meta {
   display: flex;
   flex-direction: column;
-  gap: 4px;
-  padding: 0 4px 2px;
+  gap: 3px;
+  padding: 0 2px 2px;
 }
 
 .ev-cert-title {
-  font-size: 0.98rem;
+  font-size: 0.9rem;
   font-weight: 700;
   color: #fbcfe8;
-  line-height: 1.35;
+  line-height: 1.3;
 }
 
 .ev-cert-sub {
-  font-size: 0.84rem;
+  font-size: 0.78rem;
   color: var(--text);
-  line-height: 1.45;
+  line-height: 1.4;
 }
 
 .ev-cert-year {
-  font-size: 0.78rem;
+  font-size: 0.74rem;
   color: rgba(251, 207, 232, 0.72);
   margin-top: 2px;
 }
 
-/* BINGKAI PREVIEW SINGLE (CV / JOB AD / TRAINING) */
+/* BINGKAI PREVIEW SINGLE (CV / JOB AD / TRAINING / SUB-TAB LAIN) */
 .ev-preview-frame {
   width: 100%;
+  max-width: 560px;
+  margin: 0 auto;
   min-height: 220px;
   border-radius: 18px;
   overflow: hidden;
@@ -260,15 +262,15 @@
 }
 
 .ev-placeholder-note {
-  padding: 16px;
+  padding: 12px;
   text-align: center;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 6px;
+  gap: 4px;
   color: #fbcfe8;
-  font-size: 0.84rem;
-  line-height: 1.45;
+  font-size: 0.78rem;
+  line-height: 1.4;
 }
 
 .ev-placeholder-note code {
@@ -276,7 +278,7 @@
   border: 1px solid rgba(249, 168, 212, 0.28);
   padding: 2px 6px;
   border-radius: 6px;
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   color: #ffffff;
 }
 
@@ -306,20 +308,24 @@
 }
 
 /* RESPONSIF */
+@media (max-width: 1024px) {
+  .ev-cert-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 900px) {
   .ev-main-tabs {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-@media (max-width: 680px) {
-  .ev-cert-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
 @media (max-width: 540px) {
   .ev-main-tabs {
+    grid-template-columns: 1fr;
+  }
+
+  .ev-cert-grid {
     grid-template-columns: 1fr;
   }
 
