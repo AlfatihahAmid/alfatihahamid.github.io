@@ -15,21 +15,34 @@
   <link rel="stylesheet" href="evidence.css" />
   <link rel="stylesheet" href="contact.css" />
   <style id="topbar-clean-nav-fix">
-    .topbar .nav-btn,
-    .topbar .nav-btn:hover,
-    .topbar .nav-btn:focus,
-    .topbar .nav-btn.active {
+    .topbar .nav-wrap,
+    .topbar .nav-list {
       background: transparent !important;
       background-color: transparent !important;
       border: none !important;
       border-color: transparent !important;
-      border-radius: 0 !important;
+      box-shadow: none !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+    }
+
+    .topbar .nav-btn,
+    .topbar .nav-btn:hover,
+    .topbar .nav-btn:focus {
+      background: transparent !important;
+      background-color: transparent !important;
+      border: none !important;
+      border-color: transparent !important;
       box-shadow: none !important;
       font-size: 1.08rem !important;
       font-weight: 500;
     }
 
     .topbar .nav-btn.active {
+      border: none !important;
+      border-color: transparent !important;
+      box-shadow: none !important;
+      font-size: 1.08rem !important;
       font-weight: 600;
       text-decoration: underline;
       text-underline-offset: 6px;
@@ -334,6 +347,113 @@
 
       #panel-work .work-center-divider {
         display: none;
+      }
+    }
+  </style>
+  <style id="contact-compact-box-fix">
+    #sec-contact.contact-me-card {
+      padding: 1.4rem 1.75rem !important;
+    }
+
+    #sec-contact .contact-me-header {
+      margin-bottom: 1.1rem !important;
+    }
+
+    #sec-contact .contact-me-title {
+      font-size: 1.55rem !important;
+      margin-bottom: 0.35rem !important;
+    }
+
+    #sec-contact .contact-me-intro {
+      font-size: 0.92rem !important;
+      line-height: 1.45 !important;
+      max-width: 68ch;
+      margin: 0 auto !important;
+    }
+
+    #sec-contact .contact-me-grid {
+      gap: 1.25rem !important;
+      align-items: center !important;
+    }
+
+    #sec-contact .contact-channels-col {
+      gap: 0.7rem !important;
+    }
+
+    #sec-contact .contact-channel-item {
+      padding: 0.72rem 1rem !important;
+    }
+
+    #sec-contact .portrait-stage {
+      max-width: 225px !important;
+      margin: 0 auto !important;
+    }
+
+    #sec-contact .portrait-photo-card,
+    #sec-contact .portrait-photo-img {
+      max-height: 250px !important;
+      width: 100% !important;
+      object-fit: cover !important;
+      object-position: center top !important;
+    }
+
+    #sec-contact .portrait-back-shape {
+      transform: rotate(-4deg) scale(0.96) !important;
+    }
+
+    #sec-contact .phone-float-icon {
+      transform: scale(0.82) !important;
+    }
+  </style>
+  <style id="highlights-center-big-fix">
+    #sec-highlights.hl-wrap {
+      padding: 2rem 2.25rem !important;
+      max-width: 100% !important;
+      width: 100% !important;
+    }
+
+    #sec-highlights #hlPanelProjectIndex .hl-three-grid {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      justify-content: center !important;
+      align-items: stretch !important;
+      gap: 1.75rem !important;
+      width: 100% !important;
+      margin: 0 auto !important;
+    }
+
+    #sec-highlights #hlPanelProjectIndex .hl-theme-box {
+      flex: 1 1 360px !important;
+      max-width: 470px !important;
+      width: 100% !important;
+      padding: 1.5rem 1.45rem !important;
+      display: flex !important;
+      flex-direction: column !important;
+      justify-content: space-between !important;
+      text-align: center !important;
+    }
+
+    #sec-highlights #hlPanelProjectIndex .hl-img-btn {
+      width: 100% !important;
+      margin: 0 auto 1rem !important;
+    }
+
+    #sec-highlights #hlPanelProjectIndex .hl-img-thumb {
+      width: 100% !important;
+      height: 195px !important;
+      object-fit: cover !important;
+      border-radius: 12px !important;
+      display: block !important;
+    }
+
+    @media (max-width: 640px) {
+      #sec-highlights.hl-wrap {
+        padding: 1.35rem 1rem !important;
+      }
+
+      #sec-highlights #hlPanelProjectIndex .hl-theme-box {
+        flex: 1 1 100% !important;
+        max-width: 100% !important;
       }
     }
   </style>
@@ -3546,6 +3666,24 @@
       revealEls.forEach((el) => observer.observe(el));
     } else {
       revealEls.forEach((el) => el.classList.add("is-revealed"));
+    }
+
+    // Bila klik Contact di nav, skrol supaya kotak Contact duduk kemas dalam 1 paparan
+    const contactNavLink = document.querySelector('.topbar .nav-btn[href="#sec-contact"]');
+    const contactSectionEl = document.getElementById("sec-contact");
+    if (contactNavLink && contactSectionEl) {
+      contactNavLink.addEventListener("click", (e) => {
+        e.preventDefault();
+        contactSectionEl.classList.add("is-revealed");
+        const topbarEl = document.querySelector(".topbar");
+        const navHeight = topbarEl ? topbarEl.getBoundingClientRect().height : 72;
+        const secRect = contactSectionEl.getBoundingClientRect();
+        const secAbsoluteTop = window.scrollY + secRect.top;
+        const availableH = window.innerHeight - navHeight;
+        const extraCenterOffset = Math.max(12, (availableH - secRect.height) / 2);
+        const targetScrollY = Math.max(0, secAbsoluteTop - navHeight - extraCenterOffset);
+        window.scrollTo({ top: targetScrollY, behavior: "smooth" });
+      });
     }
 
     // Nav bergerak/aktif mengikut seksyen yang sedang di-scroll
