@@ -9,6 +9,11 @@
   <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="career.css" />
+  <link rel="stylesheet" href="growth.css" />
+  <link rel="stylesheet" href="highlights.css" />
+  <link rel="stylesheet" href="evidence.css" />
+  <link rel="stylesheet" href="contact.css" />
 </head>
 <body>
   <div class="app-layout" id="appLayout">
@@ -79,7 +84,6 @@
       <div class="container">
         <div class="glass-card ref-profile-card pop-motion-box">
           <div class="ref-profile-top">
-            <!-- KIRI: GAMBAR + KOTAK CONDONG + RAMA-RAMA BERGERAK -->
             <div class="ref-photo-col">
               <svg class="ref-butterfly ref-bf-fly-1" viewBox="0 0 56 50" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                 <g class="bf-wing-left">
@@ -126,7 +130,6 @@
               </svg>
             </div>
 
-            <!-- KANAN: TAJUK TEKS TANPA BOX & PERENGGAN WARNA PINK SERAGAM -->
             <div class="ref-bio-col">
               <h1 class="ref-title-plain">
                 Building <span class="ref-italic">secure systems</span><br />
@@ -141,7 +144,6 @@
 
           <hr class="ref-divider" />
 
-          <!-- 3 KOTAK METRIK DI BAWAH -->
           <div class="ref-stats-grid">
             <div class="sub-glass ref-stat-card pop-motion-box">
               <strong class="ref-stat-num">3.51</strong>
@@ -162,12 +164,11 @@
       </div>
     </section>
 
-    <!-- ALIRAN SCROLL BERTERUSAN SEPERTI PAGE PENUH: HOME -> CAREER -> GROWTH -> HIGHLIGHTS -> EVIDENCE -> CONTACT -->
     <main class="container main-content scroll-flow-main" id="next-focus-sec">
-      <!-- 1. HOME: SECTION A -->
+      <!-- 3. SECTION A: INTERESTS AND CAREER DIRECTION -->
       <section class="glass-card next-focus-card" id="sec-a">
         <div class="section-head">
-          <span class="sec-badge">HOME · SECTION A</span>
+          <span class="sec-badge">SECTION A</span>
           <h2>Interests and Career Direction</h2>
         </div>
 
@@ -336,157 +337,1007 @@
         </div>
       </section>
 
-      <!-- 2. CAREER PAGE SECTION -->
-      <section class="glass-card page-flow-card" id="sec-career">
+      <!-- 4. CAREER (DARI KOD CAREER.HTML AWAK) -->
+      <section class="glass-card career-shell-card" id="sec-career">
         <div class="section-head">
           <span class="sec-badge">CAREER PATHWAY</span>
           <h2>Career Direction &amp; Pathways</h2>
         </div>
 
-        <div class="focus-tabs-row" role="tablist" aria-label="Career pathway tabs">
-          <button type="button" class="career-pill-btn is-active" data-target="career-panel-1">Career</button>
-          <button type="button" class="career-pill-btn" data-target="career-panel-2">Selected Career</button>
-          <button type="button" class="career-pill-btn" data-target="career-panel-3">Future Prospects</button>
+        <div class="focus-tabs-row career-top-tabs" role="tablist" aria-label="Career sections">
+          <button type="button" class="focus-pill-btn is-active" data-target="panel-exploration">
+            Career
+          </button>
+          <button type="button" class="focus-pill-btn" data-target="panel-selected">
+            Selected Career
+          </button>
+          <button type="button" class="focus-pill-btn" data-target="panel-prospects">
+            Future Prospects
+          </button>
         </div>
 
-        <div class="career-panel is-visible" id="career-panel-1">
-          <div class="sub-glass page-detail-block">
-            <div class="page-block-head">
-              <span class="page-num-badge">01</span>
-              <div>
-                <h3 class="pink-cap-heading">SECURE SOFTWARE DEVELOPER</h3>
-                <p class="page-block-sub">Building resilient applications from the ground up with security embedded in every stage.</p>
+        <div class="focus-panel is-visible" id="panel-exploration">
+          <div class="career-panel-stack">
+            <article class="sub-glass career-role-card">
+              <div class="role-header">
+                <span class="role-num">01</span>
+                <div>
+                  <h3 class="pink-cap-heading">SECURE SOFTWARE DEVELOPER</h3>
+                  <p class="role-subtitle">Building resilient applications from the ground up with security embedded in every stage.</p>
+                </div>
               </div>
-            </div>
 
-            <div class="page-info-table">
-              <div class="page-info-row">
-                <span class="page-info-cat pink-cap-heading">CATEGORY</span>
-                <span class="page-info-desc">Core focus in application engineering, input validation, authentication, and clean system architecture.</span>
+              <div class="career-table-wrap">
+                <table class="career-spec-table">
+                  <thead>
+                    <tr>
+                      <th>Category</th>
+                      <th>Description</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Job Title</strong></td>
+                      <td>Secure Software Developer</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Main Responsibilities</strong></td>
+                      <td>Develop secure software, apply secure coding practices, identify vulnerabilities and fix security issues.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Technical Skills</strong></td>
+                      <td>Java, Python, PHP, MySQL, Git and secure coding.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Personal/Professional Skills</strong></td>
+                      <td>Problem-solving, teamwork, communication, creativity and attention to detail.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Qualifications/Certifications</strong></td>
+                      <td>Bachelor's Degree in Computer Science or Software Engineering. Certifications such as CSSLP or CompTIA Security+ can be beneficial.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Possible Industries</strong></td>
+                      <td>Software companies, banking, healthcare, government and IT companies.</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
-              <div class="page-info-row">
-                <span class="page-info-cat pink-cap-heading">DESCRIPTION</span>
-                <span class="page-info-desc">Developing web and mobile solutions while applying secure coding practices and database protection.</span>
+
+              <div class="progression-box">
+                <h4 class="progression-title pink-cap-heading">CAREER PROGRESSION</h4>
+                <div class="progression-track">
+                  <div class="prog-step">Junior Software Developer</div>
+                  <span class="prog-arrow" aria-hidden="true">→</span>
+                  <div class="prog-step">Secure Software Developer</div>
+                  <span class="prog-arrow" aria-hidden="true">→</span>
+                  <div class="prog-step">Senior Developer</div>
+                  <span class="prog-arrow" aria-hidden="true">→</span>
+                  <div class="prog-step">Software Security Engineer</div>
+                  <span class="prog-arrow" aria-hidden="true">→</span>
+                  <div class="prog-step">Security Architect</div>
+                </div>
               </div>
-            </div>
+            </article>
+
+            <article class="sub-glass career-role-card">
+              <div class="role-header">
+                <span class="role-num">02</span>
+                <div>
+                  <h3 class="pink-cap-heading">WEB APPLICATION SECURITY SPECIALIST</h3>
+                  <p class="role-subtitle">Identifying web weaknesses, mitigating attacks, and safeguarding sensitive user data.</p>
+                </div>
+              </div>
+
+              <div class="career-table-wrap">
+                <table class="career-spec-table">
+                  <thead>
+                    <tr>
+                      <th>Category</th>
+                      <th>Description</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Job Title</strong></td>
+                      <td>Web Application Security Specialist</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Main Responsibilities</strong></td>
+                      <td>Test web applications for vulnerabilities (such as SQL injection, XSS, and broken access control), review authentication and session handling, and recommend remediation steps.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Technical Skills</strong></td>
+                      <td>HTTP/HTTPS, web architectures, SQL, PHP/JavaScript, OWASP Top 10 awareness, and basic security scanning tools.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Personal/Professional Skills</strong></td>
+                      <td>Analytical thinking, attention to detail, clear reporting, and ethical judgment.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Qualifications/Certifications</strong></td>
+                      <td>Bachelor's Degree in Computer Science or Cybersecurity. Certifications such as CompTIA Security+ or web security training credentials add value.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Possible Industries</strong></td>
+                      <td>E-commerce, fintech, banking, healthcare, and managed security service providers.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="progression-box">
+                <h4 class="progression-title pink-cap-heading">CAREER PROGRESSION</h4>
+                <div class="progression-track">
+                  <div class="prog-step">Junior Security Analyst</div>
+                  <span class="prog-arrow" aria-hidden="true">→</span>
+                  <div class="prog-step">Web Application Security Specialist</div>
+                  <span class="prog-arrow" aria-hidden="true">→</span>
+                  <div class="prog-step">Application Security Engineer</div>
+                  <span class="prog-arrow" aria-hidden="true">→</span>
+                  <div class="prog-step">Lead Security Consultant</div>
+                </div>
+              </div>
+            </article>
+
+            <article class="sub-glass career-role-card">
+              <div class="role-header">
+                <span class="role-num">03</span>
+                <div>
+                  <h3 class="pink-cap-heading">APPLICATION SECURITY ENGINEER</h3>
+                  <p class="role-subtitle">Integrating security controls, threat modeling, and automated checks into software delivery pipelines.</p>
+                </div>
+              </div>
+
+              <div class="career-table-wrap">
+                <table class="career-spec-table">
+                  <thead>
+                    <tr>
+                      <th>Category</th>
+                      <th>Description</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Job Title</strong></td>
+                      <td>Application Security Engineer</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Main Responsibilities</strong></td>
+                      <td>Perform threat modeling, integrate static/dynamic security testing in CI/CD workflows, enforce API and secrets protection, and guide development teams on secure design.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Technical Skills</strong></td>
+                      <td>Secure SDLC, API security, Git/CI-CD basics, cryptography fundamentals, and application architecture review.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Personal/Professional Skills</strong></td>
+                      <td>Cross-team collaboration, problem-solving, adaptability, and technical communication.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Qualifications/Certifications</strong></td>
+                      <td>Bachelor's Degree in Computer Science or related field. Relevant industry certifications and hands-on secure project portfolios strengthen candidacy.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Possible Industries</strong></td>
+                      <td>Cloud platforms, enterprise software, banking, telecommunications, and government agencies.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="progression-box">
+                <h4 class="progression-title pink-cap-heading">CAREER PROGRESSION</h4>
+                <div class="progression-track">
+                  <div class="prog-step">Software / QA Engineer</div>
+                  <span class="prog-arrow" aria-hidden="true">→</span>
+                  <div class="prog-step">Application Security Engineer</div>
+                  <span class="prog-arrow" aria-hidden="true">→</span>
+                  <div class="prog-step">Senior AppSec Engineer</div>
+                  <span class="prog-arrow" aria-hidden="true">→</span>
+                  <div class="prog-step">Security Architect</div>
+                </div>
+              </div>
+            </article>
           </div>
         </div>
 
-        <div class="career-panel" id="career-panel-2">
-          <div class="sub-glass page-detail-block">
-            <div class="page-block-head">
-              <span class="page-num-badge">02</span>
-              <div>
-                <h3 class="pink-cap-heading">SELECTED CAREER DIRECTION</h3>
-                <p class="page-block-sub">Software Developer with growing interest in Web Application Security.</p>
-              </div>
+        <div class="focus-panel" id="panel-selected">
+          <div class="career-panel-stack">
+            <div class="selected-banner-note sub-glass">
+              <strong class="pink-cap-heading">SELECTED CAREER:</strong>
+              <span>Secure Software Developer</span>
             </div>
-            <p class="page-body-copy">
-              Combining practical experience in PHP, MySQL, Flutter, and UI/UX prototyping with structured security awareness.
+
+            <div class="sec-c-top-grid">
+              <article class="sub-glass sec-c-card">
+                <div class="sec-c-card-head">
+                  <span class="step-num">01</span>
+                  <h3 class="pink-cap-heading">WHY I SELECTED THIS CAREER</h3>
+                </div>
+                <p class="sec-c-text">
+                  I selected Secure Software Developer because I am interested in programming and developing software applications. I want to create useful, reliable and secure systems while learning how to protect applications from cybersecurity threats.
+                </p>
+              </article>
+
+              <article class="sub-glass sec-c-card">
+                <div class="sec-c-card-head">
+                  <span class="step-num">02</span>
+                  <h3 class="pink-cap-heading">HOW IT RELATES TO MY INTERESTS</h3>
+                </div>
+                <p class="sec-c-text">
+                  This career relates to my interests in software development, web development and cybersecurity. I enjoy developing systems, solving technical problems and exploring new technologies. I am also interested in learning how to improve application security.
+                </p>
+              </article>
+
+              <article class="sub-glass sec-c-card">
+                <div class="sec-c-card-head">
+                  <span class="step-num">03</span>
+                  <h3 class="pink-cap-heading">HOW IT RELATES TO MY EXISTING ACADEMIC BACKGROUND</h3>
+                </div>
+                <p class="sec-c-text">
+                  I am currently pursuing a Bachelor of Computer Science (Software Development) with Honours at Universiti Sultan Zainal Abidin (UniSZA). Through my studies, I have gained basic knowledge of HTML, CSS, PHP and MySQL. I also have experience developing web systems and mobile applications through university projects.
+                </p>
+              </article>
+            </div>
+
+            <div class="sec-c-bottom-grid">
+              <article class="sub-glass sec-c-card">
+                <div class="sec-c-card-head">
+                  <span class="step-num">04</span>
+                  <h3 class="pink-cap-heading">RELEVANCE TO NETWORK SECURITY</h3>
+                </div>
+                <p class="sec-c-text">
+                  Network security is important in software development because applications communicate with users, servers and databases through networks. Secure Software Developers need to understand security practices to protect data and prevent unauthorised access.
+                </p>
+                <p class="sec-c-sublabel">Some examples of network and application security include:</p>
+
+                <div class="sec-pillar-list">
+                  <div class="sec-pillar-item">
+                    <div>
+                      <strong>Secure Coding</strong>
+                      <p>Writing secure code to prevent software vulnerabilities.</p>
+                    </div>
+                  </div>
+                  <div class="sec-pillar-item">
+                    <div>
+                      <strong>Authentication</strong>
+                      <p>Ensuring only authorised users can access the system.</p>
+                    </div>
+                  </div>
+                  <div class="sec-pillar-item">
+                    <div>
+                      <strong>API Security</strong>
+                      <p>Protecting data exchanged between applications and servers.</p>
+                    </div>
+                  </div>
+                  <div class="sec-pillar-item">
+                    <div>
+                      <strong>Data Protection</strong>
+                      <p>Protecting sensitive user information from unauthorised access.</p>
+                    </div>
+                  </div>
+                  <div class="sec-pillar-item">
+                    <div>
+                      <strong>Application Vulnerabilities</strong>
+                      <p>Identifying and fixing security weaknesses such as SQL Injection.</p>
+                    </div>
+                  </div>
+                  <div class="sec-pillar-item">
+                    <div>
+                      <strong>Secure Communication</strong>
+                      <p>Using HTTPS and encryption to protect data transmitted over networks.</p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="sub-glass sec-c-card">
+                <div class="sec-c-card-head">
+                  <span class="step-num">05</span>
+                  <h3 class="pink-cap-heading">SECURITY RESPONSIBILITIES</h3>
+                </div>
+                <p class="sec-c-text">
+                  As a Secure Software Developer, my security responsibilities may include:
+                </p>
+                <ul class="clean-list sec-resp-list">
+                  <li>Applying secure coding practices during software development.</li>
+                  <li>Implementing secure authentication and access control.</li>
+                  <li>Protecting sensitive user information.</li>
+                  <li>Identifying and fixing application vulnerabilities.</li>
+                  <li>Performing security testing.</li>
+                  <li>Ensuring secure communication between applications and servers.</li>
+                </ul>
+              </article>
+            </div>
+
+            <article class="sub-glass sec-c-conclusion">
+              <div class="sec-c-card-head">
+                <h3 class="pink-cap-heading">CONCLUSION</h3>
+              </div>
+              <p class="sec-c-text">
+                In conclusion, becoming a Secure Software Developer will allow me to combine my interest in software development with cybersecurity knowledge. I aim to improve my programming and security skills to develop reliable and secure software applications in the future.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <div class="focus-panel" id="panel-prospects">
+          <div class="career-panel-stack">
+            <div class="selected-banner-note sub-glass">
+              <strong class="pink-cap-heading">SELECTED CAREER:</strong>
+              <span>Secure Software Developer</span>
+            </div>
+
+            <article class="sub-glass sec-d-block">
+              <div class="sec-d-topic-header">
+                <span class="step-num">01</span>
+                <h3 class="pink-cap-heading">ARTIFICIAL INTELLIGENCE (AI)</h3>
+              </div>
+
+              <div class="sec-d-split">
+                <div class="sec-d-col">
+                  <div class="sec-d-heading-box pink-cap-heading">FUTURE IMPACT</div>
+                  <div class="sec-d-impact-box">
+                    <p>
+                      AI can help Secure Software Developers analyse code, detect software vulnerabilities and improve security testing. In the future, developers may use AI tools to develop and secure applications more efficiently.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="sec-d-col">
+                  <div class="sec-d-heading-box pink-cap-heading">PREPARATION &amp; LEARNING</div>
+                  <div class="sec-d-prep-box">
+                    <p>
+                      Building strong fundamentals in programming, software testing, and secure coding while learning how AI-assisted tools support vulnerability review without replacing human verification.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="sub-glass sec-d-block">
+              <div class="sec-d-topic-header">
+                <span class="step-num">02</span>
+                <h3 class="pink-cap-heading">CLOUD &amp; DEVSECOPS PRACTICES</h3>
+              </div>
+
+              <div class="sec-d-split">
+                <div class="sec-d-col">
+                  <div class="sec-d-heading-box pink-cap-heading">FUTURE IMPACT</div>
+                  <div class="sec-d-impact-box">
+                    <p>
+                      As more applications run in the cloud, security checks are increasingly automated across deployment pipelines to catch misconfigurations and flaws earlier.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="sec-d-col">
+                  <div class="sec-d-heading-box pink-cap-heading">PREPARATION &amp; LEARNING</div>
+                  <div class="sec-d-prep-box">
+                    <p>
+                      Practising version control with Git, understanding cloud hosting and configuration basics, and developing structured habits for testing and documentation.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. GROWTH (DARI KOD GROWTH.HTML AWAK) -->
+      <section class="glass-card growth-shell-card" id="sec-growth">
+        <div class="section-head">
+          <span class="sec-badge">GROWTH ROADMAP</span>
+          <h2>Skills, Career Plan &amp; Reflection</h2>
+        </div>
+
+        <div class="focus-tabs-row growth-top-tabs" role="tablist" aria-label="Growth sections">
+          <button type="button" class="focus-pill-btn is-active" data-target="panel-skills-gaps">
+            Skills &amp; Gaps
+          </button>
+          <button type="button" class="focus-pill-btn" data-target="panel-career-plan">
+            Career Plan
+          </button>
+          <button type="button" class="focus-pill-btn" data-target="panel-reflection">
+            Reflection
+          </button>
+        </div>
+
+        <div class="focus-panel is-visible" id="panel-skills-gaps">
+          <div class="career-panel-stack">
+            <div class="selected-banner-note sub-glass">
+              <strong class="pink-cap-heading">SELECTED CAREER:</strong>
+              <span>Secure Software Developer</span>
+            </div>
+
+            <article class="sub-glass growth-table-card">
+              <div class="sec-c-card-head">
+                <span class="step-num">01</span>
+                <h3 class="pink-cap-heading">SKILLS ASSESSMENT FOR SECURE SOFTWARE DEVELOPER</h3>
+              </div>
+
+              <div class="career-table-wrap">
+                <table class="career-spec-table growth-matrix-table">
+                  <thead>
+                    <tr>
+                      <th>Skill / Competency</th>
+                      <th>Current Level / Evidence</th>
+                      <th>Gap Level</th>
+                      <th>What Needs Improvement</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Programming (HTML, CSS, PHP, MySQL, Java)</strong></td>
+                      <td>Basic to intermediate knowledge gained through university coursework and project development.</td>
+                      <td><span class="gap-pill gap-minor">Minor Gap</span></td>
+                      <td>Improve coding proficiency and write cleaner, more structured code.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Secure Coding Practices</strong></td>
+                      <td>Basic understanding of application security concepts.</td>
+                      <td><span class="gap-pill gap-moderate">Moderate Gap</span></td>
+                      <td>Learn how to write secure code and prevent vulnerabilities such as SQL Injection.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Vulnerability Assessment &amp; Security Testing</strong></td>
+                      <td>Limited practical experience in testing applications for security weaknesses.</td>
+                      <td><span class="gap-pill gap-major">Major Gap</span></td>
+                      <td>Learn security testing techniques and tools to identify application vulnerabilities.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Authentication &amp; Access Control</strong></td>
+                      <td>Basic understanding from system development coursework.</td>
+                      <td><span class="gap-pill gap-moderate">Moderate Gap</span></td>
+                      <td>Learn how to implement stronger authentication and access control mechanisms.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Problem-Solving &amp; Analytical Skills</strong></td>
+                      <td>Developed through debugging, assignments and system development projects.</td>
+                      <td><span class="gap-pill gap-minor">Minor Gap</span></td>
+                      <td>Improve analytical skills to identify and resolve security issues effectively.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Teamwork &amp; Communication</strong></td>
+                      <td>Demonstrated through group assignments and university projects.</td>
+                      <td><span class="gap-pill gap-minor">Minor Gap</span></td>
+                      <td>Continue practising clear technical communication in team environments.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="sub-glass sec-c-conclusion">
+              <div class="sec-c-card-head">
+                <h3 class="pink-cap-heading">REFLECTION</h3>
+              </div>
+              <p class="sec-c-text">
+                Based on this self-assessment, I already have basic programming skills and soft skills that can support my career as a Secure Software Developer. However, I still need to improve my knowledge and practical skills in secure coding, vulnerability assessment and security testing. Addressing these gaps will help me become more prepared for a career in secure software development.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <div class="focus-panel" id="panel-career-plan">
+          <div class="career-panel-stack">
+            <div class="selected-banner-note sub-glass">
+              <strong class="pink-cap-heading">SELECTED CAREER:</strong>
+              <span>Secure Software Developer</span>
+            </div>
+
+            <article class="sub-glass growth-table-card">
+              <div class="sec-c-card-head">
+                <span class="step-num">02</span>
+                <h3 class="pink-cap-heading">ACTION PLAN, EVIDENCE &amp; TIMELINE</h3>
+              </div>
+
+              <div class="career-table-wrap">
+                <table class="career-spec-table growth-matrix-table">
+                  <thead>
+                    <tr>
+                      <th>Goal</th>
+                      <th>Action / Learning Activity</th>
+                      <th>Expected Evidence</th>
+                      <th>Timeline</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Improve programming and secure coding skills</strong></td>
+                      <td>Practise coding, learn secure coding guidelines and fix common vulnerabilities such as SQL Injection.</td>
+                      <td>Secure code examples, projects and learning notes.</td>
+                      <td><span class="time-pill">Short-term (1–3 months)</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Learn vulnerability assessment and security testing</strong></td>
+                      <td>Study application security testing concepts and explore security testing tools.</td>
+                      <td>Practice notes, lab exercises and testing documentation.</td>
+                      <td><span class="time-pill">Short-term (1–3 months)</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Complete degree and build strong projects</strong></td>
+                      <td>Complete my Bachelor's Degree at UniSZA and develop software projects with security features.</td>
+                      <td>Completed degree, portfolio projects and project documentation.</td>
+                      <td><span class="time-pill time-long">Medium-term (6–12 months)</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Prepare for entry-level roles and certifications</strong></td>
+                      <td>Update CV/LinkedIn, apply for internships/entry-level roles and explore relevant security certifications.</td>
+                      <td>Updated resume/profile, internship/job applications and certificates.</td>
+                      <td><span class="time-pill time-long">Medium-term (6–12 months)</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Continuous learning in emerging technologies</strong></td>
+                      <td>Keep learning about AI security, cloud security and new cyber threats.</td>
+                      <td>Learning records, updated portfolio and continuous skill improvement.</td>
+                      <td><span class="time-pill time-ongoing">Long-term / Ongoing</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="sub-glass sec-c-conclusion">
+              <div class="sec-c-card-head">
+                <h3 class="pink-cap-heading">REFLECTION</h3>
+              </div>
+              <p class="sec-c-text">
+                This career development plan gives me a clear direction to improve my skills step by step. By focusing on secure coding, vulnerability testing, completing my degree and building projects, I can gradually prepare myself to become a capable Secure Software Developer.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <div class="focus-panel" id="panel-reflection">
+          <div class="career-panel-stack">
+            <div class="sec-c-top-grid">
+              <article class="sub-glass sec-c-card">
+                <div class="sec-c-card-head">
+                  <span class="step-num">01</span>
+                  <h3 class="pink-cap-heading">WHAT I LEARNED ABOUT MYSELF</h3>
+                </div>
+                <p class="sec-c-text">
+                  Through this career exploration, I realised that my interest in software development aligns closely with application and network security. Building systems is not only about making features work, but also about ensuring user data and system logic remain protected.
+                </p>
+              </article>
+
+              <article class="sub-glass sec-c-card">
+                <div class="sec-c-card-head">
+                  <span class="step-num">02</span>
+                  <h3 class="pink-cap-heading">HOW MY VIEW OF NETWORK SECURITY CHANGED</h3>
+                </div>
+                <p class="sec-c-text">
+                  Previously, I viewed network security as something handled separately from programming. Now I understand that every web application, database query, and API request communicates across networks, meaning secure coding is a critical first line of defence.
+                </p>
+              </article>
+
+              <article class="sub-glass sec-c-card">
+                <div class="sec-c-card-head">
+                  <span class="step-num">03</span>
+                  <h3 class="pink-cap-heading">MY IMMEDIATE NEXT ACTION</h3>
+                </div>
+                <p class="sec-c-text">
+                  My first concrete step is to apply secure coding checks—such as input validation, prepared statements, and proper authentication handling—directly into my current and upcoming software development projects at UniSZA.
+                </p>
+              </article>
+            </div>
+
+            <article class="sub-glass sec-c-conclusion">
+              <div class="sec-c-card-head">
+                <h3 class="pink-cap-heading">OVERALL REFLECTION</h3>
+              </div>
+              <p class="sec-c-text">
+                Developing this e-portfolio helped me connect my academic foundation in Software Development with real-world cybersecurity expectations. By identifying my competency gaps early and following a structured development plan, I am more confident in preparing myself for a career as a Secure Software Developer.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. HIGHLIGHTS (DARI KOD HIGHLIGHTS.HTML AWAK) -->
+      <section class="glass-card hl-wrap" id="sec-highlights">
+        <div class="hl-tabs-bar" role="tablist" aria-label="Highlights tabs">
+          <button type="button" class="hl-tab-btn is-active" id="hlTabProjectIndex" data-target="hlPanelProjectIndex" role="tab" aria-selected="true">
+            Project
+          </button>
+          <button type="button" class="hl-tab-btn" id="hlTabCommunityIndex" data-target="hlPanelCommunityIndex" role="tab" aria-selected="false">
+            Community
+          </button>
+        </div>
+
+        <div class="hl-panel is-active" id="hlPanelProjectIndex" role="tabpanel" aria-labelledby="hlTabProjectIndex">
+          <div class="hl-three-grid">
+            <article class="sub-glass hl-theme-box">
+              <button
+                type="button"
+                class="hl-img-btn"
+                data-gallery="images/web1.png,images/web2.png,images/web3.png,images/web4.png"
+                data-start="0"
+                data-caption="Web-Based System"
+                aria-label="Enlarge Web-Based System gallery"
+              >
+                <img src="images/web1.png" alt="Web-Based System preview" class="hl-img-thumb" />
+              </button>
+
+              <h3 class="hl-card-title">Web-Based System</h3>
+              <p class="hl-card-stack">HTML · CSS · PHP · MySQL</p>
+              <p class="hl-card-desc">
+                Developed a web-based platform that allows users to connect with graphic designers and access various design services.
+              </p>
+              <a
+                class="hl-card-link"
+                href="https://designbantu.unisza.work/designvisual/public/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open System →
+              </a>
+            </article>
+
+            <article class="sub-glass hl-theme-box">
+              <button
+                type="button"
+                class="hl-img-btn"
+                data-gallery="images/app1.png,images/app2.png,images/app3.png,images/app4.png"
+                data-start="0"
+                data-caption="Smart Study Timer"
+                aria-label="Enlarge Smart Study Timer gallery"
+              >
+                <img src="images/app1.png" alt="Smart Study Timer preview" class="hl-img-thumb" />
+              </button>
+
+              <h3 class="hl-card-title">Smart Study Timer</h3>
+              <p class="hl-card-stack">Flutter · Mobile Application</p>
+              <p class="hl-card-desc">
+                A study timer application designed to help students manage their study sessions.
+              </p>
+              <a
+                class="hl-card-link"
+                href="https://alfatihahamid.github.io/smartstudytimer/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open App →
+              </a>
+            </article>
+
+            <article class="sub-glass hl-theme-box">
+              <button
+                type="button"
+                class="hl-img-btn"
+                data-gallery="images/figma1.png,images/figma2.png,images/figma3.png,images/figma4.png"
+                data-start="0"
+                data-caption="Mobile App for Sustainable Water Management"
+                aria-label="Enlarge Mobile App for Sustainable Water Management gallery"
+              >
+                <img
+                  src="images/figma1.png"
+                  alt="Mobile App for Sustainable Water Management preview"
+                  class="hl-img-thumb"
+                />
+              </button>
+
+              <h3 class="hl-card-title">Mobile App for Sustainable Water Management</h3>
+              <p class="hl-card-stack">Figma · UI/UX Design · Prototyping</p>
+              <p class="hl-card-desc">
+                Designed an interactive prototype using Figma, focusing on user-friendly interfaces and smooth navigation.
+              </p>
+              <a
+                class="hl-card-link"
+                href="https://www.figma.com/proto/M51UuWHVAhsutnUpNdnAdU/Figma-basics?node-id=667-91&starting-point-node-id=667%3A91&scaling=scale-down&content-scaling=fixed&t=sSGk1Y0VkweIGbT2-1"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open Prototype →
+              </a>
+            </article>
+          </div>
+        </div>
+
+        <div class="hl-panel" id="hlPanelCommunityIndex" role="tabpanel" aria-labelledby="hlTabCommunityIndex">
+          <div class="sub-glass hl-gps-section">
+            <h3 class="hl-gps-heading">Sekretariat Gerakan Pengguna Siswa (GPS)</h3>
+            <p class="hl-gps-term">25/26 · University Club</p>
+            <p class="hl-gps-desc">
+              Joined this university club to step up, collaborate with teammates, and build my leadership skills.
             </p>
+
+            <div class="hl-gps-grid">
+              <button
+                type="button"
+                class="hl-gps-photo-btn"
+                data-gallery="images/gps1.jpg,images/gps2.jpg,images/gps3.jpg,images/gps4.jpg"
+                data-start="0"
+                data-caption="Sekretariat Gerakan Pengguna Siswa (GPS) — 25/26"
+                aria-label="Open GPS photo 1"
+              >
+                <img src="images/gps1.jpg" alt="GPS photo 1" class="hl-gps-photo" />
+              </button>
+
+              <button
+                type="button"
+                class="hl-gps-photo-btn"
+                data-gallery="images/gps1.jpg,images/gps2.jpg,images/gps3.jpg,images/gps4.jpg"
+                data-start="1"
+                data-caption="Sekretariat Gerakan Pengguna Siswa (GPS) — 25/26"
+                aria-label="Open GPS photo 2"
+              >
+                <img src="images/gps2.jpg" alt="GPS photo 2" class="hl-gps-photo" />
+              </button>
+
+              <button
+                type="button"
+                class="hl-gps-photo-btn"
+                data-gallery="images/gps1.jpg,images/gps2.jpg,images/gps3.jpg,images/gps4.jpg"
+                data-start="2"
+                data-caption="Sekretariat Gerakan Pengguna Siswa (GPS) — 25/26"
+                aria-label="Open GPS photo 3"
+              >
+                <img src="images/gps3.jpg" alt="GPS photo 3" class="hl-gps-photo" />
+              </button>
+
+              <button
+                type="button"
+                class="hl-gps-photo-btn"
+                data-gallery="images/gps1.jpg,images/gps2.jpg,images/gps3.jpg,images/gps4.jpg"
+                data-start="3"
+                data-caption="Sekretariat Gerakan Pengguna Siswa (GPS) — 25/26"
+                aria-label="Open GPS photo 4"
+              >
+                <img src="images/gps4.jpg" alt="GPS photo 4" class="hl-gps-photo" />
+              </button>
+            </div>
           </div>
         </div>
+      </section>
 
-        <div class="career-panel" id="career-panel-3">
-          <div class="sub-glass page-detail-block">
-            <div class="page-block-head">
-              <span class="page-num-badge">03</span>
-              <div>
-                <h3 class="pink-cap-heading">FUTURE PROSPECTS</h3>
-                <p class="page-block-sub">Expanding into DevSecOps, AI Security, and full-cycle secure systems.</p>
+      <!-- 7. EVIDENCE (DARI KOD EVIDENCE.HTML AWAK) -->
+      <section class="glass-card evidence-shell-card" id="sec-evidence">
+        <div class="section-head">
+          <span class="sec-badge">SUPPORTING PROOF &amp; SOURCES</span>
+          <h2>Evidence &amp; References</h2>
+        </div>
+
+        <div class="focus-tabs-row evidence-top-tabs" role="tablist" aria-label="Evidence sections">
+          <button type="button" class="focus-pill-btn is-active" data-target="panel-supporting-evidence">
+            Supporting Evidence
+          </button>
+          <button type="button" class="focus-pill-btn" data-target="panel-references">
+            References
+          </button>
+          <button type="button" class="focus-pill-btn" data-target="panel-verification">
+            Portfolio Verification
+          </button>
+        </div>
+
+        <div class="focus-panel is-visible" id="panel-supporting-evidence">
+          <div class="career-panel-stack">
+            <article class="sub-glass career-role-card">
+              <div class="role-header">
+                <span class="role-num">01</span>
+                <div>
+                  <h3 class="pink-cap-heading">ACADEMIC, SYSTEM &amp; SECURITY ARTIFACTS</h3>
+                  <p class="role-subtitle">Evidence supporting technical foundations, software builds, testing reports, and security studies.</p>
+                </div>
               </div>
+
+              <div class="career-table-wrap">
+                <table class="career-spec-table evidence-matrix-table">
+                  <thead>
+                    <tr>
+                      <th>Evidence Category</th>
+                      <th>Artifact / Proof</th>
+                      <th>Related Competency</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Academic Record</strong></td>
+                      <td>Bachelor of Computer Science (Software Development) with Honours coursework and projects at UniSZA.</td>
+                      <td><span class="evidence-badge">Core Foundation</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Web &amp; ML Systems</strong></td>
+                      <td>CodeIgniter 4 web platform (DesignVisual), relational database schemas, and pediatric brain tumor monitoring &amp; prediction system.</td>
+                      <td><span class="evidence-badge">Full-Stack &amp; Data</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Mobile Applications</strong></td>
+                      <td>Flutter applications including SmartStudyTimer (Firebase auth, QR/camera) and Melati Travel Agency.</td>
+                      <td><span class="evidence-badge">Mobile &amp; Auth</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Testing &amp; Security Work</strong></td>
+                      <td>Manual software testing documentation, sorting/search performance reports, and cybersecurity incident &amp; access analyses.</td>
+                      <td><span class="evidence-badge">QA &amp; Security</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Documentation &amp; Outreach</strong></td>
+                      <td>SDLC/SPM documentation, consumer awareness visuals, GPS UniSZA paperwork, and digital branding deliverables.</td>
+                      <td><span class="evidence-badge">Communication</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="focus-panel" id="panel-references">
+          <div class="career-panel-stack">
+            <div class="evidence-ref-grid">
+              <article class="sub-glass evidence-ref-card">
+                <div class="sec-c-card-head">
+                  <span class="step-num">01</span>
+                  <h3 class="pink-cap-heading">APPLICATION &amp; WEB SECURITY</h3>
+                </div>
+                <p class="sec-c-text">
+                  OWASP Top 10 web application security risks, secure coding principles, input validation, authentication/session protection, and SQL injection prevention practices.
+                </p>
+              </article>
+
+              <article class="sub-glass evidence-ref-card">
+                <div class="sec-c-card-head">
+                  <span class="step-num">02</span>
+                  <h3 class="pink-cap-heading">CAREER &amp; CERTIFICATION PATHWAYS</h3>
+                </div>
+                <p class="sec-c-text">
+                  Software engineering and application security role expectations, secure SDLC workflows, and foundational credentials such as CompTIA Security+ and CSSLP.
+                </p>
+              </article>
+
+              <article class="sub-glass evidence-ref-card">
+                <div class="sec-c-card-head">
+                  <span class="step-num">03</span>
+                  <h3 class="pink-cap-heading">ACADEMIC &amp; TECHNICAL SOURCES</h3>
+                </div>
+                <p class="sec-c-text">
+                  UniSZA software development coursework, software testing and project management methodologies, algorithm analysis benchmarks, and documented cyber incident case studies.
+                </p>
+              </article>
             </div>
-            <p class="page-body-copy">
-              Aiming to build dependable software systems while continuously strengthening threat awareness and technical depth.
-            </p>
+          </div>
+        </div>
+
+        <div class="focus-panel" id="panel-verification">
+          <div class="career-panel-stack">
+            <article class="sub-glass career-role-card">
+              <div class="role-header">
+                <span class="role-num">03</span>
+                <div>
+                  <h3 class="pink-cap-heading">SECTION ALIGNMENT &amp; VERIFICATION</h3>
+                  <p class="role-subtitle">Quick overview linking portfolio sections to supporting evidence and next steps.</p>
+                </div>
+              </div>
+
+              <div class="career-table-wrap">
+                <table class="career-spec-table evidence-matrix-table">
+                  <thead>
+                    <tr>
+                      <th>Portfolio Section</th>
+                      <th>Purpose in E-Portfolio</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Career (`career.html`)</strong></td>
+                      <td>Explores target roles, selected career (Secure Software Developer), network security relevance, and future prospects.</td>
+                      <td><span class="evidence-badge">Aligned</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Growth (`growth.html`)</strong></td>
+                      <td>Assesses competency gaps, outlines short/medium/long-term career plan, and records personal reflection.</td>
+                      <td><span class="evidence-badge">Aligned</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Projects &amp; Highlights</strong></td>
+                      <td>Showcases practical software builds, testing/security work, academic milestones, and community/branding activities.</td>
+                      <td><span class="evidence-badge">Aligned</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
           </div>
         </div>
       </section>
 
-      <!-- 3. GROWTH PAGE SECTION -->
-      <section class="glass-card page-flow-card" id="sec-growth">
-        <div class="section-head">
-          <span class="sec-badge">GROWTH</span>
-          <h2>Continuous Learning &amp; Development</h2>
-        </div>
-
-        <div class="sub-glass page-detail-block">
-          <div class="page-block-head">
-            <span class="page-num-badge">01</span>
-            <div>
-              <h3 class="pink-cap-heading">ACADEMIC &amp; PRACTICAL PROGRESSION</h3>
-              <p class="page-block-sub">UniSZA Software Development coursework, projects, and hands-on work experience.</p>
-            </div>
-          </div>
-          <p class="page-body-copy">
-            Developed systems and prototypes across web, mobile, and UI/UX workflows while building teamwork, communication, and adaptability through real tasks.
+      <!-- 8. CONTACT (DARI KOD CONTACT.HTML AWAK) -->
+      <section class="glass-card contact-me-card" id="sec-contact">
+        <div class="contact-me-header">
+          <h2 class="pink-cap-heading contact-me-title">CONTACT ME</h2>
+          <p class="contact-me-intro">
+            I am always willing to learn new things, work with others, and gain experience to improve my skills in web development, cybersecurity, and digital technology.
           </p>
         </div>
-      </section>
 
-      <!-- 4. HIGHLIGHTS PAGE SECTION -->
-      <section class="glass-card page-flow-card" id="sec-highlights">
-        <div class="section-head">
-          <span class="sec-badge">HIGHLIGHTS</span>
-          <h2>Projects &amp; Community</h2>
-        </div>
+        <div class="contact-me-grid">
+          <div class="contact-channels-col">
+            <a class="contact-channel-item" href="https://github.com/AlfatihahAmid" target="_blank" rel="noopener noreferrer">
+              <span class="channel-badge channel-github" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.2-3.1-.12-.29-.52-1.47.11-3.06 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.82 0c2.22-1.5 3.2-1.18 3.2-1.18.63 1.59.23 2.77.11 3.06.75.81 1.2 1.84 1.2 3.1 0 4.43-2.7 5.4-5.27 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z" />
+                </svg>
+              </span>
+              <span class="channel-text">GitHub</span>
+            </a>
 
-        <div class="sub-glass page-detail-block">
-          <div class="page-block-head">
-            <span class="page-num-badge">01</span>
-            <div>
-              <h3 class="pink-cap-heading">FEATURED BUILDS &amp; GPS (25/26)</h3>
-              <p class="page-block-sub">Web-Based System, Smart Study Timer, Sustainable Water Prototype, and Sekretariat Gerakan Pengguna Siswa (GPS) 25/26.</p>
+            <a class="contact-channel-item" href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
+              <span class="channel-badge channel-linkedin" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M6.94 8.5H3.56V19.5H6.94V8.5zM5.25 3.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM20.44 13.02c0-2.83-1.51-4.15-3.52-4.15-1.62 0-2.35.89-2.76 1.52V8.5h-3.38c.04.96 0 11 0 11h3.38v-6.14c0-.33.02-.66.12-.9.27-.66.87-1.35 1.89-1.35 1.33 0 1.87 1.02 1.87 2.51V19.5h3.38v-6.48z" />
+                </svg>
+              </span>
+              <span class="channel-text">LinkedIn</span>
+            </a>
+
+            <a class="contact-channel-item" href="mailto:nralfatihah00@gmail.com">
+              <span class="channel-badge channel-email" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" />
+                  <path d="M3 6.5l9 6.5 9-6.5" />
+                </svg>
+              </span>
+              <span class="channel-text">nralfatihah00@gmail.com</span>
+            </a>
+          </div>
+
+          <div class="contact-portrait-col">
+            <div class="portrait-stage">
+              <span class="portrait-back-shape" aria-hidden="true"></span>
+
+              <span class="phone-float-icon phone-top-right" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  <path d="M15 3a6 6 0 0 1 6 6" />
+                  <path d="M15 7a2 2 0 0 1 2 2" />
+                </svg>
+              </span>
+
+              <div class="portrait-photo-card">
+                <img
+                  src="images/contact.jpg"
+                  alt="Siti Noor Alfatihah binti Che Amid"
+                  class="portrait-photo-img"
+                />
+              </div>
+
+              <span class="phone-float-icon phone-bottom-left" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  <path d="M15 3a6 6 0 0 1 6 6" />
+                  <path d="M15 7a2 2 0 0 1 2 2" />
+                </svg>
+              </span>
             </div>
           </div>
-          <p class="page-body-copy">
-            Showcasing practical software prototypes alongside university club participation focused on collaboration and leadership.
-          </p>
-        </div>
-      </section>
-
-      <!-- 5. EVIDENCE PAGE SECTION -->
-      <section class="glass-card page-flow-card" id="sec-evidence">
-        <div class="section-head">
-          <span class="sec-badge">EVIDENCE</span>
-          <h2>Work &amp; Artifacts</h2>
-        </div>
-
-        <div class="sub-glass page-detail-block">
-          <div class="page-block-head">
-            <span class="page-num-badge">01</span>
-            <div>
-              <h3 class="pink-cap-heading">PORTFOLIO ARTIFACTS &amp; DOCUMENTATION</h3>
-              <p class="page-block-sub">Interfaces, system previews, and learning milestones.</p>
-            </div>
-          </div>
-          <p class="page-body-copy">
-            Visual artifacts and project records documenting development progress across coursework and personal builds.
-          </p>
-        </div>
-      </section>
-
-      <!-- 6. CONTACT PAGE SECTION -->
-      <section class="glass-card page-flow-card" id="sec-contact">
-        <div class="section-head">
-          <span class="sec-badge">CONTACT</span>
-          <h2>Get in Touch</h2>
-        </div>
-
-        <div class="sub-glass page-detail-block">
-          <div class="page-block-head">
-            <span class="page-num-badge">01</span>
-            <div>
-              <h3 class="pink-cap-heading">CONNECT WITH ALFATIHAH AMID</h3>
-              <p class="page-block-sub">Universiti Sultan Zainal Abidin (UniSZA) · Malaysia</p>
-            </div>
-          </div>
-          <p class="page-body-copy">
-            Reach out for software development, web &amp; mobile applications, UI/UX prototyping, or cybersecurity collaboration.
-          </p>
         </div>
       </section>
     </main>
+
+    <!-- LIGHTBOX UNTUK GAMBAR HIGHLIGHTS -->
+    <div class="image-lightbox" id="imageLightbox" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
+      <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+      <div class="lightbox-dialog">
+        <div class="lightbox-top-bar">
+          <div class="lightbox-title-group">
+            <p class="lightbox-caption" id="lightboxCaption"></p>
+            <span class="lightbox-counter" id="lightboxCounter"></span>
+          </div>
+          <button type="button" class="lightbox-close-btn" id="lightboxClose" aria-label="Close preview">× Close</button>
+        </div>
+
+        <div class="lightbox-img-wrap">
+          <button type="button" class="lightbox-nav-btn lightbox-prev-btn" id="lightboxPrev" aria-label="Previous image">‹</button>
+          <img src="" alt="" id="lightboxImg" class="lightbox-full-img" />
+          <button type="button" class="lightbox-nav-btn lightbox-next-btn" id="lightboxNext" aria-label="Next image">›</button>
+        </div>
+      </div>
+    </div>
 
     <footer class="footer no-print">
       <div class="container footer-inner">
@@ -499,9 +1350,8 @@
   <script src="script.js"></script>
   <script>
     // Tab Section A
-    const focusBtns = document.querySelectorAll(".focus-pill-btn");
-    const focusPanels = document.querySelectorAll(".focus-panel");
-
+    const focusBtns = document.querySelectorAll("#sec-a .focus-pill-btn");
+    const focusPanels = document.querySelectorAll("#sec-a .focus-panel");
     focusBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
         const targetId = btn.getAttribute("data-target");
@@ -513,10 +1363,9 @@
       });
     });
 
-    // Tab Career Pathway
-    const careerBtns = document.querySelectorAll(".career-pill-btn");
-    const careerPanels = document.querySelectorAll(".career-panel");
-
+    // Tab Career
+    const careerBtns = document.querySelectorAll(".career-top-tabs .focus-pill-btn");
+    const careerPanels = document.querySelectorAll("#sec-career .focus-panel");
     careerBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
         const targetId = btn.getAttribute("data-target");
@@ -528,8 +1377,134 @@
       });
     });
 
+    // Tab Growth
+    const growthBtns = document.querySelectorAll(".growth-top-tabs .focus-pill-btn");
+    const growthPanels = document.querySelectorAll("#sec-growth .focus-panel");
+    growthBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const targetId = btn.getAttribute("data-target");
+        growthBtns.forEach((b) => b.classList.remove("is-active"));
+        btn.classList.add("is-active");
+        growthPanels.forEach((panel) => {
+          panel.classList.toggle("is-visible", panel.id === targetId);
+        });
+      });
+    });
+
+    // Tab Highlights (Project & Community)
+    const hlTabBtns = document.querySelectorAll("#sec-highlights .hl-tab-btn");
+    const hlPanels = document.querySelectorAll("#sec-highlights .hl-panel");
+    hlTabBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const targetId = btn.getAttribute("data-target");
+        hlTabBtns.forEach((b) => {
+          b.classList.remove("is-active");
+          b.setAttribute("aria-selected", "false");
+        });
+        hlPanels.forEach((p) => p.classList.remove("is-active"));
+        btn.classList.add("is-active");
+        btn.setAttribute("aria-selected", "true");
+        const panel = document.getElementById(targetId);
+        if (panel) panel.classList.add("is-active");
+      });
+    });
+
+    // Tab Evidence
+    const evidenceBtns = document.querySelectorAll(".evidence-top-tabs .focus-pill-btn");
+    const evidencePanels = document.querySelectorAll("#sec-evidence .focus-panel");
+    evidenceBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const targetId = btn.getAttribute("data-target");
+        evidenceBtns.forEach((b) => b.classList.remove("is-active"));
+        btn.classList.add("is-active");
+        evidencePanels.forEach((panel) => {
+          panel.classList.toggle("is-visible", panel.id === targetId);
+        });
+      });
+    });
+
+    // Lightbox Highlights
+    const lightbox = document.getElementById("imageLightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxCaption = document.getElementById("lightboxCaption");
+    const lightboxCounter = document.getElementById("lightboxCounter");
+    const lightboxClose = document.getElementById("lightboxClose");
+    const lightboxBackdrop = document.getElementById("lightboxBackdrop");
+    const lightboxPrev = document.getElementById("lightboxPrev");
+    const lightboxNext = document.getElementById("lightboxNext");
+
+    let currentGallery = [];
+    let currentIndex = 0;
+    let currentCaption = "";
+
+    function renderGallerySlide() {
+      if (!lightboxImg || currentGallery.length === 0) return;
+      lightboxImg.src = currentGallery[currentIndex];
+      lightboxImg.alt = `${currentCaption} (${currentIndex + 1} of ${currentGallery.length})`;
+      if (lightboxCaption) lightboxCaption.textContent = currentCaption;
+      if (lightboxCounter) {
+        lightboxCounter.textContent = currentGallery.length > 1
+          ? `${currentIndex + 1} / ${currentGallery.length}`
+          : "";
+      }
+      const showNav = currentGallery.length > 1;
+      if (lightboxPrev) lightboxPrev.style.display = showNav ? "inline-flex" : "none";
+      if (lightboxNext) lightboxNext.style.display = showNav ? "inline-flex" : "none";
+    }
+
+    function openLightbox(imagesList, captionText, startIndex = 0) {
+      if (!lightbox || !imagesList || imagesList.length === 0) return;
+      currentGallery = imagesList;
+      currentIndex = Math.max(0, Math.min(startIndex, imagesList.length - 1));
+      currentCaption = captionText || "Preview";
+      renderGallerySlide();
+      lightbox.classList.add("is-open");
+      lightbox.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeLightbox() {
+      if (!lightbox || !lightboxImg) return;
+      lightbox.classList.remove("is-open");
+      lightbox.setAttribute("aria-hidden", "true");
+      lightboxImg.src = "";
+      currentGallery = [];
+      currentIndex = 0;
+      document.body.style.overflow = "";
+    }
+
+    function stepSlide(delta) {
+      if (currentGallery.length <= 1) return;
+      currentIndex = (currentIndex + delta + currentGallery.length) % currentGallery.length;
+      renderGallerySlide();
+    }
+
+    document.querySelectorAll("#sec-highlights .hl-img-btn, #sec-highlights .hl-gps-photo-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const galleryAttr = btn.getAttribute("data-gallery");
+        const startAttr = parseInt(btn.getAttribute("data-start") || "0", 10);
+        const list = galleryAttr ? galleryAttr.split(",").map((s) => s.trim()).filter(Boolean) : [];
+        const caption = btn.getAttribute("data-caption") || "";
+        openLightbox(list, caption, Number.isNaN(startAttr) ? 0 : startAttr);
+      });
+    });
+
+    if (lightboxPrev) lightboxPrev.addEventListener("click", () => stepSlide(-1));
+    if (lightboxNext) lightboxNext.addEventListener("click", () => stepSlide(1));
+    if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
+    if (lightboxBackdrop) lightboxBackdrop.addEventListener("click", closeLightbox);
+
+    document.addEventListener("keydown", (event) => {
+      if (!lightbox || !lightbox.classList.contains("is-open")) return;
+      if (event.key === "Escape") closeLightbox();
+      if (event.key === "ArrowLeft") stepSlide(-1);
+      if (event.key === "ArrowRight") stepSlide(1);
+    });
+
     // Scroll Reveal: hanya nampak bila di-scroll masuk skrin
-    const revealEls = document.querySelectorAll(".page-flow-card, .next-focus-card");
+    const revealEls = document.querySelectorAll(
+      ".next-focus-card, .career-shell-card, .growth-shell-card, .hl-wrap, .evidence-shell-card, .contact-me-card"
+    );
     revealEls.forEach((el) => el.classList.add("scroll-reveal-item"));
 
     if ("IntersectionObserver" in window) {
@@ -542,7 +1517,7 @@
             }
           });
         },
-        { threshold: 0.12 }
+        { threshold: 0.1 }
       );
       revealEls.forEach((el) => observer.observe(el));
     } else {
