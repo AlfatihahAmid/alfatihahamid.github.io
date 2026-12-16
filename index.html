@@ -6,7 +6,7 @@
   <title>Home — Alfatihah Amid | Security E-Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="home.css" />
   <link rel="stylesheet" href="career.css" />
@@ -352,57 +352,58 @@
   </style>
   <style id="contact-compact-box-fix">
     #sec-contact.contact-me-card {
-      padding: 1.4rem 1.75rem !important;
+      padding: 1.75rem 2.15rem !important;
     }
 
     #sec-contact .contact-me-header {
-      margin-bottom: 1.1rem !important;
+      margin-bottom: 1.35rem !important;
     }
 
     #sec-contact .contact-me-title {
-      font-size: 1.55rem !important;
-      margin-bottom: 0.35rem !important;
+      font-size: 1.85rem !important;
+      margin-bottom: 0.45rem !important;
     }
 
     #sec-contact .contact-me-intro {
-      font-size: 0.92rem !important;
-      line-height: 1.45 !important;
-      max-width: 68ch;
+      font-size: 1.02rem !important;
+      line-height: 1.55 !important;
+      max-width: 72ch;
       margin: 0 auto !important;
     }
 
     #sec-contact .contact-me-grid {
-      gap: 1.25rem !important;
+      gap: 1.65rem !important;
       align-items: center !important;
     }
 
     #sec-contact .contact-channels-col {
-      gap: 0.7rem !important;
+      gap: 0.85rem !important;
     }
 
     #sec-contact .contact-channel-item {
-      padding: 0.72rem 1rem !important;
+      padding: 0.9rem 1.2rem !important;
+      font-size: 1.04rem !important;
     }
 
     #sec-contact .portrait-stage {
-      max-width: 225px !important;
+      max-width: 270px !important;
       margin: 0 auto !important;
     }
 
     #sec-contact .portrait-photo-card,
     #sec-contact .portrait-photo-img {
-      max-height: 250px !important;
+      max-height: 300px !important;
       width: 100% !important;
       object-fit: cover !important;
       object-position: center top !important;
     }
 
     #sec-contact .portrait-back-shape {
-      transform: rotate(-4deg) scale(0.96) !important;
+      transform: rotate(-4deg) scale(0.98) !important;
     }
 
     #sec-contact .phone-float-icon {
-      transform: scale(0.82) !important;
+      transform: scale(0.92) !important;
     }
   </style>
   <style id="highlights-center-big-fix">
@@ -455,6 +456,77 @@
         flex: 1 1 100% !important;
         max-width: 100% !important;
       }
+    }
+  </style>
+  <style id="poppins-global-font-fix">
+    html,
+    body,
+    button,
+    input,
+    select,
+    textarea,
+    h1, h2, h3, h4, h5, h6,
+    p, a, span, div, li, td, th, label, strong, em {
+      font-family: 'Poppins', sans-serif !important;
+    }
+
+    .opening-script-name,
+    .opening-script-name * {
+      font-family: 'Great Vibes', cursive !important;
+    }
+  </style>
+  <style id="future-prospects-boxed-fix">
+    #panel-prospects .sec-d-subblock {
+      margin-top: 1rem;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.55rem;
+    }
+
+    #panel-prospects .sec-d-points-box {
+      border-radius: 14px;
+      padding: 0.95rem 1.15rem;
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(244, 114, 182, 0.24);
+    }
+
+    #panel-prospects .sec-d-points-list {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.42rem;
+    }
+
+    #panel-prospects .sec-d-points-list li {
+      line-height: 1.5;
+    }
+
+    #panel-prospects .sec-d-refs-box {
+      margin-top: 1rem;
+      border-radius: 14px;
+      padding: 0.85rem 1.1rem;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    #panel-prospects .sec-d-refs-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      opacity: 0.9;
+    }
+
+    #panel-prospects .sec-d-refs-list {
+      margin: 0;
+      padding-left: 1.2rem;
+      font-size: 0.88rem;
+      opacity: 0.88;
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
     }
   </style>
 </head>
@@ -1171,6 +1243,7 @@
               <span>Secure Software Developer</span>
             </div>
 
+            <!-- 01. ARTIFICIAL INTELLIGENCE (AI) -->
             <article class="sub-glass sec-d-block">
               <div class="sec-d-topic-header">
                 <span class="step-num">01</span>
@@ -1179,49 +1252,113 @@
 
               <div class="sec-d-split">
                 <div class="sec-d-col">
-                  <div class="sec-d-heading-box pink-cap-heading">FUTURE IMPACT</div>
+                  <div class="sec-d-heading-box pink-cap-heading">(A) HOW IT MAY CHANGE MY CAREER IN THE FUTURE</div>
                   <div class="sec-d-impact-box">
                     <p>
-                      AI can help Secure Software Developers analyse code, detect software vulnerabilities and improve security testing. In the future, developers may use AI tools to develop and secure applications more efficiently.
+                      AI can help Secure Software Developers analyse code, detect vulnerabilities and improve security testing. Developers may use AI-assisted tools to develop and secure applications more efficiently. However, human review will still be important to ensure the code is safe and reliable.
                     </p>
                   </div>
                 </div>
 
                 <div class="sec-d-col">
-                  <div class="sec-d-heading-box pink-cap-heading">PREPARATION &amp; LEARNING</div>
-                  <div class="sec-d-prep-box">
-                    <p>
-                      Building strong fundamentals in programming, software testing, and secure coding while learning how AI-assisted tools support vulnerability review without replacing human verification.
-                    </p>
+                  <div class="sec-d-heading-box pink-cap-heading">(B) NEW SECURITY KNOWLEDGE &amp; SKILLS</div>
+                  <div class="sec-d-points-box">
+                    <ul class="sec-d-points-list">
+                      <li>AI-assisted programming.</li>
+                      <li>Reviewing and verifying AI-generated code.</li>
+                      <li>Identifying security risks in AI-generated code.</li>
+                      <li>Using AI tools for code analysis and security testing.</li>
+                    </ul>
                   </div>
                 </div>
               </div>
+
+              <div class="sec-d-refs-box">
+                <p class="sec-d-refs-title">References</p>
+                <ol class="sec-d-refs-list">
+                  <li>OWASP SAMM – AI-Assisted Development</li>
+                  <li>OWASP – Secure Coding with AI Cheat Sheet</li>
+                </ol>
+              </div>
             </article>
 
+            <!-- 02. CLOUD COMPUTING & DEVSECOPS -->
             <article class="sub-glass sec-d-block">
               <div class="sec-d-topic-header">
                 <span class="step-num">02</span>
-                <h3 class="pink-cap-heading">CLOUD &amp; DEVSECOPS PRACTICES</h3>
+                <h3 class="pink-cap-heading">CLOUD COMPUTING &amp; DEVSECOPS</h3>
               </div>
 
               <div class="sec-d-split">
                 <div class="sec-d-col">
-                  <div class="sec-d-heading-box pink-cap-heading">FUTURE IMPACT</div>
+                  <div class="sec-d-heading-box pink-cap-heading">(A) HOW IT MAY CHANGE MY CAREER IN THE FUTURE</div>
                   <div class="sec-d-impact-box">
                     <p>
-                      As more applications run in the cloud, security checks are increasingly automated across deployment pipelines to catch misconfigurations and flaws earlier.
+                      As more organisations use cloud services, Secure Software Developers will need to develop applications that protect cloud-based data and systems. DevSecOps also allows security checks to be integrated into development and deployment processes to identify issues earlier.
                     </p>
                   </div>
                 </div>
 
                 <div class="sec-d-col">
-                  <div class="sec-d-heading-box pink-cap-heading">PREPARATION &amp; LEARNING</div>
-                  <div class="sec-d-prep-box">
+                  <div class="sec-d-heading-box pink-cap-heading">(B) NEW SECURITY KNOWLEDGE &amp; SKILLS</div>
+                  <div class="sec-d-points-box">
+                    <ul class="sec-d-points-list">
+                      <li>Cloud security fundamentals.</li>
+                      <li>Understanding CI/CD pipelines.</li>
+                      <li>Automated security testing.</li>
+                      <li>Cloud configuration and access control.</li>
+                      <li>Using Git and DevSecOps tools.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="sec-d-refs-box">
+                <p class="sec-d-refs-title">References</p>
+                <ol class="sec-d-refs-list">
+                  <li>Flexera – State of the Cloud Report</li>
+                  <li>OWASP – DevSecOps Guideline</li>
+                </ol>
+              </div>
+            </article>
+
+            <!-- 03. SECURE SOFTWARE DEVELOPMENT & SECURITY TESTING -->
+            <article class="sub-glass sec-d-block">
+              <div class="sec-d-topic-header">
+                <span class="step-num">03</span>
+                <h3 class="pink-cap-heading">SECURE SOFTWARE DEVELOPMENT &amp; SECURITY TESTING</h3>
+              </div>
+
+              <div class="sec-d-split">
+                <div class="sec-d-col">
+                  <div class="sec-d-heading-box pink-cap-heading">(A) HOW IT MAY CHANGE MY CAREER IN THE FUTURE</div>
+                  <div class="sec-d-impact-box">
                     <p>
-                      Practising version control with Git, understanding cloud hosting and configuration basics, and developing structured habits for testing and documentation.
+                      Secure Software Developers will need to focus more on integrating security throughout the software development lifecycle. Security testing will become an important part of development to identify vulnerabilities, reduce security risks and protect user information before applications are released.
                     </p>
                   </div>
                 </div>
+
+                <div class="sec-d-col">
+                  <div class="sec-d-heading-box pink-cap-heading">(B) NEW SECURITY KNOWLEDGE &amp; SKILLS</div>
+                  <div class="sec-d-points-box">
+                    <ul class="sec-d-points-list">
+                      <li>Secure Software Development Lifecycle (SSDLC).</li>
+                      <li>Secure coding practices.</li>
+                      <li>Software security testing.</li>
+                      <li>Vulnerability identification and assessment.</li>
+                      <li>Identifying and fixing security weaknesses.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="sec-d-refs-box">
+                <p class="sec-d-refs-title">References</p>
+                <ol class="sec-d-refs-list">
+                  <li>Microsoft – Security Development Lifecycle (SDL)</li>
+                  <li>Microsoft – Security Testing</li>
+                </ol>
               </div>
             </article>
           </div>
