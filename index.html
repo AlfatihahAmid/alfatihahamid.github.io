@@ -684,7 +684,6 @@
       }
     }
   </style>
-
   <style id="two-photos-motion-and-references-fix">
     @keyframes profilePhotoDrift {
       0%, 100% {
@@ -761,6 +760,38 @@
       #sec-contact .portrait-back-shape {
         animation: none !important;
       }
+    }
+  </style>
+  <style id="page-section-headers-fix">
+    .page-section-header {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0 0 1.25rem;
+      padding: 0.55rem 0.95rem;
+      border-radius: 12px;
+      background: rgba(244, 114, 182, 0.08);
+      border: 1px solid rgba(244, 114, 182, 0.28);
+      font-size: 0.84rem;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: #f472b6;
+      line-height: 1.3;
+    }
+    .page-section-header .psh-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #e5b8a6;
+      flex-shrink: 0;
+    }
+    .page-section-header .psh-title {
+      color: #f9a8d4;
+    }
+    .page-section-header--solo .psh-title {
+      color: #f472b6;
     }
   </style>
 </head>
@@ -885,6 +916,11 @@
     <main class="container main-content scroll-flow-main" id="next-focus-sec">
       <!-- 3. SECTION A: INTERESTS AND CAREER DIRECTION -->
       <section class="glass-card next-focus-card" id="sec-a">
+        <div class="page-section-header">
+          <span>SECTION</span>
+          <span class="psh-dot" aria-hidden="true"></span>
+          <span class="psh-title">INTERESTS AND CAREER DIRECTION</span>
+        </div>
         <div class="section-head">
           <span class="sec-badge">SECTION A</span>
           <h2>Interests and Career Direction</h2>
@@ -1042,6 +1078,11 @@
       </section>
       <!-- 4. CAREER -->
       <section class="glass-card career-shell-card" id="sec-career">
+        <div class="page-section-header">
+          <span>SECTION</span>
+          <span class="psh-dot" aria-hidden="true"></span>
+          <span class="psh-title">CAREER DIRECTION , SELECTED CAREER AND FUTURE PROSPECTS</span>
+        </div>
         <div class="section-head">
           <span class="sec-badge">CAREER PATHWAY</span>
           <h2>Career Direction &amp; Pathways</h2>
@@ -1528,6 +1569,11 @@
       </section>
       <!-- 5. GROWTH -->
       <section class="glass-card growth-shell-card" id="sec-growth">
+        <div class="page-section-header">
+          <span>SECTION</span>
+          <span class="psh-dot" aria-hidden="true"></span>
+          <span class="psh-title">SKILLS, CAREER PLAN AND REFLECTION</span>
+        </div>
         <div class="section-head">
           <span class="sec-badge">GROWTH ROADMAP</span>
           <h2>Skills, Career Plan &amp; Reflection</h2>
@@ -1722,6 +1768,11 @@
       </section>
       <!-- 6. HIGHLIGHTS -->
       <section class="glass-card hl-wrap" id="sec-highlights">
+        <div class="page-section-header">
+          <span>SECTION</span>
+          <span class="psh-dot" aria-hidden="true"></span>
+          <span class="psh-title">PROJECT AND COMMUNITY</span>
+        </div>
         <div class="hl-tabs-bar" role="tablist" aria-label="Highlights tabs">
           <button type="button" class="hl-tab-btn is-active" id="hlTabProjectIndex" data-target="hlPanelProjectIndex" role="tab" aria-selected="true">
             Project
@@ -1838,6 +1889,11 @@
       </section>
       <!-- 7. EVIDENCE -->
       <section class="glass-card evidence-shell-card" id="sec-evidence">
+        <div class="page-section-header">
+          <span>SECTION</span>
+          <span class="psh-dot" aria-hidden="true"></span>
+          <span class="psh-title">SUPPORTING PROOF AND EVIDENCE</span>
+        </div>
         <div class="section-head">
           <span class="sec-badge">SUPPORTING PROOF &amp; SOURCES</span>
           <h2>Evidence</h2>
@@ -2282,11 +2338,6 @@
                     <span class="ev-cert-year">Year: 27 Nov 2026</span>
                   </div>
                 </article>
-                
-                
-                
-                
-                
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2313,7 +2364,6 @@
                     <span class="ev-cert-year">Year: 27 Nov 2026</span>
                   </div>
                 </article>
-                
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2366,7 +2416,6 @@
                     <span class="ev-cert-year">Year: 27 Nov 2026</span>
                   </div>
                 </article>
-                
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2497,7 +2546,6 @@
                     <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
-                
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -2550,7 +2598,6 @@
                     <span class="ev-cert-year">Year: 28 Nov 2026</span>
                   </div>
                 </article>
-                
                 <article class="ev-cert-card">
                   <button
                     type="button"
@@ -3307,6 +3354,9 @@
       </section>
       <!-- 7B. REFERENCES -->
       <section class="glass-card references-box-card" id="sec-references">
+        <div class="page-section-header page-section-header--solo">
+          <span class="psh-title">REFERENCES</span>
+        </div>
         <div class="section-head">
           <span class="sec-badge">REFERENCES</span>
           <h2>References</h2>
