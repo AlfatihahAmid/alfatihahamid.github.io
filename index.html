@@ -522,22 +522,33 @@
   </style>
   <style id="opening-script-name-fix">
     .opening-lockup {
-      position: relative;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
+      position: relative !important;
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      margin: 0 auto !important;
+      max-width: 100% !important;
+    }
+    .opening-big-word {
+      position: relative !important;
+      z-index: 1 !important;
+      display: block !important;
+      text-align: center !important;
     }
     .opening-script-name {
-      position: relative;
-      z-index: 2;
+      position: absolute !important;
+      left: 50% !important;
+      top: 52% !important;
+      transform: translate(-50%, -50%) rotate(-8deg) !important;
+      z-index: 3 !important;
       font-family: 'Great Vibes', cursive !important;
       font-size: clamp(3.4rem, 8.5vw, 6.6rem) !important;
       font-weight: 400 !important;
       font-style: normal !important;
       line-height: 1.05 !important;
+      white-space: nowrap !important;
       color: #ffffff !important;
       -webkit-text-fill-color: #ffffff !important;
-      transform: rotate(-8deg) !important;
       text-shadow:
         0 0 8px rgba(255, 255, 255, 0.9),
         0 0 20px rgba(244, 114, 182, 0.65),
