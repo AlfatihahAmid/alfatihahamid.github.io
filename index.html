@@ -419,6 +419,117 @@
       }
     }
   </style>
+  <style id="brand-script-and-butterfly-fix">
+    .brand {
+      display: inline-flex !important;
+      align-items: center !important;
+      text-decoration: none !important;
+      position: relative !important;
+    }
+    .brand-logo-glow {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+    .brand-logo-glow::before {
+      content: "";
+      position: absolute;
+      inset: -8px -18px;
+      border-radius: 999px;
+      background: radial-gradient(
+        ellipse at center,
+        rgba(249, 168, 212, 0.72) 0%,
+        rgba(232, 121, 249, 0.42) 48%,
+        rgba(244, 114, 182, 0) 78%
+      );
+      filter: blur(12px);
+      z-index: 0;
+      pointer-events: none;
+      animation: logoGlowPulse 3s ease-in-out infinite alternate;
+    }
+    .brand-logo-img {
+      position: relative;
+      z-index: 1;
+      height: 46px !important;
+      width: auto !important;
+      object-fit: contain !important;
+      background: transparent !important;
+      mix-blend-mode: screen;
+      filter:
+        drop-shadow(0 0 8px rgba(249, 168, 212, 0.95))
+        drop-shadow(0 0 18px rgba(232, 121, 249, 0.65));
+      transition: transform 0.25s ease;
+    }
+    .brand:hover .brand-logo-img {
+      transform: scale(1.04);
+    }
+    @keyframes logoGlowPulse {
+      0% {
+        opacity: 0.75;
+        transform: scale(0.96);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1.06);
+      }
+    }
+    #profile-layout-sec .ref-profile-top {
+      display: grid !important;
+      grid-template-columns: auto minmax(0, 1fr) auto !important;
+      align-items: center !important;
+      gap: 2rem !important;
+      width: 100% !important;
+    }
+    #profile-layout-sec .ref-bio-col {
+      text-align: center !important;
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: center !important;
+      justify-content: center !important;
+      margin: 0 auto !important;
+      max-width: 640px !important;
+    }
+    #profile-layout-sec .ref-robot-col {
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      width: 210px !important;
+      position: relative !important;
+    }
+    .robot-cutout-video {
+      width: 100% !important;
+      max-width: 210px !important;
+      height: auto !important;
+      display: block !important;
+      background: transparent !important;
+      border: none !important;
+      box-shadow: none !important;
+      border-radius: 0 !important;
+      pointer-events: none !important;
+      /* Buang latar putih pada latar gelap & tambah cahaya lembut */
+      mix-blend-mode: multiply;
+      filter: contrast(1.06) drop-shadow(0 10px 22px rgba(244, 114, 182, 0.35));
+      animation: robotFloat 3.6s ease-in-out infinite;
+    }
+    @keyframes robotFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+    @media (max-width: 960px) {
+      #profile-layout-sec .ref-profile-top {
+        grid-template-columns: 1fr !important;
+        justify-items: center !important;
+        text-align: center !important;
+        gap: 1.5rem !important;
+      }
+      #profile-layout-sec .ref-robot-col {
+        width: 165px !important;
+      }
+    }
+  </style>
   <style id="poppins-global-font-fix">
     html,
     body,
@@ -427,11 +538,12 @@
     select,
     textarea,
     h1, h2, h3, h4, h5, h6,
-    p, a, span, div, li, td, th, label, strong, em {
+    p, a, span:not(.brand-title), div, li, td, th, label, strong, em {
       font-family: 'Poppins', sans-serif !important;
     }
     .opening-script-name,
-    .opening-script-name * {
+    .opening-script-name *,
+    .brand .brand-title {
       font-family: 'Great Vibes', cursive !important;
     }
   </style>
@@ -944,22 +1056,8 @@
     <header class="topbar no-print">
       <div class="topbar-inner">
         <a href="#top" class="brand" id="brandHome">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M35 35C29 22 18 11 14 14C10 17 17 29 26 35C18 35 12 39 14 44C16 49 26 46 35 37" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M35 35C41 21 51 12 53 16C55 20 46 29 37 35C45 36 50 40 47 45C44 49 38 45 35 37" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M35 36C34 42 32 47 30 51" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" />
-              <path d="M35 35C38 30 42 27 45 28C47 29 46 32 43 32C41 32 41 30 42 29" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
-              <path d="M28 45C20 45 11 49 12 55C13 60 24 60 31 56C37 52 37 46 33 45C29 44 27 48 30 51" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-dasharray="3.2 3.2" />
-              <path d="M12 24L13.3 27.2L16.5 28.5L13.3 29.8L12 33L10.7 29.8L7.5 28.5L10.7 27.2L12 24Z" fill="currentColor" />
-              <path d="M51 22L51.9 24.3L54.2 25.2L51.9 26.1L51 28.4L50.1 26.1L47.8 25.2L50.1 24.3L51 22Z" fill="currentColor" />
-              <path d="M46 49L46.8 51L48.8 51.8L46.8 52.6L46 54.6L45.2 52.6L43.2 51.8L45.2 51L46 49Z" fill="currentColor" />
-              <circle cx="56" cy="30" r="1.6" fill="currentColor" />
-              <circle cx="21" cy="54" r="1.4" fill="currentColor" />
-            </svg>
-          </span>
-          <span class="brand-text">
-            <span class="brand-title">ALFATIHAH AMID</span>
+          <span class="brand-logo-glow">
+            <img src="LOGO.png" alt="Alfatihah Amid" class="brand-logo-img" />
           </span>
         </a>
         <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
@@ -1050,6 +1148,16 @@
               <p class="ref-bio-text">
                 My name is <strong class="pink-highlight">Siti Noor Alfatihah binti Che Amid</strong>. I am currently a <strong class="pink-highlight">Semester 5</strong> student at <strong class="pink-highlight">Universiti Sultan Zainal Abidin (UniSZA)</strong>, pursuing a <strong class="pink-highlight">Bachelor of Computer Science (Software Development) with Honours</strong>. I am interested in programming, software development, and cybersecurity. I am passionate about improving my technical knowledge and exploring new technologies.
               </p>
+            </div>
+            <div class="ref-robot-col" aria-hidden="true">
+              <video
+                class="robot-cutout-video"
+                src="robot.mp4"
+                autoplay
+                loop
+                muted
+                playsinline
+              ></video>
             </div>
           </div>
         </div>
