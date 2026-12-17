@@ -1115,6 +1115,50 @@
       transition: none !important;
     }
   </style>
+  <style id="mobile-nav-solid-fix">
+    @media (max-width: 900px) {
+      header nav,
+      header .nav-links,
+      header .nav-menu,
+      header ul,
+      .navbar-collapse,
+      .mobile-menu,
+      .nav-drawer {
+        background: rgba(24, 6, 30, 0.98) !important;
+        backdrop-filter: blur(12px) !important;
+        -webkit-backdrop-filter: blur(12px) !important;
+        border: 1px solid rgba(244, 114, 182, 0.25) !important;
+        border-radius: 14px !important;
+        padding: 10px 12px !important;
+        margin-top: 8px !important;
+        z-index: 999 !important;
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.65) !important;
+      }
+      header nav a,
+      header .nav-links a,
+      header .nav-menu a,
+      header ul li a,
+      .navbar-collapse a,
+      .mobile-menu a,
+      .nav-drawer a {
+        display: block !important;
+        background: transparent !important;
+        color: #fdf2f8 !important;
+        -webkit-text-fill-color: #fdf2f8 !important;
+        padding: 10px 14px !important;
+        border-radius: 10px !important;
+      }
+      header nav a.active,
+      header .nav-links a.active,
+      header ul li a.active,
+      header nav a:hover,
+      header ul li a:hover {
+        background: rgba(244, 114, 182, 0.18) !important;
+        color: #ffffff !important;
+        -webkit-text-fill-color: #ffffff !important;
+      }
+    }
+  </style>
 </head>
 <body>
   <div class="bg-sec-icons" id="bgSecIcons" aria-hidden="true"></div>
