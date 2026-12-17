@@ -1094,6 +1094,27 @@
       pointer-events: none;
     }
   </style>
+  <style id="skills-bar-static-fix">
+    [class*="skill"] [class*="fill"],
+    [class*="skill"] [class*="bar"] > span,
+    [class*="skill"] [class*="progress"] > div,
+    [class*="skill-bar"] > div,
+    [class*="progress-fill"],
+    .skill-fill,
+    .skill-progress {
+      animation: none !important;
+      transition: none !important;
+      background-size: 100% 100% !important;
+      background-position: left center !important;
+    }
+    [class*="skill"] [class*="fill"]::before,
+    [class*="skill"] [class*="fill"]::after,
+    [class*="progress-fill"]::before,
+    [class*="progress-fill"]::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  </style>
 </head>
 <body>
   <div class="bg-sec-icons" id="bgSecIcons" aria-hidden="true"></div>
