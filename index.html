@@ -445,12 +445,12 @@
     }
     .brand-butterfly-anim .brand-wing-left {
       transform-box: fill-box !important;
-      transform-origin: 35px 35px !important;
+      transform-origin: center center !important;
       animation: brandWingFlapLeft 0.52s ease-in-out infinite alternate !important;
     }
     .brand-butterfly-anim .brand-wing-right {
       transform-box: fill-box !important;
-      transform-origin: 35px 35px !important;
+      transform-origin: center center !important;
       animation: brandWingFlapRight 0.52s ease-in-out infinite alternate !important;
     }
     .brand-butterfly-anim .brand-sparkle-1,
@@ -483,17 +483,21 @@
       }
     }
     @keyframes brandWingFlapLeft {
-      0% {
-        transform: scaleX(1) rotate(0deg);
+      0%, 100% {
+        transform: rotate(0deg);
       }
-      100% {
-        transform: scaleX(0.54) rotate(12deg);
+      50% {
+        transform: rotate(-10deg);
       }
     }
     @keyframes brandWingFlapRight {
-      0% {
-        transform: scaleX(1) rotate(0deg);
+      0%, 100% {
+        transform: rotate(0deg);
       }
+      50% {
+        transform: rotate(10deg);
+      }
+    }
       100% {
         transform: scaleX(0.54) rotate(-12deg);
       }
