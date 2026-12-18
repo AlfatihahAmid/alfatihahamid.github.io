@@ -1301,6 +1301,21 @@
     100% { background-position: 50% 220%; }
   }
 </style>
+<style id="edu-width-match-fix">
+  #sec-education.edu-standalone-card {
+    width: min(1120px, calc(100% - 2.5rem)) !important;
+    max-width: 1120px !important;
+    margin: 2.5rem auto !important;
+    box-sizing: border-box !important;
+  }
+  @media (max-width: 640px) {
+    #sec-education.edu-standalone-card {
+      width: calc(100% - 1.25rem) !important;
+      padding: 1.25rem 1.15rem !important;
+      margin: 2rem auto !important;
+    }
+  }
+</style>
 </head>
 <body>
   <div class="bg-sec-icons" id="bgSecIcons" aria-hidden="true"></div>
